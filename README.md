@@ -1,6 +1,6 @@
 # TowerStats
 
-Stats TowerFall Ascension depuis une Google Sheet publique (CSV), déployé sur Cloud Run.
+Stats TowerFall Ascension : photos de soirée envoyées par le mod et historique de la Google Sheet (CSV publié), stockés dans SQLite.
 
 ## Fonctionnalités
 
@@ -10,27 +10,43 @@ Stats TowerFall Ascension depuis une Google Sheet publique (CSV), déployé sur 
 - Live session, archives détaillées, records, fiches de combat
 - Courbes d'évolution (scores, win rate, Elo)
 
+## Données
+
+- La feuille Google « TowerFallStat » est lue **en lecture seule** via son CSV publié.
+- towerstats a sa propre base SQLite : un journal brut (jamais modifié) de chaque photo reçue,
+  par le mod (`POST /api/snapshots`, signé) ou par l'import de la feuille, et des tables dérivées
+  recalculables (`python -m src.cli rebuild`).
+- Contrat avec le mod : `docs/ingest-contract.md`. Règles en vigueur : « v1 », qui reproduit
+  exactement le site lu depuis la feuille.
+- `TOWERSTATS_SOURCE=csv|sqlite` choisit la source des pages (`csv` par défaut) ;
+  `python -m src.cli compare` vérifie que les deux donnent le même résultat.
+
 ## Test en local
 
-```bash
-pip install -r requirements.txt
-./run_local.sh          # Flask + reload ; ajoute --live pour démo live
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+.\.venv\Scripts\python.exe -m pytest -q                 # tout (environ 1 min)
+.\.venv\Scripts\python.exe -m pytest -q -m "not slow"   # rapide
 ```
 
-Ou : `functions-framework --target=display_stats --port=8080`
+Site sur la base locale :
 
-→ http://localhost:8080
-
-## Déploiement Cloud Run
-
-```bash
-gcloud run deploy towerstats-git \
-  --source . \
-  --region europe-west1 \
-  --allow-unauthenticated
+```powershell
+$env:TOWERSTATS_DB = "instance\towerstats.db"
+.\.venv\Scripts\python.exe -m src.cli import-sheet
+$env:TOWERSTATS_SOURCE = "sqlite"
+.\.venv\Scripts\python.exe -m flask --app main:app run --port 8080
 ```
 
-Buildpacks Python + Gunicorn via `main:app`. `display_stats` reste l'entrée functions-framework.
+Ou `./run_local.sh` (bash) ; `functions-framework --target=display_stats --port=8080` reste possible.
+
+## Déploiement
+
+VPS derrière Caddy, Gunicorn et systemd : voir `docs/deploy-vps.md` et `deploy/`.
+L'ancienne entrée Cloud Run (`display_stats`, functions-framework) est gardée pour l'instant :
+`gcloud run deploy towerstats-git --source . --region europe-west1 --allow-unauthenticated`.
+
+Après un changement de classes Tailwind : `scripts/build_tailwind.ps1` (génère `static/css/tailwind.css`).
 
 ## Structure
 
@@ -39,6 +55,10 @@ towerstats/
 ├── src/
 │   ├── config.py           # Joueurs, couleurs, modes, URLs
 │   ├── data_manager.py     # Fetch / filter / correct CSV
+│   ├── db.py, ingest.py    # SQLite (journal, dérivées), ingestion commune
+│   ├── snapshot_validation.py, signing.py, ingest_api.py  # POST /api/snapshots
+│   ├── sheet_import.py, derive.py, store.py  # import feuille, règles v1, lecture
+│   ├── cli.py, parity.py   # outils (clés, import, compare) et non-régression
 │   ├── stats_manager.py    # Classements et payload template
 │   ├── elo.py              # Elo session et Elo match
 │   ├── page.py             # Contexte homepage

@@ -1,0 +1,15 @@
+[Unit]
+Description=towerstats : import du CSV publié de la feuille (lecture seule)
+
+[Service]
+Type=oneshot
+User=towerstats
+Group=towerstats
+WorkingDirectory=/opt/towerstats
+EnvironmentFile=/etc/towerstats/env
+ExecStart=/opt/towerstats/.venv/bin/python -m src.cli import-sheet
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/towerstats

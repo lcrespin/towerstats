@@ -1,0 +1,28 @@
+# Exemple à fusionner avec le Caddyfile actuel du VPS (ne pas copier tel quel).
+# Caddy n'écrit de journal d'accès que si un bloc `log` est présent : n'en ajoute pas
+# pour ce site (anonymat : aucune IP enregistrée).
+towerstats.cresma.fr {
+	encode gzip
+
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		-Server
+	}
+
+	# Le mod signe ses envois : pas de mot de passe ici (contrat §1).
+	@ingest path /api/snapshots
+	handle @ingest {
+		request_body {
+			max_size 64KB
+		}
+		reverse_proxy 127.0.0.1:8000
+	}
+
+	# Le reste du site garde le mot de passe actuel (reprendre la ligne existante).
+	handle {
+		basic_auth {
+			# utilisateur  hash-bcrypt-existant
+		}
+		reverse_proxy 127.0.0.1:8000
+	}
+}

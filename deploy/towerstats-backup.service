@@ -1,0 +1,15 @@
+[Unit]
+Description=towerstats : sauvegarde de la base SQLite
+
+[Service]
+Type=oneshot
+User=towerstats
+Group=towerstats
+WorkingDirectory=/opt/towerstats
+EnvironmentFile=/etc/towerstats/env
+ExecStart=/opt/towerstats/.venv/bin/python -m src.cli backup --dir /var/lib/towerstats/backups --keep 14
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/towerstats
