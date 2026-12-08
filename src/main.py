@@ -6,7 +6,8 @@ import io
 import os
 import random
 
-from .data_manager import SessionDataManager
+from . import store
+from .data_manager import SessionDataManager  # noqa: F401  (tests patch src.main.SessionDataManager)
 from .config import (
     get_player_color,
     get_player_portrait,
@@ -14,12 +15,16 @@ from .config import (
 )
 from .page import build_page_context
 from .live_session import get_live_status_payload
+from .ingest_api import MAX_BODY_BYTES, bp as ingest_blueprint
 
 BASE_PATH = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 app = Flask(__name__, 
             template_folder=os.path.join(BASE_PATH, 'templates'),
             static_folder=os.path.join(BASE_PATH, 'static'))
+
+app.config['MAX_CONTENT_LENGTH'] = MAX_BODY_BYTES
+app.register_blueprint(ingest_blueprint)
 
 app.jinja_env.globals['get_player_color'] = get_player_color
 app.jinja_env.globals['get_player_portrait'] = get_player_portrait
@@ -43,10 +48,28 @@ def capitalize_first_filter(s):
 
 
 def _load_sessions():
-    """Fetch, correct and return the full session list."""
-    data_manager = SessionDataManager()
-    data_manager.load_all()
-    return data_manager.get_sessions()
+    """Corrected sessions, from the sheet CSV or SQLite (TOWERSTATS_SOURCE=csv|sqlite)."""
+    return store.load_sessions()
+
+
+def _api_error(status, reason):
+    return jsonify({'ok': False, 'reason': reason, 'detail': ''}), status
+
+
+@app.errorhandler(404)
+@app.errorhandler(405)
+def not_found(error):
+    """JSON 404 under /api/ (contract: any other path than /api/snapshots); default page elsewhere."""
+    if request.path.startswith('/api/'):
+        return _api_error(404, 'not_found')
+    return error
+
+
+@app.errorhandler(413)
+def too_large(error):
+    if request.path.startswith('/api/'):
+        return _api_error(413, 'too_large')
+    return error
 
 
 @app.route('/api/live')

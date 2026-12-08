@@ -12,11 +12,13 @@ if BASE_DIR not in sys.path:
 @pytest.fixture
 def db_conn(tmp_path, monkeypatch):
     """Fresh SQLite database, also used by the Flask app through store.connection()."""
-    from src import db, store
+    from src import db, ingest_api, store
 
     path = str(tmp_path / "towerstats.db")
     monkeypatch.setenv(db.DB_ENV, path)
     store.reset_connection()
+    ingest_api.ip_limiter.reset()
+    ingest_api.key_limiter.reset()
     conn = store.connection()
     yield conn
     store.reset_connection()
