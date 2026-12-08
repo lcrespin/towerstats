@@ -11,6 +11,20 @@ GAME_MODES = {
 }
 
 
+# Modes the mod may send (ingest contract §5.4, strict profile). Display still uses GAME_MODES.
+INGEST_MODES = (
+    'HeadHunters',
+    '13',
+    'LastManStanding',
+    'Power/Power',
+    'Soccer/SOCCER',
+    'Custom',
+    'Shift/Shift',
+    'Scroll/Scroll',
+    'CaptureTheFlag/Capture the Flag',
+)
+
+
 def normalize_game_mode(raw: str | None) -> str:
     """Return a known game mode id; default to HeadHunters for missing/unknown values."""
     if raw and raw in GAME_MODES:

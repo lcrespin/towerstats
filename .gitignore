@@ -11,6 +11,10 @@ ENV/
 
 # Local data files
 data.csv
+instance/
+*.db
+*.db-wal
+*.db-shm
 
 # IDE
 .vscode/
@@ -27,7 +31,6 @@ Thumbs.db
 *.json
 !requirements.txt
 !docs/*.json
-!tests/reference/**
 !tests/reference/**
 
 # Logs
