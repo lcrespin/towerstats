@@ -227,8 +227,10 @@ compteurs de l'import.
 
 ## 9. Côté mod (résumé)
 
-- Réglages dans `ModFile/settings.json` (ignoré par git) : adresse d'ingestion, identifiant
-  de clé, secret. **Absents = envoi désactivé**, le mod se comporte exactement comme avant.
+- Réglages d'envoi dans un fichier à part, `towerstats.json`, placé dans le dossier de sauvegarde
+  du mod (`FortRise\Saves\WinCounters\`), **jamais dans `ModFile/`** : adresse d'ingestion (URL
+  complète `…/api/snapshots`), identifiant de clé, secret. **Fichier absent ou incomplet = envoi
+  désactivé**, le mod se comporte exactement comme avant. `ModFile/settings.json` n'est pas modifié.
 - Envoi en arrière-plan, jamais sur le fil du jeu. Délais : 5 s pour se connecter, 10 s en tout.
 - Nouvel essai seulement après une erreur réseau, un délai dépassé, un 429 ou un 5xx : 3 essais
   au plus, à 10 s, 60 s puis 300 s environ (avec un léger hasard), en respectant `Retry-After`

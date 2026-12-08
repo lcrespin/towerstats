@@ -65,7 +65,7 @@ sudo -u towerstats env $(sudo cat /etc/towerstats/env | xargs) .venv/bin/python 
 ```bash
 sudo -u towerstats env $(sudo cat /etc/towerstats/env | xargs) .venv/bin/python -m src.cli keys create
 ```
-Le secret ne s'affiche **qu'une fois** : copie-le directement dans `ModFile/settings.json` du PC
+Le secret ne s'affiche **qu'une fois** : copie-le directement dans `FortRise\Saves\WinCounters\towerstats.json` du PC
 concerné. Une clé par PC (`k1` chez toi, `k2` chez ton ami…). Pour en couper une :
 `... -m src.cli keys revoke k2`.
 
