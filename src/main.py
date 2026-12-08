@@ -3,8 +3,11 @@
 import functions_framework  # type: ignore
 from flask import Flask, render_template, request, jsonify  # type: ignore
 import io
+import logging
 import os
 import random
+
+from werkzeug.middleware.proxy_fix import ProxyFix  # type: ignore
 
 from . import store
 from .data_manager import SessionDataManager  # noqa: F401  (tests patch src.main.SessionDataManager)
@@ -16,6 +19,7 @@ from .config import (
 from .page import build_page_context
 from .live_session import get_live_status_payload
 from .ingest_api import MAX_BODY_BYTES, bp as ingest_blueprint
+from .ratelimit import RateLimiter
 
 BASE_PATH = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -25,6 +29,58 @@ app = Flask(__name__,
 
 app.config['MAX_CONTENT_LENGTH'] = MAX_BODY_BYTES
 app.register_blueprint(ingest_blueprint)
+
+# Behind Caddy only (Gunicorn listens on 127.0.0.1): trust one proxy hop for the client IP,
+# which is used in memory for rate limiting and never stored.
+if os.environ.get('TOWERSTATS_PROXY') == '1':
+    app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1)
+
+logger = logging.getLogger('towerstats')
+
+PAGE_RATE_LIMIT_PER_MINUTE = 240
+page_limiter = RateLimiter(PAGE_RATE_LIMIT_PER_MINUTE, 60)
+
+CONTENT_SECURITY_POLICY = '; '.join([
+    "default-src 'self'",
+    "script-src 'self'",
+    "style-src 'self' 'unsafe-inline'",
+    "img-src 'self' data:",
+    "font-src 'self'",
+    "connect-src 'self'",
+    "object-src 'none'",
+    "frame-ancestors 'none'",
+    "base-uri 'none'",
+    "form-action 'self'",
+])
+SECURITY_HEADERS = {
+    'Content-Security-Policy': CONTENT_SECURITY_POLICY,
+    'X-Content-Type-Options': 'nosniff',
+    'X-Frame-Options': 'DENY',
+    'Referrer-Policy': 'no-referrer',
+    'Permissions-Policy': 'camera=(), microphone=(), geolocation=(), payment=(), usb=()',
+    'Cross-Origin-Opener-Policy': 'same-origin',
+}
+
+
+@app.before_request
+def limit_page_rate():
+    """Per-IP page limit (POST /api/snapshots has its own, stricter limits)."""
+    if request.path.startswith('/static/') or request.path == '/api/snapshots':
+        return None
+    wait = page_limiter.hit(request.remote_addr or '?')
+    if wait:
+        response = jsonify({'ok': False, 'reason': 'rate_limited', 'detail': ''})
+        response.status_code = 429
+        response.headers['Retry-After'] = str(wait)
+        return response
+    return None
+
+
+@app.after_request
+def add_security_headers(response):
+    for name, value in SECURITY_HEADERS.items():
+        response.headers.setdefault(name, value)
+    return response
 
 app.jinja_env.globals['get_player_color'] = get_player_color
 app.jinja_env.globals['get_player_portrait'] = get_player_portrait
@@ -77,8 +133,9 @@ def live_session_api():
     """JSON snapshot of the current live session, if any."""
     try:
         sessions = _load_sessions()
-    except Exception as e:
-        return jsonify({'error': str(e)}), 500
+    except Exception:
+        logger.exception('live: chargement des sessions impossible')
+        return jsonify({'error': 'données indisponibles'}), 500
     return jsonify(get_live_status_payload(sessions))
 
 
@@ -88,8 +145,9 @@ def flask_display_stats(path):
     """Homepage: load sessions, assemble page context, render the template."""
     try:
         sessions = _load_sessions()
-    except Exception as e:
-        return render_template('error.html', error_message=str(e)), 500
+    except Exception:
+        logger.exception('page: chargement des sessions impossible')
+        return render_template('error.html'), 500
 
     template_data, stats_manager = build_page_context(sessions, request.args)
     return render_template('index.html', **template_data, stats_manager=stats_manager)

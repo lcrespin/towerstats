@@ -9,16 +9,26 @@ if BASE_DIR not in sys.path:
     sys.path.insert(0, BASE_DIR)
 
 
+@pytest.fixture(autouse=True)
+def _fresh_page_rate_limit():
+    """The whole suite makes more page requests per minute than the site allows one visitor."""
+    from src import main
+
+    main.page_limiter.reset()
+    yield
+
+
 @pytest.fixture
 def db_conn(tmp_path, monkeypatch):
     """Fresh SQLite database, also used by the Flask app through store.connection()."""
-    from src import db, ingest_api, store
+    from src import db, ingest_api, main, store
 
     path = str(tmp_path / "towerstats.db")
     monkeypatch.setenv(db.DB_ENV, path)
     store.reset_connection()
     ingest_api.ip_limiter.reset()
     ingest_api.key_limiter.reset()
+    main.page_limiter.reset()
     conn = store.connection()
     yield conn
     store.reset_connection()

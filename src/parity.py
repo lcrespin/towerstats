@@ -71,6 +71,7 @@ def frozen_site(loader: SessionsLoader, now: datetime) -> Iterator[Any]:
         stack.enter_context(patch("src.live_session.datetime", FrozenDateTime))
         stack.enter_context(patch("src.page.load_win_messages", lambda *a, **k: FIXED_WIN_MESSAGES))
         stack.enter_context(patch.object(site, "_load_sessions", lambda *a, **k: loader()))
+        stack.enter_context(patch.object(site.page_limiter, "hit", lambda key: None))
         yield site.app.test_client()
 
 

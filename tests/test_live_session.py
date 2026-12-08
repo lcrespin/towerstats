@@ -151,7 +151,7 @@ def test_stale_page_shows_replay_button(_messages):
     assert 'id="live-button" class="live-button is-replay"' in html
     assert "live-button is-hidden" not in html
     assert ">REPLAY<" in html
-    assert "const liveActive = false;" in html
+    assert '"liveActive": false' in html
     assert "is-replay" in html
 
 

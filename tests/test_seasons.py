@@ -27,8 +27,8 @@ from src.stats_manager import SessionStatsManager, leaderboard_career_deltas
 
 
 def _latest_session_keys(html: str) -> list:
-    match = re.search(r'const allSessions = (.*?);\n', html)
-    sessions = json.loads(match.group(1))
+    match = re.search(r'<script type="application/json" id="page-data">(.*?)</script>', html, re.S)
+    sessions = json.loads(match.group(1))['allSessions']
     return [sessions[0]['session_select_id']] if sessions else []
 
 

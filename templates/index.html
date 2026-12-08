@@ -6,20 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TowerStats - Statistiques TowerFall Ascension</title>
     <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='images/favicon.ico') }}">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        'pixel': ['Press Start 2P', 'cursive'],
-                    },
-                }
-            }
-        }
-    </script>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/fonts.css') }}">
+    <script src="{{ url_for('static', filename='vendor/chart.umd.min.js') }}"></script>
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <!-- After style.css, like the former Tailwind CDN which injected its styles last. -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/tailwind.css') }}">
 </head>
 
 <body class="txt-base break-words">
@@ -870,28 +861,25 @@
         <p class="site-footer-sub">TowerStats · Soirée hebdo · Quarantenaires armés de flèches · {{ total_sessions }} sessions{% if not is_career_view %} · {{ season_period_label }}{% endif %}</p>
     </footer>
 
-    <script>
-        const rankingsByGroup = {{ rankings_by_group|tojson }};
-        const playerColors = {{ player_colors|tojson }};
-        const playerPortraits = {{ player_portraits|tojson }};
-        const isCareerView = {{ is_career_view|default(false)|tojson }};
-        const allSessions = {{ all_sessions_data|tojson }};
-        const liveSession = {{ live_session|tojson }};
-        const liveActive = {{ live_active|default(false)|tojson }};
-        const hasDetailedStats = {{ has_detailed_stats|tojson }};
-        const eveningCurveData = {{ evening_curve|tojson }};
-        const eloEvolutionData = {{ elo_evolution|tojson }};
-        const eloMatchEvolutionData = {{ elo_match_evolution|tojson }};
-        const winRateEvolutionData = {{ win_rate_evolution|tojson }};
-        const killRelationshipsData = {{ kill_relationships|tojson }};
-        const killRelationshipsTotalsData = {{ kill_relationships_totals|tojson }};
-        const allPlayersForMatrix = {{ all_players_for_matrix|tojson }};
-        const maxKillsInMatrix = {{ max_kills_in_matrix|tojson }};
-        let currentPage = 1;
-        const sessionsPerPage = 10;
-        let filteredSessions = allSessions.slice();
-        let totalPages = Math.ceil(filteredSessions.length / sessionsPerPage);
-    </script>
+    <script type="application/json" id="page-data">{{ {
+        'rankingsByGroup': rankings_by_group,
+        'playerColors': player_colors,
+        'playerPortraits': player_portraits,
+        'isCareerView': is_career_view|default(false),
+        'allSessions': all_sessions_data,
+        'liveSession': live_session,
+        'liveActive': live_active|default(false),
+        'hasDetailedStats': has_detailed_stats,
+        'eveningCurveData': evening_curve,
+        'eloEvolutionData': elo_evolution,
+        'eloMatchEvolutionData': elo_match_evolution,
+        'winRateEvolutionData': win_rate_evolution,
+        'killRelationshipsData': kill_relationships,
+        'killRelationshipsTotalsData': kill_relationships_totals,
+        'allPlayersForMatrix': all_players_for_matrix,
+        'maxKillsInMatrix': max_kills_in_matrix,
+    }|tojson }}</script>
+    <script src="{{ url_for('static', filename='js/page-data.js') }}"></script>
 
     <button type="button" id="scroll-top" class="scroll-top is-hidden" aria-label="Remonter en haut" aria-hidden="true">
         <span class="scroll-top-icon" aria-hidden="true"></span>
