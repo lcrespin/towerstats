@@ -72,6 +72,8 @@ def frozen_site(loader: SessionsLoader, now: datetime) -> Iterator[Any]:
         stack.enter_context(patch("src.page.load_win_messages", lambda *a, **k: FIXED_WIN_MESSAGES))
         stack.enter_context(patch.object(site, "_load_sessions", lambda *a, **k: loader()))
         stack.enter_context(patch.object(site.page_limiter, "hit", lambda key: None))
+        # The source menu is not data: pages are compared without it (references predate it).
+        stack.enter_context(patch.object(site, "_source_switch", lambda: None))
         yield site.app.test_client()
 
 

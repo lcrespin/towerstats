@@ -1,7 +1,7 @@
 """Flask app; display_stats is the Cloud Run / functions-framework entry."""
 
 import functions_framework  # type: ignore
-from flask import Flask, render_template, request, jsonify  # type: ignore
+from flask import Flask, g, render_template, request, jsonify  # type: ignore
 import io
 import logging
 import os
@@ -82,6 +82,52 @@ def add_security_headers(response):
         response.headers.setdefault(name, value)
     return response
 
+
+# Data source chosen from the site (filters panel): ?source=csv|sqlite, kept in a cookie.
+# Without a choice, TOWERSTATS_SOURCE applies.
+SOURCE_COOKIE = 'towerstats_source'
+SOURCE_LABELS = {store.SOURCE_CSV: 'Feuille Google (CSV)', store.SOURCE_SQLITE: 'Base SQLite'}
+
+
+def _request_source():
+    """Source for this request: ?source=, then the cookie, then TOWERSTATS_SOURCE."""
+    if 'data_source' in g:
+        return g.data_source
+    default = store.current_source()
+    wanted = (request.args.get('source') or request.cookies.get(SOURCE_COOKIE) or '').strip().lower()
+    source = wanted if wanted in store.SOURCES else default
+    # A visitor's choice never lands on a missing base (the default still fails loudly).
+    if source == store.SOURCE_SQLITE and source != default and not store.sqlite_available():
+        source = default
+    g.data_source = source
+    return source
+
+
+@app.after_request
+def remember_source(response):
+    """Keep the source picked in the filters panel for the following pages and /api/live."""
+    if (request.args.get('source') or '').strip().lower() in store.SOURCES and 'data_source' in g:
+        response.set_cookie(SOURCE_COOKIE, g.data_source, max_age=365 * 24 * 3600,
+                            httponly=True, samesite='Lax', secure=request.is_secure)
+    return response
+
+
+def _source_switch():
+    """Template data for the source menu of the filters panel."""
+    current = _request_source()
+    return {
+        'current': current,
+        'current_label': SOURCE_LABELS[current],
+        'default': store.current_source(),
+        'sqlite_available': store.sqlite_available(),
+        'labels': SOURCE_LABELS,
+    }
+
+
+@app.context_processor
+def inject_source_switch():
+    return {'source_switch': _source_switch() if request else None}
+
 app.jinja_env.globals['get_player_color'] = get_player_color
 app.jinja_env.globals['get_player_portrait'] = get_player_portrait
 app.jinja_env.globals['player_portraits'] = PLAYER_TO_PORTRAIT
@@ -104,8 +150,8 @@ def capitalize_first_filter(s):
 
 
 def _load_sessions():
-    """Corrected sessions, from the sheet CSV or SQLite (TOWERSTATS_SOURCE=csv|sqlite)."""
-    return store.load_sessions()
+    """Corrected sessions, from the sheet CSV or SQLite (choice of the visitor, else TOWERSTATS_SOURCE)."""
+    return store.load_sessions(_request_source())
 
 
 def _api_error(status, reason):

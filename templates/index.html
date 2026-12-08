@@ -55,7 +55,7 @@
                 <div class="season-switcher-caption">{{ season_period_label }}</div>
             </div>
             <div class="nav-arcade-bar">
-                <button type="button" id="toggle-date-picker" class="nav-hud-btn filter-toggle-button{% if selected_session_id or selected_group_id or selected_date_start or selected_date_end or selected_game_mode != default_game_mode %} has-filters{% endif %}" title="Filtrer les sessions" aria-label="Filtrer les sessions" aria-expanded="false" aria-controls="date-picker-popover">
+                <button type="button" id="toggle-date-picker" class="nav-hud-btn filter-toggle-button{% if selected_session_id or selected_group_id or selected_date_start or selected_date_end or selected_game_mode != default_game_mode or (source_switch and source_switch.current != source_switch.default) %} has-filters{% endif %}" title="Filtrer les sessions" aria-label="Filtrer les sessions" aria-expanded="false" aria-controls="date-picker-popover">
                     <span class="filter-toggle-icon" aria-hidden="true">🎚️</span>
                     <span class="filter-toggle-label">Filtres</span>
                 </button>
@@ -87,12 +87,13 @@
     </div>
     {% endif %}
 
-    {% if selected_session_id or selected_group_id or selected_date_start or selected_date_end or selected_game_mode != default_game_mode %}
+    {% set source_changed = source_switch and source_switch.current != source_switch.default %}{% if selected_session_id or selected_group_id or selected_date_start or selected_date_end or selected_game_mode != default_game_mode or source_changed %}
     <div class="active-filters-banner container mx-auto px-2 sm:px-4 md:px-6 lg:px-8" style="max-width: 1000px !important;">
         <div class="active-filters-inner">
             <span class="active-filters-title">Filtres appliqués :</span>
             <ul class="active-filters-list">
-                {% if selected_game_mode != default_game_mode %}
+                {% if source_changed %}<li>Source : {{ source_switch.current_label }}</li>
+                {% endif %}{% if selected_game_mode != default_game_mode %}
                 <li>Mode : {{ selected_game_mode_label }}</li>
                 {% endif %}
                 {% if selected_session_id %}
@@ -109,7 +110,7 @@
                 <li>Période : {% if selected_date_start %}{{ selected_date_start }}{% else %}—{% endif %} → {% if selected_date_end %}{{ selected_date_end }}{% else %}—{% endif %}</li>
                 {% endif %}
             </ul>
-            <a href="{{ reset_filters_url }}" class="active-filters-reset">Réinitialiser</a>
+            <a href="{{ reset_filters_url }}{% if source_switch and source_switch.current != source_switch.default %}&amp;source={{ source_switch.default }}{% endif %}" class="active-filters-reset">Réinitialiser</a>
         </div>
     </div>
     {% endif %}
@@ -777,7 +778,18 @@
                 <input type="hidden" name="season" value="{{ selected_season }}">
                 {% endif %}
                 <h3 id="date-picker-title" class="overlay-title">🎚️ Filtrer les sessions</h3>
-                <div class="date-picker-field">
+                {% if source_switch %}<div class="date-picker-field">
+                    <label for="source-select" class="form-label">Source des données</label>
+                    <div class="date-picker-select-wrapper">
+                        <select id="source-select" name="source" class="date-picker-select group-select">
+                            {% for source_id, source_label in source_switch.labels.items() %}
+                            <option value="{{ source_id }}" {% if source_id == source_switch.current %}selected{% endif %} {% if source_id == 'sqlite' and not source_switch.sqlite_available %}disabled{% endif %}>{{ source_label }}{% if source_id == source_switch.default %} — par défaut{% endif %}{% if source_id == 'sqlite' and not source_switch.sqlite_available %} (indisponible){% endif %}</option>
+                            {% endfor %}
+                        </select>
+                        <span class="date-picker-select-arrow">▼</span>
+                    </div>
+                </div>
+                {% endif %}<div class="date-picker-field">
                     <label for="game-mode-select" class="form-label">Mode de jeu</label>
                     <div class="date-picker-select-wrapper">
                         <select id="game-mode-select" name="gameMode" class="date-picker-select group-select">
@@ -823,7 +835,7 @@
                     </div>
                 </div>
                 <div class="date-picker-actions">
-                    <a href="{{ reset_filters_url }}" class="toggle-button toggle-button-secondary">Réinitialiser</a>
+                    <a href="{{ reset_filters_url }}{% if source_switch and source_switch.current != source_switch.default %}&amp;source={{ source_switch.default }}{% endif %}" class="toggle-button toggle-button-secondary">Réinitialiser</a>
                     <button type="submit" class="toggle-button">Appliquer</button>
                 </div>
             </form>

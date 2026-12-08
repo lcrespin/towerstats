@@ -121,6 +121,11 @@ sudo systemctl restart towerstats.service
 Retour arrière immédiat : remettre `csv` et redémarrer. La base continue d'être remplie dans les
 deux cas.
 
+`TOWERSTATS_SOURCE` n'est que la source **par défaut**. Chaque visiteur peut changer de source dans
+« 🎚️ Filtrer les sessions », menu « Source des données ». Son choix est gardé dans un cookie, et
+« Réinitialiser » le ramène à la source par défaut. Si la base est absente, le menu la marque
+« indisponible » et le site reste sur la feuille.
+
 ## 10. Mettre à jour le code plus tard (VPS)
 ```bash
 cd /opt/towerstats && sudo git pull --ff-only && sudo .venv/bin/pip install -r requirements.txt

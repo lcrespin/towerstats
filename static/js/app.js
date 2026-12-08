@@ -2555,6 +2555,18 @@ function initDatePickerToggle() {
         sessionSelect.addEventListener('change', syncDateInputsWithSessionSelect);
     }
 
+    // Switching the data source applies at once and keeps the filters of the current URL only:
+    // the date fields are pre-filled with the current source's range, which would hide the
+    // sessions only the other source has.
+    const sourceSelect = document.getElementById('source-select');
+    if (sourceSelect) {
+        sourceSelect.addEventListener('change', function() {
+            const params = new URLSearchParams(window.location.search);
+            params.set('source', sourceSelect.value);
+            window.location.search = params.toString();
+        });
+    }
+
     popover.querySelectorAll('input[type="date"]').forEach(function(input) {
         input.addEventListener('click', function(e) {
             e.preventDefault();

@@ -15,6 +15,7 @@ from .derive import ensure_current
 SOURCE_ENV = "TOWERSTATS_SOURCE"
 SOURCE_CSV = "csv"
 SOURCE_SQLITE = "sqlite"
+SOURCES = (SOURCE_CSV, SOURCE_SQLITE)
 
 _lock = threading.Lock()
 _conn = None
@@ -25,6 +26,12 @@ _cache: Dict[str, Any] = {"build_id": None, "sessions": []}
 def current_source() -> str:
     value = (os.environ.get(SOURCE_ENV) or SOURCE_CSV).strip().lower()
     return SOURCE_SQLITE if value == SOURCE_SQLITE else SOURCE_CSV
+
+
+def sqlite_available() -> bool:
+    """True when the SQLite base file exists (never creates it)."""
+    path = db.db_path()
+    return path == ":memory:" or os.path.exists(path)
 
 
 def connection():
@@ -74,9 +81,12 @@ class DatabaseUnavailable(RuntimeError):
     pass
 
 
-def load_sessions() -> List[Dict[str, Any]]:
-    """No silent fallback to the CSV: a missing or empty base is an error the logs must show."""
-    if current_source() == SOURCE_SQLITE:
+def load_sessions(source: Optional[str] = None) -> List[Dict[str, Any]]:
+    """No silent fallback to the CSV: a missing or empty base is an error the logs must show.
+
+    source: "csv" or "sqlite" chosen for this request; None = TOWERSTATS_SOURCE.
+    """
+    if (source or current_source()) == SOURCE_SQLITE:
         path = db.db_path()
         if path != ":memory:" and not os.path.exists(path):
             raise DatabaseUnavailable(f"TOWERSTATS_SOURCE=sqlite mais base SQLite introuvable : {path}")
