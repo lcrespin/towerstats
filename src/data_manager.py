@@ -43,33 +43,43 @@ class SessionDataManager:
             else:
                 csv_data = _download_csv(self.csv_url)
 
-            csv_reader = csv.DictReader(io.StringIO(csv_data))
-            sessions = []
-
-            for row in csv_reader:
-                if not row.get('value'):
-                    continue
-
-                try:
-                    data = json.loads(row['value'])
-                    session = {
-                        'id': '',
-                        'date': row['date'],
-                        'data': data
-                    }
-                    SessionDataManager.normalize_session_players(session)
-                    calculated_id = SessionDataManager.calculate_session_id_from_players(session)
-                    if not calculated_id:
-                        continue
-                    session['id'] = calculated_id
-                    session['mode'] = normalize_game_mode(data.get('mode'))
-                    sessions.append(session)
-                except json.JSONDecodeError:
-                    continue
-            
-            self.sessions = sessions
+            self.sessions = SessionDataManager.parse_rows(csv.DictReader(io.StringIO(csv_data)))
         except Exception as e:
             raise Exception(f"Erreur lors de la récupération des données: {e}")
+
+    @staticmethod
+    def parse_rows(rows) -> List[Dict[str, Any]]:
+        """Sheet rows ({'date', 'value', ...}) to sessions; rows with bad JSON or undeclared players are skipped."""
+        sessions = []
+        for row in rows:
+            if not row.get('value'):
+                continue
+
+            try:
+                data = json.loads(row['value'])
+                session = {
+                    'id': '',
+                    'date': row['date'],
+                    'data': data
+                }
+                SessionDataManager.normalize_session_players(session)
+                calculated_id = SessionDataManager.calculate_session_id_from_players(session)
+                if not calculated_id:
+                    continue
+                session['id'] = calculated_id
+                session['mode'] = normalize_game_mode(data.get('mode'))
+                sessions.append(session)
+            except json.JSONDecodeError:
+                continue
+        return sessions
+
+    def load_rows(self, rows) -> None:
+        """Same pipeline as load_all, from rows already in hand (the SQLite source)."""
+        self.sessions = SessionDataManager.parse_rows(rows)
+        self.filter_sessions()
+        self.correct_sessions()
+        self.recompute_totals_from_today()
+        self.sessions.sort(key=lambda x: x['date'], reverse=True)
 
     def filter_sessions(self) -> None:
         """Drop the pre-midnight half of a session that continues after 00:00."""
