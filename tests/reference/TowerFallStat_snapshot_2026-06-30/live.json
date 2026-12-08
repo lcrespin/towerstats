@@ -1,0 +1,583 @@
+{
+ "body": {
+  "live": true,
+  "session": {
+   "date": "2026-06-24",
+   "details": {
+    "ahead_matrix": {
+     "BENOIT": {
+      "DAVID": 7,
+      "ERIC": 5,
+      "LOUIS": 4
+     },
+     "DAVID": {
+      "BENOIT": 8,
+      "ERIC": 5,
+      "LOUIS": 4
+     },
+     "ERIC": {
+      "BENOIT": 11,
+      "DAVID": 9,
+      "LOUIS": 7
+     },
+     "LOUIS": {
+      "BENOIT": 13,
+      "DAVID": 9,
+      "ERIC": 8
+     }
+    },
+    "awards": [
+     {
+      "emoji": "🏹",
+      "holders": [
+       [
+        "LOUIS"
+       ]
+      ],
+      "title": "Meilleur tueur",
+      "unit": "kills",
+      "value": 145
+     },
+     {
+      "emoji": "🔥",
+      "holders": [
+       [
+        "LOUIS"
+       ]
+      ],
+      "title": "Meilleure série",
+      "unit": "victoires d'affilée",
+      "value": 2
+     },
+     {
+      "emoji": "🎯",
+      "holders": [
+       [
+        "LOUIS",
+        "ERIC"
+       ]
+      ],
+      "title": "Bourreau",
+      "unit": "kills sur la même cible",
+      "value": 53
+     },
+     {
+      "emoji": "💥",
+      "holders": [
+       [
+        "DAVID"
+       ]
+      ],
+      "title": "Kamikaze",
+      "unit": "auto-kills",
+      "value": 12
+     },
+     {
+      "emoji": "🧊",
+      "holders": [
+       [
+        "LOUIS"
+       ]
+      ],
+      "title": "Clutch",
+      "unit": "matchs serrés",
+      "value": 2
+     },
+     {
+      "emoji": "📈",
+      "holders": [
+       [
+        "DAVID"
+       ],
+       [
+        "ERIC"
+       ],
+       [
+        "LOUIS"
+       ]
+      ],
+      "title": "Comeback",
+      "unit": "victoires de plus en 2e mi-temps",
+      "value": 1
+     }
+    ],
+    "combat": {
+     "BENOIT": {
+      "death": 143,
+      "kill": 118,
+      "killBy": {
+       "BENOIT": 7,
+       "DAVID": 39,
+       "ERIC": 51,
+       "LOUIS": 43
+      },
+      "killFrom": {
+       "Arrow": 102,
+       "Brambles": 6,
+       "Explosion": 8,
+       "JumpedOn": 23,
+       "Squish": 4
+      },
+      "self": 7
+     },
+     "DAVID": {
+      "death": 132,
+      "kill": 125,
+      "killBy": {
+       "BENOIT": 34,
+       "DAVID": 12,
+       "ERIC": 41,
+       "LOUIS": 44
+      },
+      "killFrom": {
+       "Arrow": 91,
+       "Brambles": 8,
+       "Explosion": 5,
+       "FallingObject": 1,
+       "JumpedOn": 24,
+       "Lava": 1,
+       "Squish": 2
+      },
+      "self": 12
+     },
+     "ERIC": {
+      "death": 134,
+      "kill": 144,
+      "killBy": {
+       "BENOIT": 36,
+       "DAVID": 36,
+       "ERIC": 8,
+       "LOUIS": 53
+      },
+      "killFrom": {
+       "Arrow": 100,
+       "Brambles": 4,
+       "Explosion": 7,
+       "JumpedOn": 22,
+       "Squish": 1
+      },
+      "self": 8
+     },
+     "LOUIS": {
+      "death": 129,
+      "kill": 145,
+      "killBy": {
+       "BENOIT": 41,
+       "DAVID": 38,
+       "ERIC": 44,
+       "LOUIS": 5
+      },
+      "killFrom": {
+       "Arrow": 96,
+       "Brambles": 9,
+       "Explosion": 2,
+       "JumpedOn": 19,
+       "Lava": 1,
+       "Miasma": 1,
+       "Shock": 1
+      },
+      "self": 5
+     }
+    },
+    "hour": 23,
+    "lead_changes": 2,
+    "match_count": 17,
+    "matches": [
+     {
+      "kind": "normal",
+      "margin": 2,
+      "scores": {
+       "BENOIT": 10,
+       "DAVID": 7,
+       "ERIC": 8,
+       "LOUIS": 7
+      },
+      "target": 10,
+      "winner": "BENOIT"
+     },
+     {
+      "kind": "normal",
+      "margin": 2,
+      "scores": {
+       "BENOIT": 8,
+       "DAVID": 4,
+       "ERIC": 10,
+       "LOUIS": 2
+      },
+      "target": 10,
+      "winner": "ERIC"
+     },
+     {
+      "kind": "blowout",
+      "margin": 3,
+      "scores": {
+       "BENOIT": 7,
+       "DAVID": 7,
+       "ERIC": 7,
+       "LOUIS": 10
+      },
+      "target": 10,
+      "winner": "LOUIS"
+     },
+     {
+      "kind": "normal",
+      "margin": 2,
+      "scores": {
+       "BENOIT": 3,
+       "DAVID": 3,
+       "ERIC": 10,
+       "LOUIS": 8
+      },
+      "target": 10,
+      "winner": "ERIC"
+     },
+     {
+      "kind": "close",
+      "margin": 1,
+      "scores": {
+       "BENOIT": 5,
+       "DAVID": 10,
+       "ERIC": 9,
+       "LOUIS": 7
+      },
+      "target": 10,
+      "winner": "DAVID"
+     },
+     {
+      "kind": "blowout",
+      "margin": 5,
+      "scores": {
+       "BENOIT": 4,
+       "DAVID": 5,
+       "ERIC": 3,
+       "LOUIS": 10
+      },
+      "target": 10,
+      "winner": "LOUIS"
+     },
+     {
+      "kind": "close",
+      "margin": 1,
+      "scores": {
+       "BENOIT": 5,
+       "DAVID": 6,
+       "ERIC": 10,
+       "LOUIS": 11
+      },
+      "target": 10,
+      "winner": "LOUIS"
+     },
+     {
+      "kind": "blowout",
+      "margin": 6,
+      "scores": {
+       "BENOIT": 10,
+       "DAVID": 4,
+       "ERIC": 4,
+       "LOUIS": 4
+      },
+      "target": 10,
+      "winner": "BENOIT"
+     },
+     {
+      "kind": "blowout",
+      "margin": 3,
+      "scores": {
+       "BENOIT": 2,
+       "DAVID": 7,
+       "ERIC": 11,
+       "LOUIS": 8
+      },
+      "target": 10,
+      "winner": "ERIC"
+     },
+     {
+      "kind": "normal",
+      "margin": 2,
+      "scores": {
+       "BENOIT": 3,
+       "DAVID": 10,
+       "ERIC": 7,
+       "LOUIS": 8
+      },
+      "target": 10,
+      "winner": "DAVID"
+     },
+     {
+      "kind": "blowout",
+      "margin": 6,
+      "scores": {
+       "BENOIT": 4,
+       "DAVID": 3,
+       "ERIC": 1,
+       "LOUIS": 10
+      },
+      "target": 10,
+      "winner": "LOUIS"
+     },
+     {
+      "kind": "blowout",
+      "margin": 4,
+      "scores": {
+       "BENOIT": 5,
+       "DAVID": 6,
+       "ERIC": 6,
+       "LOUIS": 10
+      },
+      "target": 10,
+      "winner": "LOUIS"
+     },
+     {
+      "kind": "blowout",
+      "margin": 4,
+      "scores": {
+       "BENOIT": 5,
+       "DAVID": 10,
+       "ERIC": 6,
+       "LOUIS": 6
+      },
+      "target": 10,
+      "winner": "DAVID"
+     },
+     {
+      "kind": "close",
+      "margin": 1,
+      "scores": {
+       "BENOIT": 10,
+       "DAVID": 5,
+       "ERIC": 11,
+       "LOUIS": 5
+      },
+      "target": 10,
+      "winner": "ERIC"
+     },
+     {
+      "kind": "normal",
+      "margin": 2,
+      "scores": {
+       "BENOIT": 7,
+       "DAVID": 2,
+       "ERIC": 8,
+       "LOUIS": 10
+      },
+      "target": 10,
+      "winner": "LOUIS"
+     },
+     {
+      "kind": "close",
+      "margin": 1,
+      "scores": {
+       "BENOIT": 9,
+       "DAVID": 6,
+       "ERIC": 8,
+       "LOUIS": 10
+      },
+      "target": 10,
+      "winner": "LOUIS"
+     },
+     {
+      "kind": "normal",
+      "margin": 2,
+      "scores": {
+       "BENOIT": 5,
+       "DAVID": 8,
+       "ERIC": 10,
+       "LOUIS": 8
+      },
+      "target": 10,
+      "winner": "ERIC"
+     }
+    ],
+    "scoreboard": [
+     {
+      "leader": "BENOIT",
+      "wins": {
+       "BENOIT": 1,
+       "DAVID": 0,
+       "ERIC": 0,
+       "LOUIS": 0
+      }
+     },
+     {
+      "leader": null,
+      "wins": {
+       "BENOIT": 1,
+       "DAVID": 0,
+       "ERIC": 1,
+       "LOUIS": 0
+      }
+     },
+     {
+      "leader": null,
+      "wins": {
+       "BENOIT": 1,
+       "DAVID": 0,
+       "ERIC": 1,
+       "LOUIS": 1
+      }
+     },
+     {
+      "leader": "ERIC",
+      "wins": {
+       "BENOIT": 1,
+       "DAVID": 0,
+       "ERIC": 2,
+       "LOUIS": 1
+      }
+     },
+     {
+      "leader": "ERIC",
+      "wins": {
+       "BENOIT": 1,
+       "DAVID": 1,
+       "ERIC": 2,
+       "LOUIS": 1
+      }
+     },
+     {
+      "leader": null,
+      "wins": {
+       "BENOIT": 1,
+       "DAVID": 1,
+       "ERIC": 2,
+       "LOUIS": 2
+      }
+     },
+     {
+      "leader": "LOUIS",
+      "wins": {
+       "BENOIT": 1,
+       "DAVID": 1,
+       "ERIC": 2,
+       "LOUIS": 3
+      }
+     },
+     {
+      "leader": "LOUIS",
+      "wins": {
+       "BENOIT": 2,
+       "DAVID": 1,
+       "ERIC": 2,
+       "LOUIS": 3
+      }
+     },
+     {
+      "leader": null,
+      "wins": {
+       "BENOIT": 2,
+       "DAVID": 1,
+       "ERIC": 3,
+       "LOUIS": 3
+      }
+     },
+     {
+      "leader": null,
+      "wins": {
+       "BENOIT": 2,
+       "DAVID": 2,
+       "ERIC": 3,
+       "LOUIS": 3
+      }
+     },
+     {
+      "leader": "LOUIS",
+      "wins": {
+       "BENOIT": 2,
+       "DAVID": 2,
+       "ERIC": 3,
+       "LOUIS": 4
+      }
+     },
+     {
+      "leader": "LOUIS",
+      "wins": {
+       "BENOIT": 2,
+       "DAVID": 2,
+       "ERIC": 3,
+       "LOUIS": 5
+      }
+     },
+     {
+      "leader": "LOUIS",
+      "wins": {
+       "BENOIT": 2,
+       "DAVID": 3,
+       "ERIC": 3,
+       "LOUIS": 5
+      }
+     },
+     {
+      "leader": "LOUIS",
+      "wins": {
+       "BENOIT": 2,
+       "DAVID": 3,
+       "ERIC": 4,
+       "LOUIS": 5
+      }
+     },
+     {
+      "leader": "LOUIS",
+      "wins": {
+       "BENOIT": 2,
+       "DAVID": 3,
+       "ERIC": 4,
+       "LOUIS": 6
+      }
+     },
+     {
+      "leader": "LOUIS",
+      "wins": {
+       "BENOIT": 2,
+       "DAVID": 3,
+       "ERIC": 4,
+       "LOUIS": 7
+      }
+     },
+     {
+      "leader": "LOUIS",
+      "wins": {
+       "BENOIT": 2,
+       "DAVID": 3,
+       "ERIC": 5,
+       "LOUIS": 7
+      }
+     }
+    ],
+    "target": 10
+   },
+   "formatted_date": "24/06/2026",
+   "game_mode": "HeadHunters",
+   "game_mode_label": "Head Hunters",
+   "group": "BENOIT-DAVID-ERIC-LOUIS",
+   "id": "BENOIT-DAVID-ERIC-LOUIS",
+   "players": [
+    {
+     "name": "LOUIS",
+     "rank": 1,
+     "today": 7,
+     "total": 81
+    },
+    {
+     "name": "ERIC",
+     "rank": 2,
+     "today": 5,
+     "total": 74
+    },
+    {
+     "name": "DAVID",
+     "rank": 3,
+     "today": 3,
+     "total": 66
+    },
+    {
+     "name": "BENOIT",
+     "rank": 4,
+     "today": 2,
+     "total": 29
+    }
+   ],
+   "session_select_id": "2026-06-24|BENOIT-DAVID-ERIC-LOUIS|HeadHunters"
+  }
+ },
+ "status": 200
+}

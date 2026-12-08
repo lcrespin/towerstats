@@ -1,0 +1,6693 @@
+[
+ {
+  "data": {
+   "date": "2026-04-23-00",
+   "matchsResults": [
+    {
+     "BENOIT": 3,
+     "DAVID": 8,
+     "LOUIS": 3
+    },
+    {
+     "BENOIT": 7,
+     "DAVID": 3,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 4,
+     "DAVID": 3,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 5,
+     "DAVID": 8,
+     "LOUIS": 7
+    },
+    {
+     "BENOIT": 8,
+     "DAVID": 4,
+     "LOUIS": 7
+    },
+    {
+     "BENOIT": 4,
+     "DAVID": 9,
+     "LOUIS": 7
+    },
+    {
+     "BENOIT": 3,
+     "DAVID": 4,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 3,
+     "DAVID": 4,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 8,
+     "DAVID": 4,
+     "LOUIS": 2
+    },
+    {
+     "BENOIT": 8,
+     "DAVID": 7,
+     "LOUIS": 2
+    },
+    {
+     "BENOIT": 5,
+     "DAVID": 9,
+     "LOUIS": 2
+    },
+    {
+     "BENOIT": 1,
+     "DAVID": 8,
+     "LOUIS": 4
+    },
+    {
+     "BENOIT": 5,
+     "DAVID": 4,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 8,
+     "DAVID": 3,
+     "LOUIS": 3
+    },
+    {
+     "BENOIT": 6,
+     "DAVID": 3,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 7,
+     "DAVID": 7,
+     "LOUIS": 9
+    },
+    {
+     "BENOIT": 1,
+     "DAVID": 8,
+     "LOUIS": 7
+    },
+    {
+     "BENOIT": 4,
+     "DAVID": 8,
+     "LOUIS": 4
+    },
+    {
+     "BENOIT": 7,
+     "DAVID": 6,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 3,
+     "DAVID": 8,
+     "LOUIS": 3
+    },
+    {
+     "BENOIT": 9,
+     "DAVID": 6,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 1,
+     "DAVID": 3,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 3,
+     "DAVID": 2,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 4,
+     "DAVID": 8,
+     "LOUIS": 4
+    },
+    {
+     "BENOIT": 8,
+     "DAVID": 2,
+     "LOUIS": 5
+    },
+    {
+     "BENOIT": 8,
+     "DAVID": 6,
+     "LOUIS": 0
+    },
+    {
+     "BENOIT": 5,
+     "DAVID": 8,
+     "LOUIS": 6
+    },
+    {
+     "BENOIT": 3,
+     "DAVID": 8,
+     "LOUIS": 7
+    },
+    {
+     "BENOIT": 1,
+     "DAVID": 3,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 1,
+     "DAVID": 2,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 8,
+     "DAVID": 5,
+     "LOUIS": 4
+    },
+    {
+     "BENOIT": 8,
+     "DAVID": 3,
+     "LOUIS": 4
+    },
+    {
+     "BENOIT": 5,
+     "DAVID": 7,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 4,
+     "DAVID": 8,
+     "LOUIS": 4
+    },
+    {
+     "BENOIT": 4,
+     "DAVID": 6,
+     "LOUIS": 8
+    }
+   ],
+   "today": {
+    "BENOIT": {
+     "death": 185,
+     "kill": 153,
+     "killBy": {
+      "BENOIT": 9,
+      "DAVID": 84,
+      "LOUIS": 90
+     },
+     "killFrom": {
+      "Arrow": 142,
+      "Brambles": 1,
+      "Explosion": 9,
+      "FallingObject": 2,
+      "JumpedOn": 27,
+      "Lava": 1,
+      "SpikeBall": 1,
+      "Squish": 2
+     },
+     "self": 9,
+     "win": 8
+    },
+    "DAVID": {
+     "death": 151,
+     "kill": 166,
+     "killBy": {
+      "BENOIT": 75,
+      "DAVID": 7,
+      "LOUIS": 68
+     },
+     "killFrom": {
+      "Arrow": 120,
+      "Explosion": 5,
+      "FallingObject": 1,
+      "JumpedOn": 22,
+      "Miasma": 1,
+      "Shock": 2
+     },
+     "self": 7,
+     "win": 9
+    },
+    "LOUIS": {
+     "death": 154,
+     "kill": 164,
+     "killBy": {
+      "BENOIT": 69,
+      "DAVID": 75,
+      "LOUIS": 6
+     },
+     "killFrom": {
+      "Arrow": 115,
+      "Brambles": 1,
+      "Explosion": 3,
+      "FallingObject": 1,
+      "JumpedOn": 29,
+      "Miasma": 3,
+      "Shock": 1,
+      "SpikeBall": 1
+     },
+     "self": 6,
+     "win": 10
+    }
+   },
+   "todayWin": {
+    "BENOIT": 8,
+    "DAVID": 9,
+    "LOUIS": 10
+   },
+   "total": {
+    "BENOIT": {
+     "death": 511,
+     "kill": 413,
+     "killBy": {
+      "BENOIT": 25,
+      "DAVID": 251,
+      "LOUIS": 229
+     },
+     "killFrom": {
+      "Arrow": 382,
+      "Brambles": 9,
+      "Explosion": 26,
+      "FallingObject": 4,
+      "JumpedOn": 78,
+      "Lava": 4,
+      "SpikeBall": 4,
+      "Squish": 4
+     },
+     "self": 25,
+     "win": 16
+    },
+    "DAVID": {
+     "death": 442,
+     "kill": 477,
+     "killBy": {
+      "BENOIT": 190,
+      "DAVID": 27,
+      "LOUIS": 222
+     },
+     "killFrom": {
+      "Arrow": 334,
+      "Brambles": 8,
+      "Explosion": 15,
+      "FallingObject": 4,
+      "JumpedOn": 71,
+      "Lava": 1,
+      "Miasma": 2,
+      "Shock": 3,
+      "Squish": 4
+     },
+     "self": 27,
+     "win": 28
+    },
+    "LOUIS": {
+     "death": 421,
+     "kill": 468,
+     "killBy": {
+      "BENOIT": 198,
+      "DAVID": 199,
+      "LOUIS": 17
+     },
+     "killFrom": {
+      "Arrow": 329,
+      "Brambles": 3,
+      "Explosion": 11,
+      "FallingObject": 4,
+      "JumpedOn": 66,
+      "Miasma": 4,
+      "Shock": 1,
+      "SpikeBall": 3
+     },
+     "self": 17,
+     "win": 30
+    }
+   },
+   "totalWin": {
+    "BENOIT": 16,
+    "DAVID": 28,
+    "LOUIS": 30
+   },
+   "version": "v4"
+  },
+  "date": "2026-04-23",
+  "id": "BENOIT-DAVID-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-04-23-00",
+   "matchsResults": [
+    {
+     "BENOIT": 3,
+     "DAVID": 8,
+     "LOUIS": 3
+    },
+    {
+     "BENOIT": 7,
+     "DAVID": 3,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 4,
+     "DAVID": 3,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 5,
+     "DAVID": 8,
+     "LOUIS": 7
+    },
+    {
+     "BENOIT": 8,
+     "DAVID": 4,
+     "LOUIS": 7
+    },
+    {
+     "BENOIT": 4,
+     "DAVID": 9,
+     "LOUIS": 7
+    },
+    {
+     "BENOIT": 3,
+     "DAVID": 4,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 3,
+     "DAVID": 4,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 8,
+     "DAVID": 4,
+     "LOUIS": 2
+    },
+    {
+     "BENOIT": 8,
+     "DAVID": 7,
+     "LOUIS": 2
+    },
+    {
+     "BENOIT": 5,
+     "DAVID": 9,
+     "LOUIS": 2
+    },
+    {
+     "BENOIT": 1,
+     "DAVID": 8,
+     "LOUIS": 4
+    },
+    {
+     "BENOIT": 5,
+     "DAVID": 4,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 8,
+     "DAVID": 3,
+     "LOUIS": 3
+    },
+    {
+     "BENOIT": 6,
+     "DAVID": 3,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 7,
+     "DAVID": 7,
+     "LOUIS": 9
+    },
+    {
+     "BENOIT": 1,
+     "DAVID": 8,
+     "LOUIS": 7
+    },
+    {
+     "BENOIT": 4,
+     "DAVID": 8,
+     "LOUIS": 4
+    },
+    {
+     "BENOIT": 7,
+     "DAVID": 6,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 3,
+     "DAVID": 8,
+     "LOUIS": 3
+    },
+    {
+     "BENOIT": 9,
+     "DAVID": 6,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 1,
+     "DAVID": 3,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 3,
+     "DAVID": 2,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 4,
+     "DAVID": 8,
+     "LOUIS": 4
+    },
+    {
+     "BENOIT": 8,
+     "DAVID": 2,
+     "LOUIS": 5
+    },
+    {
+     "BENOIT": 8,
+     "DAVID": 6,
+     "LOUIS": 0
+    },
+    {
+     "BENOIT": 5,
+     "DAVID": 8,
+     "LOUIS": 6
+    },
+    {
+     "BENOIT": 3,
+     "DAVID": 8,
+     "LOUIS": 7
+    },
+    {
+     "BENOIT": 1,
+     "DAVID": 3,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 1,
+     "DAVID": 2,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 8,
+     "DAVID": 5,
+     "LOUIS": 4
+    },
+    {
+     "BENOIT": 8,
+     "DAVID": 3,
+     "LOUIS": 4
+    },
+    {
+     "BENOIT": 5,
+     "DAVID": 7,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 4,
+     "DAVID": 8,
+     "LOUIS": 4
+    },
+    {
+     "BENOIT": 4,
+     "DAVID": 6,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 2,
+     "LOUIS": 5
+    },
+    {
+     "BENOIT": 5,
+     "LOUIS": 1
+    },
+    {
+     "BENOIT": 4,
+     "LOUIS": 5
+    },
+    {
+     "BENOIT": 1,
+     "LOUIS": 5
+    },
+    {
+     "BENOIT": 3,
+     "LOUIS": 5
+    },
+    {
+     "BENOIT": 5,
+     "LOUIS": 4
+    },
+    {
+     "BENOIT": 2,
+     "LOUIS": 5
+    },
+    {
+     "BENOIT": 3,
+     "LOUIS": 5
+    },
+    {
+     "BENOIT": 3,
+     "LOUIS": 5
+    },
+    {
+     "BENOIT": 3,
+     "LOUIS": 5
+    }
+   ],
+   "today": {
+    "BENOIT": {
+     "death": 47,
+     "kill": 35,
+     "killBy": {
+      "BENOIT": 2,
+      "LOUIS": 45
+     },
+     "killFrom": {
+      "Arrow": 41,
+      "Explosion": 2,
+      "JumpedOn": 4
+     },
+     "self": 2,
+     "win": 2
+    },
+    "LOUIS": {
+     "death": 33,
+     "kill": 45,
+     "killBy": {
+      "BENOIT": 33
+     },
+     "killFrom": {
+      "Arrow": 27,
+      "Explosion": 1,
+      "JumpedOn": 5
+     },
+     "self": 0,
+     "win": 8
+    }
+   },
+   "todayWin": {
+    "BENOIT": 2,
+    "LOUIS": 8
+   },
+   "total": {
+    "BENOIT": {
+     "death": 47,
+     "kill": 35,
+     "killBy": {
+      "BENOIT": 2,
+      "LOUIS": 45
+     },
+     "killFrom": {
+      "Arrow": 41,
+      "Explosion": 2,
+      "JumpedOn": 4
+     },
+     "self": 2,
+     "win": 2
+    },
+    "LOUIS": {
+     "death": 33,
+     "kill": 45,
+     "killBy": {
+      "BENOIT": 33
+     },
+     "killFrom": {
+      "Arrow": 27,
+      "Explosion": 1,
+      "JumpedOn": 5
+     },
+     "self": 0,
+     "win": 8
+    }
+   },
+   "totalWin": {
+    "BENOIT": 2,
+    "LOUIS": 8
+   },
+   "version": "v4"
+  },
+  "date": "2026-04-23",
+  "id": "BENOIT-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-04-04-00",
+   "matchsResults": [
+    {
+     "BENOIT": 10,
+     "DAVID": 5,
+     "ERIC": 8,
+     "LOUIS": 7
+    },
+    {
+     "BENOIT": 4,
+     "DAVID": 6,
+     "ERIC": 9,
+     "LOUIS": 10
+    },
+    {
+     "BENOIT": 8,
+     "DAVID": 5,
+     "ERIC": 5,
+     "LOUIS": 10
+    },
+    {
+     "BENOIT": 1,
+     "DAVID": 10,
+     "ERIC": 11,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 3,
+     "DAVID": 7,
+     "ERIC": 11,
+     "LOUIS": 2
+    },
+    {
+     "BENOIT": 7,
+     "DAVID": 4,
+     "ERIC": 6,
+     "LOUIS": 10
+    },
+    {
+     "BENOIT": 11,
+     "DAVID": 6,
+     "ERIC": 9,
+     "LOUIS": 4
+    },
+    {
+     "BENOIT": 9,
+     "DAVID": 8,
+     "ERIC": 11,
+     "LOUIS": 10
+    },
+    {
+     "BENOIT": 10,
+     "DAVID": 7,
+     "ERIC": 8,
+     "LOUIS": 4
+    },
+    {
+     "BENOIT": 7,
+     "DAVID": 10,
+     "ERIC": 2,
+     "LOUIS": 7
+    }
+   ],
+   "today": {
+    "BENOIT": {
+     "death": 76,
+     "kill": 73,
+     "killBy": {
+      "BENOIT": 1,
+      "DAVID": 24,
+      "ERIC": 27,
+      "LOUIS": 23
+     },
+     "killFrom": {
+      "Arrow": 58,
+      "Brambles": 1,
+      "Explosion": 1,
+      "JumpedOn": 15,
+      "Squish": 1
+     },
+     "self": 1,
+     "win": 3
+    },
+    "DAVID": {
+     "death": 83,
+     "kill": 70,
+     "killBy": {
+      "BENOIT": 26,
+      "DAVID": 1,
+      "ERIC": 28,
+      "LOUIS": 28
+     },
+     "killFrom": {
+      "Arrow": 62,
+      "Brambles": 1,
+      "Explosion": 4,
+      "JumpedOn": 16
+     },
+     "self": 1,
+     "win": 1
+    },
+    "ERIC": {
+     "death": 78,
+     "kill": 83,
+     "killBy": {
+      "BENOIT": 29,
+      "DAVID": 20,
+      "ERIC": 1,
+      "LOUIS": 27
+     },
+     "killFrom": {
+      "Arrow": 57,
+      "Brambles": 1,
+      "FallingObject": 1,
+      "JumpedOn": 18,
+      "Squish": 1
+     },
+     "self": 1,
+     "win": 3
+    },
+    "LOUIS": {
+     "death": 76,
+     "kill": 84,
+     "killBy": {
+      "BENOIT": 17,
+      "DAVID": 25,
+      "ERIC": 27,
+      "LOUIS": 6
+     },
+     "killFrom": {
+      "Arrow": 50,
+      "Brambles": 1,
+      "Explosion": 2,
+      "JumpedOn": 21,
+      "Lava": 1,
+      "Miasma": 1
+     },
+     "self": 6,
+     "win": 3
+    }
+   },
+   "todayWin": {
+    "BENOIT": 3,
+    "DAVID": 1,
+    "ERIC": 3,
+    "LOUIS": 3
+   },
+   "total": {
+    "BENOIT": {
+     "death": 1176,
+     "kill": 914,
+     "killBy": {
+      "BENOIT": 38,
+      "DAVID": 381,
+      "ERIC": 406,
+      "LOUIS": 344
+     },
+     "killFrom": {
+      "Arrow": 901,
+      "Brambles": 12,
+      "Explosion": 41,
+      "FallingObject": 3,
+      "JumpedOn": 201,
+      "Lava": 9,
+      "Shock": 1,
+      "SpikeBall": 2,
+      "Squish": 6
+     },
+     "self": 38,
+     "win": 15
+    },
+    "DAVID": {
+     "death": 1094,
+     "kill": 1120,
+     "killBy": {
+      "BENOIT": 268,
+      "DAVID": 56,
+      "ERIC": 369,
+      "LOUIS": 389
+     },
+     "killFrom": {
+      "Arrow": 809,
+      "Brambles": 20,
+      "Explosion": 43,
+      "FallingObject": 10,
+      "JumpedOn": 191,
+      "Lava": 8,
+      "SpikeBall": 8,
+      "Squish": 5
+     },
+     "self": 56,
+     "win": 36
+    },
+    "ERIC": {
+     "death": 1065,
+     "kill": 1194,
+     "killBy": {
+      "BENOIT": 313,
+      "DAVID": 316,
+      "ERIC": 52,
+      "LOUIS": 375
+     },
+     "killFrom": {
+      "Arrow": 773,
+      "Brambles": 18,
+      "Explosion": 51,
+      "FallingObject": 3,
+      "JumpedOn": 205,
+      "Lava": 4,
+      "Miasma": 2,
+      "Shock": 1,
+      "SpikeBall": 2,
+      "Squish": 6
+     },
+     "self": 52,
+     "win": 48
+    },
+    "LOUIS": {
+     "death": 1088,
+     "kill": 1157,
+     "killBy": {
+      "BENOIT": 295,
+      "DAVID": 367,
+      "ERIC": 367,
+      "LOUIS": 49
+     },
+     "killFrom": {
+      "Arrow": 792,
+      "Brambles": 17,
+      "Explosion": 42,
+      "FallingObject": 5,
+      "JumpedOn": 208,
+      "Lava": 10,
+      "Miasma": 2,
+      "Shock": 3,
+      "SpikeBall": 2,
+      "Squish": 7
+     },
+     "self": 49,
+     "win": 51
+    }
+   },
+   "totalWin": {
+    "BENOIT": 18,
+    "DAVID": 48,
+    "ERIC": 53,
+    "LOUIS": 58
+   },
+   "version": "v4"
+  },
+  "date": "2026-04-04",
+  "id": "BENOIT-DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-04-04-01",
+   "matchsResults": [
+    {
+     "BENOIT": 10,
+     "DAVID": 5,
+     "ERIC": 8,
+     "LOUIS": 7
+    },
+    {
+     "BENOIT": 4,
+     "DAVID": 6,
+     "ERIC": 9,
+     "LOUIS": 10
+    },
+    {
+     "BENOIT": 8,
+     "DAVID": 5,
+     "ERIC": 5,
+     "LOUIS": 10
+    },
+    {
+     "BENOIT": 1,
+     "DAVID": 10,
+     "ERIC": 11,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 3,
+     "DAVID": 7,
+     "ERIC": 11,
+     "LOUIS": 2
+    },
+    {
+     "BENOIT": 7,
+     "DAVID": 4,
+     "ERIC": 6,
+     "LOUIS": 10
+    },
+    {
+     "BENOIT": 11,
+     "DAVID": 6,
+     "ERIC": 9,
+     "LOUIS": 4
+    },
+    {
+     "BENOIT": 9,
+     "DAVID": 8,
+     "ERIC": 11,
+     "LOUIS": 10
+    },
+    {
+     "BENOIT": 10,
+     "DAVID": 7,
+     "ERIC": 8,
+     "LOUIS": 4
+    },
+    {
+     "BENOIT": 7,
+     "DAVID": 10,
+     "ERIC": 2,
+     "LOUIS": 7
+    },
+    {
+     "BENOIT": 4,
+     "DAVID": 7,
+     "ERIC": 8,
+     "LOUIS": 10,
+     "MEHDI": 3
+    },
+    {
+     "BENOIT": 10,
+     "DAVID": 8,
+     "ERIC": 9,
+     "LOUIS": 5,
+     "MEHDI": 7
+    },
+    {
+     "BENOIT": 5,
+     "DAVID": 6,
+     "ERIC": 7,
+     "LOUIS": 10,
+     "MEHDI": 2
+    },
+    {
+     "BENOIT": 6,
+     "DAVID": 11,
+     "ERIC": 10,
+     "LOUIS": 7,
+     "MEHDI": 2
+    },
+    {
+     "BENOIT": 7,
+     "DAVID": 7,
+     "ERIC": 10,
+     "LOUIS": 6,
+     "MEHDI": 3
+    },
+    {
+     "BENOIT": 9,
+     "DAVID": 10,
+     "ERIC": 4,
+     "LOUIS": 9,
+     "MEHDI": 7
+    },
+    {
+     "BENOIT": 6,
+     "DAVID": 11,
+     "ERIC": 4,
+     "LOUIS": 8,
+     "MEHDI": 4
+    },
+    {
+     "BENOIT": 8,
+     "DAVID": 10,
+     "ERIC": 3,
+     "LOUIS": 7,
+     "MEHDI": 5
+    },
+    {
+     "BENOIT": 2,
+     "DAVID": 7,
+     "ERIC": 11,
+     "LOUIS": 3,
+     "MEHDI": 10
+    },
+    {
+     "BENOIT": 9,
+     "DAVID": 3,
+     "ERIC": 10,
+     "LOUIS": 11,
+     "MEHDI": 4
+    },
+    {
+     "BENOIT": 6,
+     "DAVID": 10,
+     "ERIC": 4,
+     "LOUIS": 4,
+     "MEHDI": 0
+    },
+    {
+     "BENOIT": 7,
+     "DAVID": 7,
+     "ERIC": 10,
+     "LOUIS": 6,
+     "MEHDI": 5
+    },
+    {
+     "BENOIT": 10,
+     "DAVID": 5,
+     "ERIC": 4,
+     "LOUIS": 3,
+     "MEHDI": 6
+    },
+    {
+     "BENOIT": 7,
+     "DAVID": 10,
+     "ERIC": 4,
+     "LOUIS": 5,
+     "MEHDI": 2
+    },
+    {
+     "BENOIT": 3,
+     "DAVID": 4,
+     "ERIC": 2,
+     "LOUIS": 10,
+     "MEHDI": 7
+    },
+    {
+     "BENOIT": 8,
+     "DAVID": 5,
+     "ERIC": 10,
+     "LOUIS": 0,
+     "MEHDI": 5
+    }
+   ],
+   "today": {
+    "BENOIT": {
+     "death": 111,
+     "kill": 123,
+     "killBy": {
+      "BENOIT": 8,
+      "DAVID": 31,
+      "ERIC": 31,
+      "LOUIS": 23,
+      "MEHDI": 18
+     },
+     "killFrom": {
+      "Arrow": 70,
+      "Brambles": 2,
+      "Explosion": 6,
+      "FallingObject": 1,
+      "JumpedOn": 30,
+      "Lava": 2
+     },
+     "self": 8,
+     "win": 2
+    },
+    "DAVID": {
+     "death": 108,
+     "kill": 128,
+     "killBy": {
+      "BENOIT": 26,
+      "DAVID": 4,
+      "ERIC": 27,
+      "LOUIS": 34,
+      "MEHDI": 17
+     },
+     "killFrom": {
+      "Arrow": 81,
+      "Explosion": 4,
+      "JumpedOn": 22,
+      "Lava": 1
+     },
+     "self": 4,
+     "win": 6
+    },
+    "ERIC": {
+     "death": 109,
+     "kill": 110,
+     "killBy": {
+      "BENOIT": 29,
+      "DAVID": 39,
+      "LOUIS": 17,
+      "MEHDI": 23
+     },
+     "killFrom": {
+      "Arrow": 89,
+      "Explosion": 1,
+      "JumpedOn": 17,
+      "Lava": 1,
+      "Squish": 1
+     },
+     "self": 0,
+     "win": 4
+    },
+    "LOUIS": {
+     "death": 108,
+     "kill": 113,
+     "killBy": {
+      "BENOIT": 25,
+      "DAVID": 29,
+      "ERIC": 28,
+      "LOUIS": 5,
+      "MEHDI": 21
+     },
+     "killFrom": {
+      "Arrow": 77,
+      "Brambles": 1,
+      "Explosion": 4,
+      "JumpedOn": 26
+     },
+     "self": 5,
+     "win": 4
+    },
+    "MEHDI": {
+     "death": 126,
+     "kill": 86,
+     "killBy": {
+      "BENOIT": 35,
+      "DAVID": 25,
+      "ERIC": 24,
+      "LOUIS": 34,
+      "MEHDI": 7
+     },
+     "killFrom": {
+      "Arrow": 88,
+      "Brambles": 4,
+      "Explosion": 7,
+      "JumpedOn": 25,
+      "Shock": 1,
+      "Squish": 1
+     },
+     "self": 7,
+     "win": 0
+    }
+   },
+   "todayWin": {
+    "BENOIT": 2,
+    "DAVID": 6,
+    "ERIC": 4,
+    "LOUIS": 4,
+    "MEHDI": 0
+   },
+   "total": {
+    "BENOIT": {
+     "death": 111,
+     "kill": 123,
+     "killBy": {
+      "BENOIT": 8,
+      "DAVID": 31,
+      "ERIC": 31,
+      "LOUIS": 23,
+      "MEHDI": 18
+     },
+     "killFrom": {
+      "Arrow": 70,
+      "Brambles": 2,
+      "Explosion": 6,
+      "FallingObject": 1,
+      "JumpedOn": 30,
+      "Lava": 2
+     },
+     "self": 8,
+     "win": 2
+    },
+    "DAVID": {
+     "death": 108,
+     "kill": 128,
+     "killBy": {
+      "BENOIT": 26,
+      "DAVID": 4,
+      "ERIC": 27,
+      "LOUIS": 34,
+      "MEHDI": 17
+     },
+     "killFrom": {
+      "Arrow": 81,
+      "Explosion": 4,
+      "JumpedOn": 22,
+      "Lava": 1
+     },
+     "self": 4,
+     "win": 6
+    },
+    "ERIC": {
+     "death": 109,
+     "kill": 110,
+     "killBy": {
+      "BENOIT": 29,
+      "DAVID": 39,
+      "LOUIS": 17,
+      "MEHDI": 23
+     },
+     "killFrom": {
+      "Arrow": 89,
+      "Explosion": 1,
+      "JumpedOn": 17,
+      "Lava": 1,
+      "Squish": 1
+     },
+     "self": 0,
+     "win": 4
+    },
+    "LOUIS": {
+     "death": 108,
+     "kill": 113,
+     "killBy": {
+      "BENOIT": 25,
+      "DAVID": 29,
+      "ERIC": 28,
+      "LOUIS": 5,
+      "MEHDI": 21
+     },
+     "killFrom": {
+      "Arrow": 77,
+      "Brambles": 1,
+      "Explosion": 4,
+      "JumpedOn": 26
+     },
+     "self": 5,
+     "win": 4
+    },
+    "MEHDI": {
+     "death": 126,
+     "kill": 86,
+     "killBy": {
+      "BENOIT": 35,
+      "DAVID": 25,
+      "ERIC": 24,
+      "LOUIS": 34,
+      "MEHDI": 7
+     },
+     "killFrom": {
+      "Arrow": 88,
+      "Brambles": 4,
+      "Explosion": 7,
+      "JumpedOn": 25,
+      "Shock": 1,
+      "Squish": 1
+     },
+     "self": 7,
+     "win": 0
+    }
+   },
+   "totalWin": {
+    "BENOIT": 2,
+    "DAVID": 6,
+    "ERIC": 4,
+    "LOUIS": 4,
+    "MEHDI": 0
+   },
+   "version": "v4"
+  },
+  "date": "2026-04-04",
+  "id": "BENOIT-DAVID-ERIC-LOUIS-MEHDI",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-04-03-00",
+   "matchsResults": [
+    {
+     "BENOIT": 3,
+     "DAVID": 10,
+     "LOUIS": 9,
+     "ZAYA": 5
+    },
+    {
+     "BENOIT": 7,
+     "DAVID": 10,
+     "LOUIS": 9,
+     "ZAYA": 7
+    },
+    {
+     "BENOIT": 2,
+     "DAVID": 10,
+     "LOUIS": 9,
+     "ZAYA": 2
+    },
+    {
+     "BENOIT": 6,
+     "DAVID": 10,
+     "LOUIS": 8,
+     "ZAYA": 5
+    },
+    {
+     "BENOIT": 10,
+     "DAVID": 2,
+     "LOUIS": 5,
+     "ZAYA": 4
+    },
+    {
+     "BENOIT": 4,
+     "DAVID": 8,
+     "LOUIS": 10,
+     "ZAYA": 1
+    },
+    {
+     "BENOIT": 4,
+     "DAVID": 10,
+     "LOUIS": 4,
+     "ZAYA": 4
+    },
+    {
+     "BENOIT": 8,
+     "DAVID": 10,
+     "LOUIS": 6,
+     "ZAYA": 8
+    },
+    {
+     "BENOIT": 9,
+     "DAVID": 11,
+     "LOUIS": 9,
+     "ZAYA": 3
+    },
+    {
+     "BENOIT": 7,
+     "DAVID": 7,
+     "LOUIS": 10,
+     "ZAYA": 1
+    },
+    {
+     "BENOIT": 4,
+     "DAVID": 8,
+     "LOUIS": 10,
+     "ZAYA": 4
+    },
+    {
+     "BENOIT": 5,
+     "DAVID": 7,
+     "LOUIS": 10,
+     "ZAYA": 7
+    },
+    {
+     "BENOIT": 6,
+     "DAVID": 10,
+     "LOUIS": 8,
+     "ZAYA": 4
+    },
+    {
+     "BENOIT": 7,
+     "DAVID": 6,
+     "LOUIS": 10,
+     "ZAYA": 3
+    },
+    {
+     "BENOIT": 10,
+     "DAVID": 5,
+     "LOUIS": 4,
+     "ZAYA": 3
+    },
+    {
+     "BENOIT": 4,
+     "DAVID": 10,
+     "LOUIS": 6,
+     "ZAYA": 1
+    },
+    {
+     "BENOIT": 9,
+     "DAVID": 10,
+     "LOUIS": 6,
+     "ZAYA": 1
+    },
+    {
+     "BENOIT": 10,
+     "DAVID": 4,
+     "LOUIS": 4,
+     "ZAYA": 5
+    },
+    {
+     "BENOIT": 6,
+     "DAVID": 5,
+     "LOUIS": 10,
+     "ZAYA": 3
+    },
+    {
+     "BENOIT": 9,
+     "DAVID": 10,
+     "LOUIS": 3,
+     "ZAYA": 2
+    }
+   ],
+   "today": {
+    "BENOIT": {
+     "death": 148,
+     "kill": 141,
+     "killBy": {
+      "BENOIT": 6,
+      "DAVID": 66,
+      "LOUIS": 47,
+      "ZAYA": 29
+     },
+     "killFrom": {
+      "Arrow": 105,
+      "Explosion": 5,
+      "FallingObject": 1,
+      "JumpedOn": 36,
+      "Lava": 1
+     },
+     "self": 6,
+     "win": 3
+    },
+    "DAVID": {
+     "death": 119,
+     "kill": 171,
+     "killBy": {
+      "BENOIT": 40,
+      "DAVID": 3,
+      "LOUIS": 50,
+      "ZAYA": 23
+     },
+     "killFrom": {
+      "Arrow": 92,
+      "Explosion": 4,
+      "FallingObject": 2,
+      "JumpedOn": 17,
+      "Lava": 1,
+      "SpikeBall": 2,
+      "Squish": 1
+     },
+     "self": 3,
+     "win": 11
+    },
+    "LOUIS": {
+     "death": 132,
+     "kill": 161,
+     "killBy": {
+      "BENOIT": 46,
+      "DAVID": 52,
+      "LOUIS": 4,
+      "ZAYA": 27
+     },
+     "killFrom": {
+      "Arrow": 97,
+      "Brambles": 1,
+      "Explosion": 9,
+      "JumpedOn": 22,
+      "SpikeBall": 2,
+      "Squish": 1
+     },
+     "self": 4,
+     "win": 6
+    },
+    "ZAYA": {
+     "death": 166,
+     "kill": 84,
+     "killBy": {
+      "BENOIT": 49,
+      "DAVID": 50,
+      "LOUIS": 60,
+      "ZAYA": 5
+     },
+     "killFrom": {
+      "Arrow": 134,
+      "Brambles": 2,
+      "Explosion": 3,
+      "FallingObject": 1,
+      "JumpedOn": 23,
+      "Lava": 1,
+      "SpikeBall": 2
+     },
+     "self": 5,
+     "win": 0
+    }
+   },
+   "todayWin": {
+    "BENOIT": 3,
+    "DAVID": 11,
+    "LOUIS": 6,
+    "ZAYA": 0
+   },
+   "total": {
+    "BENOIT": {
+     "death": 148,
+     "kill": 141,
+     "killBy": {
+      "BENOIT": 6,
+      "DAVID": 66,
+      "LOUIS": 47,
+      "ZAYA": 29
+     },
+     "killFrom": {
+      "Arrow": 105,
+      "Explosion": 5,
+      "FallingObject": 1,
+      "JumpedOn": 36,
+      "Lava": 1
+     },
+     "self": 6,
+     "win": 3
+    },
+    "DAVID": {
+     "death": 119,
+     "kill": 171,
+     "killBy": {
+      "BENOIT": 40,
+      "DAVID": 3,
+      "LOUIS": 50,
+      "ZAYA": 23
+     },
+     "killFrom": {
+      "Arrow": 92,
+      "Explosion": 4,
+      "FallingObject": 2,
+      "JumpedOn": 17,
+      "Lava": 1,
+      "SpikeBall": 2,
+      "Squish": 1
+     },
+     "self": 3,
+     "win": 11
+    },
+    "LOUIS": {
+     "death": 132,
+     "kill": 161,
+     "killBy": {
+      "BENOIT": 46,
+      "DAVID": 52,
+      "LOUIS": 4,
+      "ZAYA": 27
+     },
+     "killFrom": {
+      "Arrow": 97,
+      "Brambles": 1,
+      "Explosion": 9,
+      "JumpedOn": 22,
+      "SpikeBall": 2,
+      "Squish": 1
+     },
+     "self": 4,
+     "win": 6
+    },
+    "ZAYA": {
+     "death": 166,
+     "kill": 84,
+     "killBy": {
+      "BENOIT": 49,
+      "DAVID": 50,
+      "LOUIS": 60,
+      "ZAYA": 5
+     },
+     "killFrom": {
+      "Arrow": 134,
+      "Brambles": 2,
+      "Explosion": 3,
+      "FallingObject": 1,
+      "JumpedOn": 23,
+      "Lava": 1,
+      "SpikeBall": 2
+     },
+     "self": 5,
+     "win": 0
+    }
+   },
+   "totalWin": {
+    "BENOIT": 3,
+    "DAVID": 11,
+    "LOUIS": 6,
+    "ZAYA": 0
+   },
+   "version": "v4"
+  },
+  "date": "2026-04-03",
+  "id": "BENOIT-DAVID-LOUIS-ZAYA",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-04-03-00",
+   "matchsResults": [
+    {
+     "BENOIT": 3,
+     "DAVID": 8,
+     "LOUIS": 3
+    },
+    {
+     "BENOIT": 7,
+     "DAVID": 3,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 4,
+     "DAVID": 3,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 5,
+     "DAVID": 8,
+     "LOUIS": 7
+    },
+    {
+     "BENOIT": 8,
+     "DAVID": 4,
+     "LOUIS": 7
+    },
+    {
+     "BENOIT": 4,
+     "DAVID": 9,
+     "LOUIS": 7
+    },
+    {
+     "BENOIT": 3,
+     "DAVID": 4,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 3,
+     "DAVID": 4,
+     "LOUIS": 8
+    }
+   ],
+   "today": {
+    "BENOIT": {
+     "death": 60,
+     "kill": 42,
+     "killBy": {
+      "BENOIT": 2,
+      "DAVID": 22,
+      "LOUIS": 35
+     },
+     "killFrom": {
+      "Arrow": 46,
+      "Brambles": 1,
+      "Explosion": 2,
+      "FallingObject": 1,
+      "JumpedOn": 9,
+      "Squish": 1
+     },
+     "self": 2,
+     "win": 1
+    },
+    "DAVID": {
+     "death": 48,
+     "kill": 49,
+     "killBy": {
+      "BENOIT": 21,
+      "DAVID": 3,
+      "LOUIS": 23
+     },
+     "killFrom": {
+      "Arrow": 32,
+      "Brambles": 1,
+      "Explosion": 2,
+      "JumpedOn": 11,
+      "Shock": 1,
+      "Squish": 1
+     },
+     "self": 3,
+     "win": 3
+    },
+    "LOUIS": {
+     "death": 45,
+     "kill": 60,
+     "killBy": {
+      "BENOIT": 19,
+      "DAVID": 24,
+      "LOUIS": 2
+     },
+     "killFrom": {
+      "Arrow": 38,
+      "FallingObject": 1,
+      "JumpedOn": 6
+     },
+     "self": 2,
+     "win": 4
+    }
+   },
+   "todayWin": {
+    "BENOIT": 1,
+    "DAVID": 3,
+    "LOUIS": 4
+   },
+   "total": {
+    "BENOIT": {
+     "death": 326,
+     "kill": 260,
+     "killBy": {
+      "BENOIT": 16,
+      "DAVID": 167,
+      "LOUIS": 139
+     },
+     "killFrom": {
+      "Arrow": 240,
+      "Brambles": 8,
+      "Explosion": 17,
+      "FallingObject": 2,
+      "JumpedOn": 51,
+      "Lava": 3,
+      "SpikeBall": 3,
+      "Squish": 2
+     },
+     "self": 16,
+     "win": 8
+    },
+    "DAVID": {
+     "death": 291,
+     "kill": 311,
+     "killBy": {
+      "BENOIT": 115,
+      "DAVID": 20,
+      "LOUIS": 154
+     },
+     "killFrom": {
+      "Arrow": 214,
+      "Brambles": 8,
+      "Explosion": 10,
+      "FallingObject": 3,
+      "JumpedOn": 49,
+      "Lava": 1,
+      "Miasma": 1,
+      "Shock": 1,
+      "Squish": 4
+     },
+     "self": 20,
+     "win": 19
+    },
+    "LOUIS": {
+     "death": 267,
+     "kill": 304,
+     "killBy": {
+      "BENOIT": 129,
+      "DAVID": 124,
+      "LOUIS": 11
+     },
+     "killFrom": {
+      "Arrow": 214,
+      "Brambles": 2,
+      "Explosion": 8,
+      "FallingObject": 3,
+      "JumpedOn": 37,
+      "Miasma": 1,
+      "SpikeBall": 2
+     },
+     "self": 11,
+     "win": 20
+    }
+   },
+   "totalWin": {
+    "BENOIT": 8,
+    "DAVID": 19,
+    "LOUIS": 20
+   },
+   "version": "v4"
+  },
+  "date": "2026-04-03",
+  "id": "BENOIT-DAVID-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-04-03-22",
+   "matchsResults": [
+    {
+     "BENOIT": 6,
+     "ERIC": 10,
+     "JULIEN": 7,
+     "LOUIS": 4
+    },
+    {
+     "BENOIT": 4,
+     "ERIC": 10,
+     "JULIEN": 8,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 5,
+     "ERIC": 10,
+     "JULIEN": 2,
+     "LOUIS": 5
+    },
+    {
+     "BENOIT": 8,
+     "ERIC": 10,
+     "JULIEN": 5,
+     "LOUIS": 8
+    },
+    {
+     "BENOIT": 5,
+     "ERIC": 10,
+     "JULIEN": 8,
+     "LOUIS": 5
+    },
+    {
+     "BENOIT": 6,
+     "ERIC": 6,
+     "JULIEN": 10,
+     "LOUIS": 6
+    },
+    {
+     "BENOIT": 4,
+     "ERIC": 10,
+     "JULIEN": 4,
+     "LOUIS": 5
+    },
+    {
+     "BENOIT": 3,
+     "ERIC": 10,
+     "JULIEN": 5,
+     "LOUIS": 9
+    },
+    {
+     "BENOIT": 9,
+     "ERIC": 10,
+     "JULIEN": 5,
+     "LOUIS": 7
+    },
+    {
+     "BENOIT": 2,
+     "ERIC": 10,
+     "JULIEN": 3,
+     "LOUIS": 7
+    },
+    {
+     "BENOIT": 8,
+     "ERIC": 7,
+     "JULIEN": 5,
+     "LOUIS": 10
+    },
+    {
+     "BENOIT": 3,
+     "ERIC": 4,
+     "JULIEN": 1,
+     "LOUIS": 10
+    },
+    {
+     "BENOIT": 7,
+     "ERIC": 10,
+     "JULIEN": 4,
+     "LOUIS": 8
+    }
+   ],
+   "today": {
+    "BENOIT": {
+     "death": 102,
+     "kill": 77,
+     "killBy": {
+      "BENOIT": 3,
+      "ERIC": 36,
+      "JULIEN": 26,
+      "LOUIS": 36
+     },
+     "killFrom": {
+      "Arrow": 76,
+      "Explosion": 3,
+      "JumpedOn": 22,
+      "SpikeBall": 1
+     },
+     "self": 3,
+     "win": 0
+    },
+    "ERIC": {
+     "death": 81,
+     "kill": 124,
+     "killBy": {
+      "BENOIT": 24,
+      "ERIC": 2,
+      "JULIEN": 18,
+      "LOUIS": 33
+     },
+     "killFrom": {
+      "Arrow": 58,
+      "Explosion": 3,
+      "JumpedOn": 16,
+      "Miasma": 1,
+      "Squish": 3
+     },
+     "self": 2,
+     "win": 10
+    },
+    "JULIEN": {
+     "death": 103,
+     "kill": 75,
+     "killBy": {
+      "BENOIT": 26,
+      "ERIC": 45,
+      "JULIEN": 4,
+      "LOUIS": 28
+     },
+     "killFrom": {
+      "Arrow": 74,
+      "Brambles": 1,
+      "Explosion": 4,
+      "FallingObject": 1,
+      "JumpedOn": 23
+     },
+     "self": 4,
+     "win": 1
+    },
+    "LOUIS": {
+     "death": 97,
+     "kill": 101,
+     "killBy": {
+      "BENOIT": 24,
+      "ERIC": 41,
+      "JULIEN": 27,
+      "LOUIS": 4
+     },
+     "killFrom": {
+      "Arrow": 72,
+      "Explosion": 5,
+      "JumpedOn": 19,
+      "Squish": 1
+     },
+     "self": 4,
+     "win": 2
+    }
+   },
+   "todayWin": {
+    "BENOIT": 0,
+    "ERIC": 10,
+    "JULIEN": 1,
+    "LOUIS": 2
+   },
+   "total": {
+    "BENOIT": {
+     "death": 102,
+     "kill": 77,
+     "killBy": {
+      "BENOIT": 3,
+      "ERIC": 36,
+      "JULIEN": 26,
+      "LOUIS": 36
+     },
+     "killFrom": {
+      "Arrow": 76,
+      "Explosion": 3,
+      "JumpedOn": 22,
+      "SpikeBall": 1
+     },
+     "self": 3,
+     "win": 0
+    },
+    "ERIC": {
+     "death": 81,
+     "kill": 124,
+     "killBy": {
+      "BENOIT": 24,
+      "ERIC": 2,
+      "JULIEN": 18,
+      "LOUIS": 33
+     },
+     "killFrom": {
+      "Arrow": 58,
+      "Explosion": 3,
+      "JumpedOn": 16,
+      "Miasma": 1,
+      "Squish": 3
+     },
+     "self": 2,
+     "win": 10
+    },
+    "JULIEN": {
+     "death": 103,
+     "kill": 75,
+     "killBy": {
+      "BENOIT": 26,
+      "ERIC": 45,
+      "JULIEN": 4,
+      "LOUIS": 28
+     },
+     "killFrom": {
+      "Arrow": 74,
+      "Brambles": 1,
+      "Explosion": 4,
+      "FallingObject": 1,
+      "JumpedOn": 23
+     },
+     "self": 4,
+     "win": 1
+    },
+    "LOUIS": {
+     "death": 97,
+     "kill": 101,
+     "killBy": {
+      "BENOIT": 24,
+      "ERIC": 41,
+      "JULIEN": 27,
+      "LOUIS": 4
+     },
+     "killFrom": {
+      "Arrow": 72,
+      "Explosion": 5,
+      "JumpedOn": 19,
+      "Squish": 1
+     },
+     "self": 4,
+     "win": 2
+    }
+   },
+   "totalWin": {
+    "BENOIT": 0,
+    "ERIC": 10,
+    "JULIEN": 1,
+    "LOUIS": 2
+   },
+   "version": "v4"
+  },
+  "date": "2026-04-03",
+  "id": "BENOIT-ERIC-JULIEN-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-04-03-23",
+   "matchsResults": [
+    {
+     "BENOIT": 5,
+     "DAVID": 0,
+     "ERIC": 10,
+     "JULIEN": 5,
+     "LOUIS": 6
+    },
+    {
+     "BENOIT": 7,
+     "DAVID": 0,
+     "ERIC": 4,
+     "JULIEN": 5,
+     "LOUIS": 10
+    },
+    {
+     "BENOIT": 4,
+     "DAVID": 10,
+     "ERIC": 7,
+     "JULIEN": 7,
+     "LOUIS": 3
+    },
+    {
+     "BENOIT": 10,
+     "DAVID": 9,
+     "ERIC": 1,
+     "JULIEN": 1,
+     "LOUIS": 6
+    },
+    {
+     "BENOIT": 4,
+     "DAVID": 10,
+     "ERIC": 8,
+     "JULIEN": 6,
+     "LOUIS": 3
+    },
+    {
+     "BENOIT": 6,
+     "DAVID": 8,
+     "ERIC": 10,
+     "JULIEN": 4,
+     "LOUIS": 9
+    },
+    {
+     "BENOIT": 3,
+     "DAVID": 3,
+     "ERIC": 4,
+     "JULIEN": 8,
+     "LOUIS": 10
+    },
+    {
+     "BENOIT": 2,
+     "DAVID": 10,
+     "ERIC": 5,
+     "JULIEN": 7,
+     "LOUIS": 6
+    },
+    {
+     "BENOIT": 7,
+     "DAVID": 10,
+     "ERIC": 5,
+     "JULIEN": 5,
+     "LOUIS": 5
+    },
+    {
+     "BENOIT": 2,
+     "DAVID": 7,
+     "ERIC": 7,
+     "JULIEN": 8,
+     "LOUIS": 11
+    },
+    {
+     "BENOIT": 3,
+     "DAVID": 10,
+     "ERIC": 7,
+     "JULIEN": 7,
+     "LOUIS": 9
+    }
+   ],
+   "today": {
+    "BENOIT": {
+     "death": 82,
+     "kill": 54,
+     "killBy": {
+      "DAVID": 20,
+      "ERIC": 23,
+      "JULIEN": 17,
+      "LOUIS": 21
+     },
+     "killFrom": {
+      "Arrow": 60,
+      "JumpedOn": 21,
+      "Squish": 1
+     },
+     "self": 0,
+     "win": 1
+    },
+    "DAVID": {
+     "death": 73,
+     "kill": 83,
+     "killBy": {
+      "BENOIT": 14,
+      "DAVID": 3,
+      "ERIC": 13,
+      "JULIEN": 17,
+      "LOUIS": 25
+     },
+     "killFrom": {
+      "Arrow": 56,
+      "Brambles": 1,
+      "Explosion": 2,
+      "JumpedOn": 10,
+      "Lava": 2,
+      "Miasma": 1,
+      "Squish": 1
+     },
+     "self": 3,
+     "win": 5
+    },
+    "ERIC": {
+     "death": 73,
+     "kill": 73,
+     "killBy": {
+      "BENOIT": 9,
+      "DAVID": 21,
+      "ERIC": 1,
+      "JULIEN": 22,
+      "LOUIS": 17
+     },
+     "killFrom": {
+      "Arrow": 53,
+      "Brambles": 1,
+      "Explosion": 2,
+      "FallingObject": 1,
+      "JumpedOn": 13,
+      "Miasma": 2,
+      "Squish": 1
+     },
+     "self": 1,
+     "win": 2
+    },
+    "JULIEN": {
+     "death": 75,
+     "kill": 74,
+     "killBy": {
+      "BENOIT": 17,
+      "DAVID": 16,
+      "ERIC": 20,
+      "JULIEN": 5,
+      "LOUIS": 16
+     },
+     "killFrom": {
+      "Arrow": 46,
+      "Brambles": 1,
+      "Explosion": 4,
+      "FallingObject": 1,
+      "JumpedOn": 21,
+      "Lava": 1,
+      "Miasma": 1
+     },
+     "self": 5,
+     "win": 0
+    },
+    "LOUIS": {
+     "death": 67,
+     "kill": 80,
+     "killBy": {
+      "BENOIT": 14,
+      "DAVID": 23,
+      "ERIC": 16,
+      "JULIEN": 13,
+      "LOUIS": 1
+     },
+     "killFrom": {
+      "Arrow": 45,
+      "Explosion": 2,
+      "JumpedOn": 19,
+      "Lava": 1
+     },
+     "self": 1,
+     "win": 3
+    }
+   },
+   "todayWin": {
+    "BENOIT": 1,
+    "DAVID": 5,
+    "ERIC": 2,
+    "JULIEN": 0,
+    "LOUIS": 3
+   },
+   "total": {
+    "BENOIT": {
+     "death": 82,
+     "kill": 54,
+     "killBy": {
+      "DAVID": 20,
+      "ERIC": 23,
+      "JULIEN": 17,
+      "LOUIS": 21
+     },
+     "killFrom": {
+      "Arrow": 60,
+      "JumpedOn": 21,
+      "Squish": 1
+     },
+     "self": 0,
+     "win": 1
+    },
+    "DAVID": {
+     "death": 73,
+     "kill": 83,
+     "killBy": {
+      "BENOIT": 14,
+      "DAVID": 3,
+      "ERIC": 13,
+      "JULIEN": 17,
+      "LOUIS": 25
+     },
+     "killFrom": {
+      "Arrow": 56,
+      "Brambles": 1,
+      "Explosion": 2,
+      "JumpedOn": 10,
+      "Lava": 2,
+      "Miasma": 1,
+      "Squish": 1
+     },
+     "self": 3,
+     "win": 5
+    },
+    "ERIC": {
+     "death": 73,
+     "kill": 73,
+     "killBy": {
+      "BENOIT": 9,
+      "DAVID": 21,
+      "ERIC": 1,
+      "JULIEN": 22,
+      "LOUIS": 17
+     },
+     "killFrom": {
+      "Arrow": 53,
+      "Brambles": 1,
+      "Explosion": 2,
+      "FallingObject": 1,
+      "JumpedOn": 13,
+      "Miasma": 2,
+      "Squish": 1
+     },
+     "self": 1,
+     "win": 2
+    },
+    "JULIEN": {
+     "death": 75,
+     "kill": 74,
+     "killBy": {
+      "BENOIT": 17,
+      "DAVID": 16,
+      "ERIC": 20,
+      "JULIEN": 5,
+      "LOUIS": 16
+     },
+     "killFrom": {
+      "Arrow": 46,
+      "Brambles": 1,
+      "Explosion": 4,
+      "FallingObject": 1,
+      "JumpedOn": 21,
+      "Lava": 1,
+      "Miasma": 1
+     },
+     "self": 5,
+     "win": 0
+    },
+    "LOUIS": {
+     "death": 67,
+     "kill": 80,
+     "killBy": {
+      "BENOIT": 14,
+      "DAVID": 23,
+      "ERIC": 16,
+      "JULIEN": 13,
+      "LOUIS": 1
+     },
+     "killFrom": {
+      "Arrow": 45,
+      "Explosion": 2,
+      "JumpedOn": 19,
+      "Lava": 1
+     },
+     "self": 1,
+     "win": 3
+    }
+   },
+   "totalWin": {
+    "BENOIT": 1,
+    "DAVID": 5,
+    "ERIC": 2,
+    "JULIEN": 0,
+    "LOUIS": 3
+   },
+   "version": "v4"
+  },
+  "date": "2026-04-03",
+  "id": "BENOIT-DAVID-ERIC-JULIEN-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-03-26-00",
+   "today": {
+    "ERIC": {
+     "death": 214,
+     "kill": 237,
+     "killBy": {
+      "ERIC": 9,
+      "LOUIS": 204
+     },
+     "killFrom": {
+      "Arrow": 164,
+      "Brambles": 5,
+      "Explosion": 13,
+      "JumpedOn": 29,
+      "Lava": 1,
+      "Miasma": 1,
+      "Squish": 1
+     },
+     "self": 9,
+     "win": 13
+    },
+    "LOUIS": {
+     "death": 244,
+     "kill": 218,
+     "killBy": {
+      "ERIC": 228,
+      "LOUIS": 14
+     },
+     "killFrom": {
+      "Arrow": 183,
+      "Brambles": 2,
+      "Explosion": 14,
+      "JumpedOn": 38,
+      "Lava": 1,
+      "Miasma": 2,
+      "Squish": 4
+     },
+     "self": 14,
+     "win": 12
+    }
+   },
+   "todayWin": {
+    "ERIC": 13,
+    "LOUIS": 12
+   },
+   "total": {
+    "ERIC": {
+     "death": 431,
+     "kill": 458,
+     "killBy": {
+      "ERIC": 19,
+      "LOUIS": 404
+     },
+     "killFrom": {
+      "Arrow": 333,
+      "Brambles": 11,
+      "Explosion": 23,
+      "JumpedOn": 53,
+      "Lava": 2,
+      "Miasma": 2,
+      "SpikeBall": 1,
+      "Squish": 6
+     },
+     "self": 19,
+     "win": 28
+    },
+    "LOUIS": {
+     "death": 473,
+     "kill": 431,
+     "killBy": {
+      "ERIC": 439,
+      "LOUIS": 27
+     },
+     "killFrom": {
+      "Arrow": 338,
+      "Brambles": 14,
+      "Explosion": 25,
+      "JumpedOn": 83,
+      "Lava": 2,
+      "Miasma": 6,
+      "Squish": 5
+     },
+     "self": 27,
+     "win": 29
+    }
+   },
+   "totalWin": {
+    "ERIC": 28,
+    "LOUIS": 29
+   }
+  },
+  "date": "2026-03-26",
+  "id": "ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-03-25-00",
+   "today": {
+    "BENOIT": {
+     "death": 129,
+     "kill": 108,
+     "killBy": {
+      "BENOIT": 2,
+      "DAVID": 32,
+      "ERIC": 45,
+      "LOUIS": 50
+     },
+     "killFrom": {
+      "Arrow": 97,
+      "Explosion": 6,
+      "JumpedOn": 24,
+      "Lava": 2
+     },
+     "self": 2,
+     "win": 1
+    },
+    "DAVID": {
+     "death": 136,
+     "kill": 91,
+     "killBy": {
+      "BENOIT": 32,
+      "DAVID": 4,
+      "ERIC": 46,
+      "LOUIS": 50
+     },
+     "killFrom": {
+      "Arrow": 89,
+      "Brambles": 2,
+      "Explosion": 5,
+      "FallingObject": 3,
+      "JumpedOn": 31,
+      "Lava": 2,
+      "SpikeBall": 2,
+      "Squish": 2
+     },
+     "self": 4,
+     "win": 2
+    },
+    "ERIC": {
+     "death": 122,
+     "kill": 129,
+     "killBy": {
+      "BENOIT": 41,
+      "DAVID": 25,
+      "ERIC": 5,
+      "LOUIS": 51
+     },
+     "killFrom": {
+      "Arrow": 82,
+      "Brambles": 3,
+      "Explosion": 5,
+      "JumpedOn": 29,
+      "Lava": 3
+     },
+     "self": 5,
+     "win": 4
+    },
+    "LOUIS": {
+     "death": 104,
+     "kill": 157,
+     "killBy": {
+      "BENOIT": 33,
+      "DAVID": 30,
+      "ERIC": 33,
+      "LOUIS": 6
+     },
+     "killFrom": {
+      "Arrow": 76,
+      "Explosion": 8,
+      "JumpedOn": 16,
+      "Lava": 2,
+      "SpikeBall": 1,
+      "Squish": 1
+     },
+     "self": 6,
+     "win": 10
+    }
+   },
+   "todayWin": {
+    "BENOIT": 1,
+    "DAVID": 2,
+    "ERIC": 4,
+    "LOUIS": 10
+   },
+   "total": {
+    "BENOIT": {
+     "death": 1100,
+     "kill": 841,
+     "killBy": {
+      "BENOIT": 37,
+      "DAVID": 357,
+      "ERIC": 379,
+      "LOUIS": 321
+     },
+     "killFrom": {
+      "Arrow": 843,
+      "Brambles": 11,
+      "Explosion": 40,
+      "FallingObject": 3,
+      "JumpedOn": 186,
+      "Lava": 9,
+      "Shock": 1,
+      "SpikeBall": 2,
+      "Squish": 5
+     },
+     "self": 37,
+     "win": 12
+    },
+    "DAVID": {
+     "death": 1011,
+     "kill": 1050,
+     "killBy": {
+      "BENOIT": 242,
+      "DAVID": 55,
+      "ERIC": 341,
+      "LOUIS": 361
+     },
+     "killFrom": {
+      "Arrow": 747,
+      "Brambles": 19,
+      "Explosion": 39,
+      "FallingObject": 10,
+      "JumpedOn": 175,
+      "Lava": 8,
+      "SpikeBall": 8,
+      "Squish": 5
+     },
+     "self": 55,
+     "win": 35
+    },
+    "ERIC": {
+     "death": 987,
+     "kill": 1111,
+     "killBy": {
+      "BENOIT": 284,
+      "DAVID": 296,
+      "ERIC": 51,
+      "LOUIS": 348
+     },
+     "killFrom": {
+      "Arrow": 716,
+      "Brambles": 17,
+      "Explosion": 51,
+      "FallingObject": 2,
+      "JumpedOn": 187,
+      "Lava": 4,
+      "Miasma": 2,
+      "Shock": 1,
+      "SpikeBall": 2,
+      "Squish": 5
+     },
+     "self": 51,
+     "win": 45
+    },
+    "LOUIS": {
+     "death": 1012,
+     "kill": 1073,
+     "killBy": {
+      "BENOIT": 278,
+      "DAVID": 342,
+      "ERIC": 340,
+      "LOUIS": 43
+     },
+     "killFrom": {
+      "Arrow": 742,
+      "Brambles": 16,
+      "Explosion": 40,
+      "FallingObject": 5,
+      "JumpedOn": 187,
+      "Lava": 9,
+      "Miasma": 1,
+      "Shock": 3,
+      "SpikeBall": 2,
+      "Squish": 7
+     },
+     "self": 43,
+     "win": 48
+    }
+   },
+   "totalWin": {
+    "BENOIT": 15,
+    "DAVID": 47,
+    "ERIC": 50,
+    "LOUIS": 55
+   }
+  },
+  "date": "2026-03-25",
+  "id": "BENOIT-DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-03-24-23",
+   "today": {
+    "BENOIT": {
+     "death": 83,
+     "kill": 77,
+     "killBy": {
+      "BENOIT": 4,
+      "DAVID": 48,
+      "LOUIS": 31
+     },
+     "killFrom": {
+      "Arrow": 64,
+      "Brambles": 3,
+      "Explosion": 6,
+      "JumpedOn": 8,
+      "Lava": 2
+     },
+     "self": 4,
+     "win": 3
+    },
+    "DAVID": {
+     "death": 82,
+     "kill": 77,
+     "killBy": {
+      "BENOIT": 35,
+      "DAVID": 2,
+      "LOUIS": 45
+     },
+     "killFrom": {
+      "Arrow": 62,
+      "Brambles": 2,
+      "Explosion": 1,
+      "FallingObject": 1,
+      "JumpedOn": 16
+     },
+     "self": 2,
+     "win": 5
+    },
+    "LOUIS": {
+     "death": 70,
+     "kill": 80,
+     "killBy": {
+      "BENOIT": 38,
+      "DAVID": 27,
+      "LOUIS": 4
+     },
+     "killFrom": {
+      "Arrow": 49,
+      "Explosion": 4,
+      "FallingObject": 2,
+      "JumpedOn": 14,
+      "Miasma": 1
+     },
+     "self": 4,
+     "win": 4
+    }
+   },
+   "todayWin": {
+    "BENOIT": 3,
+    "DAVID": 5,
+    "LOUIS": 4
+   },
+   "total": {
+    "BENOIT": {
+     "death": 266,
+     "kill": 218,
+     "killBy": {
+      "BENOIT": 14,
+      "DAVID": 145,
+      "LOUIS": 104
+     },
+     "killFrom": {
+      "Arrow": 194,
+      "Brambles": 7,
+      "Explosion": 15,
+      "FallingObject": 1,
+      "JumpedOn": 42,
+      "Lava": 3,
+      "SpikeBall": 3,
+      "Squish": 1
+     },
+     "self": 14,
+     "win": 7
+    },
+    "DAVID": {
+     "death": 243,
+     "kill": 262,
+     "killBy": {
+      "BENOIT": 94,
+      "DAVID": 17,
+      "LOUIS": 131
+     },
+     "killFrom": {
+      "Arrow": 182,
+      "Brambles": 7,
+      "Explosion": 8,
+      "FallingObject": 3,
+      "JumpedOn": 38,
+      "Lava": 1,
+      "Miasma": 1,
+      "Squish": 3
+     },
+     "self": 17,
+     "win": 16
+    },
+    "LOUIS": {
+     "death": 222,
+     "kill": 244,
+     "killBy": {
+      "BENOIT": 110,
+      "DAVID": 100,
+      "LOUIS": 9
+     },
+     "killFrom": {
+      "Arrow": 176,
+      "Brambles": 2,
+      "Explosion": 8,
+      "FallingObject": 2,
+      "JumpedOn": 31,
+      "Miasma": 1,
+      "SpikeBall": 2
+     },
+     "self": 9,
+     "win": 16
+    }
+   },
+   "totalWin": {
+    "BENOIT": 7,
+    "DAVID": 16,
+    "LOUIS": 16
+   }
+  },
+  "date": "2026-03-24",
+  "id": "BENOIT-DAVID-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-03-19-00",
+   "today": {
+    "DAVID": {
+     "death": 318,
+     "kill": 317,
+     "killBy": {
+      "DAVID": 20,
+      "ERIC": 157,
+      "LOUIS": 139
+     },
+     "killFrom": {
+      "Arrow": 245,
+      "Brambles": 6,
+      "Explosion": 12,
+      "FallingObject": 1,
+      "JumpedOn": 47,
+      "Lava": 2,
+      "SpikeBall": 2,
+      "Squish": 3
+     },
+     "self": 20,
+     "win": 16
+    },
+    "ERIC": {
+     "death": 337,
+     "kill": 314,
+     "killBy": {
+      "DAVID": 139,
+      "ERIC": 15,
+      "LOUIS": 176
+     },
+     "killFrom": {
+      "Arrow": 254,
+      "Brambles": 2,
+      "Explosion": 10,
+      "FallingObject": 1,
+      "JumpedOn": 59,
+      "Lava": 2,
+      "Miasma": 3,
+      "SpikeBall": 4,
+      "Squish": 2
+     },
+     "self": 15,
+     "win": 16
+    },
+    "LOUIS": {
+     "death": 315,
+     "kill": 324,
+     "killBy": {
+      "DAVID": 158,
+      "ERIC": 142,
+      "LOUIS": 9
+     },
+     "killFrom": {
+      "Arrow": 217,
+      "Brambles": 1,
+      "Explosion": 14,
+      "JumpedOn": 74,
+      "Lava": 2,
+      "Miasma": 2,
+      "Shock": 1,
+      "SpikeBall": 2,
+      "Squish": 2
+     },
+     "self": 9,
+     "win": 20
+    }
+   },
+   "todayWin": {
+    "DAVID": 16,
+    "ERIC": 16,
+    "LOUIS": 20
+   },
+   "total": {
+    "DAVID": {
+     "death": 1520,
+     "kill": 1551,
+     "killBy": {
+      "DAVID": 101,
+      "ERIC": 683,
+      "LOUIS": 718
+     },
+     "killFrom": {
+      "Arrow": 1148,
+      "Brambles": 39,
+      "Explosion": 70,
+      "FallingObject": 4,
+      "JumpedOn": 224,
+      "Lava": 10,
+      "Miasma": 3,
+      "Shock": 3,
+      "SpikeBall": 9,
+      "Squish": 10
+     },
+     "self": 101,
+     "win": 222
+    },
+    "ERIC": {
+     "death": 1614,
+     "kill": 1480,
+     "killBy": {
+      "DAVID": 724,
+      "ERIC": 79,
+      "LOUIS": 791
+     },
+     "killFrom": {
+      "Arrow": 1227,
+      "Brambles": 27,
+      "Explosion": 66,
+      "FallingObject": 2,
+      "JumpedOn": 261,
+      "Lava": 6,
+      "Miasma": 4,
+      "Shock": 2,
+      "SpikeBall": 7,
+      "Squish": 12
+     },
+     "self": 79,
+     "win": 225
+    },
+    "LOUIS": {
+     "death": 1543,
+     "kill": 1593,
+     "killBy": {
+      "DAVID": 726,
+      "ERIC": 718,
+      "LOUIS": 84
+     },
+     "killFrom": {
+      "Arrow": 1128,
+      "Brambles": 26,
+      "Explosion": 66,
+      "FallingObject": 4,
+      "JumpedOn": 290,
+      "Lava": 11,
+      "Miasma": 2,
+      "Shock": 2,
+      "SpikeBall": 7,
+      "Squish": 7
+     },
+     "self": 84,
+     "win": 251
+    }
+   },
+   "totalWin": {
+    "DAVID": 222,
+    "ERIC": 225,
+    "LOUIS": 251
+   }
+  },
+  "date": "2026-03-19",
+  "id": "DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-03-12-00",
+   "today": {
+    "DAVID": {
+     "death": 148,
+     "kill": 104,
+     "killBy": {
+      "DAVID": 5,
+      "ERIC": 65,
+      "LOUIS": 77
+     },
+     "killFrom": {
+      "Arrow": 110,
+      "Brambles": 3,
+      "Explosion": 4,
+      "FallingObject": 1,
+      "JumpedOn": 28,
+      "Lava": 1,
+      "Miasma": 1
+     },
+     "self": 5,
+     "win": 1
+    },
+    "ERIC": {
+     "death": 135,
+     "kill": 141,
+     "killBy": {
+      "DAVID": 52,
+      "ERIC": 4,
+      "LOUIS": 77
+     },
+     "killFrom": {
+      "Arrow": 108,
+      "Brambles": 1,
+      "Explosion": 1,
+      "JumpedOn": 22,
+      "Lava": 1,
+      "Squish": 2
+     },
+     "self": 4,
+     "win": 8
+    },
+    "LOUIS": {
+     "death": 128,
+     "kill": 163,
+     "killBy": {
+      "DAVID": 47,
+      "ERIC": 72,
+      "LOUIS": 9
+     },
+     "killFrom": {
+      "Arrow": 96,
+      "Brambles": 2,
+      "Explosion": 4,
+      "JumpedOn": 26
+     },
+     "self": 9,
+     "win": 13
+    }
+   },
+   "todayWin": {
+    "DAVID": 1,
+    "ERIC": 8,
+    "LOUIS": 13
+   },
+   "total": {
+    "DAVID": {
+     "death": 1202,
+     "kill": 1234,
+     "killBy": {
+      "DAVID": 81,
+      "ERIC": 526,
+      "LOUIS": 579
+     },
+     "killFrom": {
+      "Arrow": 903,
+      "Brambles": 33,
+      "Explosion": 58,
+      "FallingObject": 3,
+      "JumpedOn": 177,
+      "Lava": 8,
+      "Miasma": 3,
+      "Shock": 3,
+      "SpikeBall": 7,
+      "Squish": 7
+     },
+     "self": 81,
+     "win": 206
+    },
+    "ERIC": {
+     "death": 1277,
+     "kill": 1166,
+     "killBy": {
+      "DAVID": 585,
+      "ERIC": 64,
+      "LOUIS": 615
+     },
+     "killFrom": {
+      "Arrow": 973,
+      "Brambles": 25,
+      "Explosion": 56,
+      "FallingObject": 1,
+      "JumpedOn": 202,
+      "Lava": 4,
+      "Miasma": 1,
+      "Shock": 2,
+      "SpikeBall": 3,
+      "Squish": 10
+     },
+     "self": 64,
+     "win": 209
+    },
+    "LOUIS": {
+     "death": 1228,
+     "kill": 1269,
+     "killBy": {
+      "DAVID": 568,
+      "ERIC": 576,
+      "LOUIS": 75
+     },
+     "killFrom": {
+      "Arrow": 911,
+      "Brambles": 25,
+      "Explosion": 52,
+      "FallingObject": 4,
+      "JumpedOn": 216,
+      "Lava": 9,
+      "Shock": 1,
+      "SpikeBall": 5,
+      "Squish": 5
+     },
+     "self": 75,
+     "win": 231
+    }
+   },
+   "totalWin": {
+    "DAVID": 206,
+    "ERIC": 209,
+    "LOUIS": 231
+   }
+  },
+  "date": "2026-03-12",
+  "id": "DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-03-11-23",
+   "today": {
+    "DAVID": {
+     "death": 119,
+     "kill": 134,
+     "killBy": {
+      "DAVID": 7,
+      "ERIC": 43,
+      "LOUIS": 53,
+      "MEHDI": 16
+     },
+     "killFrom": {
+      "Arrow": 94,
+      "Explosion": 7,
+      "JumpedOn": 18
+     },
+     "self": 7,
+     "win": 5
+    },
+    "ERIC": {
+     "death": 127,
+     "kill": 120,
+     "killBy": {
+      "DAVID": 40,
+      "ERIC": 5,
+      "LOUIS": 53,
+      "MEHDI": 28
+     },
+     "killFrom": {
+      "Arrow": 101,
+      "Explosion": 3,
+      "JumpedOn": 22,
+      "Miasma": 1
+     },
+     "self": 5,
+     "win": 1
+    },
+    "LOUIS": {
+     "death": 106,
+     "kill": 169,
+     "killBy": {
+      "DAVID": 51,
+      "ERIC": 37,
+      "LOUIS": 2,
+      "MEHDI": 15
+     },
+     "killFrom": {
+      "Arrow": 84,
+      "Explosion": 4,
+      "JumpedOn": 17,
+      "Squish": 1
+     },
+     "self": 2,
+     "win": 12
+    },
+    "MEHDI": {
+     "death": 138,
+     "kill": 65,
+     "killBy": {
+      "DAVID": 36,
+      "ERIC": 35,
+      "LOUIS": 61,
+      "MEHDI": 6
+     },
+     "killFrom": {
+      "Arrow": 102,
+      "Explosion": 9,
+      "JumpedOn": 27
+     },
+     "self": 6,
+     "win": 1
+    }
+   },
+   "todayWin": {
+    "DAVID": 5,
+    "ERIC": 1,
+    "LOUIS": 12,
+    "MEHDI": 1
+   },
+   "total": {
+    "DAVID": {
+     "death": 520,
+     "kill": 632,
+     "killBy": {
+      "DAVID": 27,
+      "ERIC": 199,
+      "LOUIS": 187,
+      "MEHDI": 103
+     },
+     "killFrom": {
+      "Arrow": 405,
+      "Brambles": 4,
+      "Explosion": 17,
+      "FallingObject": 2,
+      "JumpedOn": 85,
+      "Lava": 2,
+      "SpikeBall": 1,
+      "Squish": 4
+     },
+     "self": 27,
+     "win": 24
+    },
+    "ERIC": {
+     "death": 544,
+     "kill": 622,
+     "killBy": {
+      "DAVID": 198,
+      "ERIC": 20,
+      "LOUIS": 221,
+      "MEHDI": 104
+     },
+     "killFrom": {
+      "Arrow": 420,
+      "Brambles": 5,
+      "Explosion": 16,
+      "FallingObject": 2,
+      "JumpedOn": 95,
+      "Lava": 2,
+      "Miasma": 1,
+      "Squish": 3
+     },
+     "self": 20,
+     "win": 23
+    },
+    "LOUIS": {
+     "death": 550,
+     "kill": 659,
+     "killBy": {
+      "DAVID": 209,
+      "ERIC": 198,
+      "LOUIS": 28,
+      "MEHDI": 112
+     },
+     "killFrom": {
+      "Arrow": 411,
+      "Brambles": 5,
+      "Explosion": 24,
+      "FallingObject": 4,
+      "JumpedOn": 102,
+      "SpikeBall": 1,
+      "Squish": 3
+     },
+     "self": 28,
+     "win": 29
+    },
+    "MEHDI": {
+     "death": 658,
+     "kill": 347,
+     "killBy": {
+      "DAVID": 198,
+      "ERIC": 205,
+      "LOUIS": 223,
+      "MEHDI": 28
+     },
+     "killFrom": {
+      "Arrow": 509,
+      "Explosion": 19,
+      "FallingObject": 3,
+      "JumpedOn": 118,
+      "Lava": 2,
+      "Shock": 1,
+      "SpikeBall": 2,
+      "Squish": 4
+     },
+     "self": 28,
+     "win": 3
+    }
+   },
+   "totalWin": {
+    "DAVID": 24,
+    "ERIC": 23,
+    "LOUIS": 29,
+    "MEHDI": 3
+   }
+  },
+  "date": "2026-03-11",
+  "id": "DAVID-ERIC-LOUIS-MEHDI",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-03-05-00",
+   "today": {
+    "BENOIT": {
+     "death": 285,
+     "kill": 205,
+     "killBy": {
+      "BENOIT": 15,
+      "DAVID": 97,
+      "ERIC": 98,
+      "LOUIS": 75
+     },
+     "killFrom": {
+      "Arrow": 225,
+      "Brambles": 3,
+      "Explosion": 8,
+      "FallingObject": 3,
+      "JumpedOn": 44,
+      "Lava": 2
+     },
+     "self": 15,
+     "win": 3
+    },
+    "DAVID": {
+     "death": 259,
+     "kill": 281,
+     "killBy": {
+      "BENOIT": 62,
+      "DAVID": 16,
+      "ERIC": 93,
+      "LOUIS": 85
+     },
+     "killFrom": {
+      "Arrow": 194,
+      "Brambles": 5,
+      "Explosion": 17,
+      "JumpedOn": 37,
+      "Lava": 3,
+      "SpikeBall": 3
+     },
+     "self": 16,
+     "win": 10
+    },
+    "ERIC": {
+     "death": 250,
+     "kill": 304,
+     "killBy": {
+      "BENOIT": 62,
+      "DAVID": 81,
+      "ERIC": 11,
+      "LOUIS": 93
+     },
+     "killFrom": {
+      "Arrow": 188,
+      "Brambles": 1,
+      "Explosion": 12,
+      "FallingObject": 2,
+      "JumpedOn": 43,
+      "Miasma": 1,
+      "SpikeBall": 1,
+      "Squish": 2
+     },
+     "self": 11,
+     "win": 12
+    },
+    "LOUIS": {
+     "death": 268,
+     "kill": 265,
+     "killBy": {
+      "BENOIT": 66,
+      "DAVID": 87,
+      "ERIC": 102,
+      "LOUIS": 12
+     },
+     "killFrom": {
+      "Arrow": 198,
+      "Brambles": 4,
+      "Explosion": 7,
+      "FallingObject": 1,
+      "JumpedOn": 54,
+      "Lava": 3,
+      "Squish": 1
+     },
+     "self": 12,
+     "win": 10
+    }
+   },
+   "todayWin": {
+    "BENOIT": 3,
+    "DAVID": 10,
+    "ERIC": 12,
+    "LOUIS": 10
+   },
+   "total": {
+    "BENOIT": {
+     "death": 971,
+     "kill": 733,
+     "killBy": {
+      "BENOIT": 35,
+      "DAVID": 325,
+      "ERIC": 334,
+      "LOUIS": 271
+     },
+     "killFrom": {
+      "Arrow": 746,
+      "Brambles": 11,
+      "Explosion": 34,
+      "FallingObject": 3,
+      "JumpedOn": 162,
+      "Lava": 7,
+      "Shock": 1,
+      "SpikeBall": 2,
+      "Squish": 5
+     },
+     "self": 35,
+     "win": 11
+    },
+    "DAVID": {
+     "death": 875,
+     "kill": 959,
+     "killBy": {
+      "BENOIT": 210,
+      "DAVID": 51,
+      "ERIC": 295,
+      "LOUIS": 311
+     },
+     "killFrom": {
+      "Arrow": 658,
+      "Brambles": 17,
+      "Explosion": 34,
+      "FallingObject": 7,
+      "JumpedOn": 144,
+      "Lava": 6,
+      "SpikeBall": 6,
+      "Squish": 3
+     },
+     "self": 51,
+     "win": 33
+    },
+    "ERIC": {
+     "death": 865,
+     "kill": 982,
+     "killBy": {
+      "BENOIT": 243,
+      "DAVID": 271,
+      "ERIC": 46,
+      "LOUIS": 297
+     },
+     "killFrom": {
+      "Arrow": 634,
+      "Brambles": 14,
+      "Explosion": 46,
+      "FallingObject": 2,
+      "JumpedOn": 158,
+      "Lava": 1,
+      "Miasma": 2,
+      "Shock": 1,
+      "SpikeBall": 2,
+      "Squish": 5
+     },
+     "self": 46,
+     "win": 41
+    },
+    "LOUIS": {
+     "death": 908,
+     "kill": 916,
+     "killBy": {
+      "BENOIT": 245,
+      "DAVID": 312,
+      "ERIC": 307,
+      "LOUIS": 37
+     },
+     "killFrom": {
+      "Arrow": 666,
+      "Brambles": 16,
+      "Explosion": 32,
+      "FallingObject": 5,
+      "JumpedOn": 171,
+      "Lava": 7,
+      "Miasma": 1,
+      "Shock": 3,
+      "SpikeBall": 1,
+      "Squish": 6
+     },
+     "self": 37,
+     "win": 38
+    }
+   },
+   "totalWin": {
+    "BENOIT": 14,
+    "DAVID": 45,
+    "ERIC": 46,
+    "LOUIS": 45
+   }
+  },
+  "date": "2026-03-05",
+  "id": "BENOIT-DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-02-25-00",
+   "today": {
+    "BENOIT": {
+     "death": 349,
+     "kill": 256,
+     "killBy": {
+      "BENOIT": 10,
+      "DAVID": 111,
+      "ERIC": 124,
+      "LOUIS": 102
+     },
+     "killFrom": {
+      "Arrow": 269,
+      "Brambles": 5,
+      "Explosion": 8,
+      "JumpedOn": 63,
+      "Lava": 2,
+      "SpikeBall": 1,
+      "Squish": 1
+     },
+     "self": 10,
+     "win": 4
+    },
+    "DAVID": {
+     "death": 310,
+     "kill": 327,
+     "killBy": {
+      "BENOIT": 72,
+      "DAVID": 16,
+      "ERIC": 90,
+      "LOUIS": 131
+     },
+     "killFrom": {
+      "Arrow": 244,
+      "Brambles": 8,
+      "Explosion": 7,
+      "FallingObject": 3,
+      "JumpedOn": 46,
+      "Lava": 1,
+      "SpikeBall": 1
+     },
+     "self": 16,
+     "win": 10
+    },
+    "ERIC": {
+     "death": 306,
+     "kill": 326,
+     "killBy": {
+      "BENOIT": 82,
+      "DAVID": 97,
+      "ERIC": 21,
+      "LOUIS": 103
+     },
+     "killFrom": {
+      "Arrow": 214,
+      "Brambles": 7,
+      "Explosion": 19,
+      "JumpedOn": 62,
+      "Lava": 1,
+      "SpikeBall": 1,
+      "Squish": 2
+     },
+     "self": 21,
+     "win": 14
+    },
+    "LOUIS": {
+     "death": 303,
+     "kill": 349,
+     "killBy": {
+      "BENOIT": 92,
+      "DAVID": 103,
+      "ERIC": 91,
+      "LOUIS": 13
+     },
+     "killFrom": {
+      "Arrow": 223,
+      "Brambles": 6,
+      "Explosion": 12,
+      "JumpedOn": 53,
+      "Lava": 3,
+      "Miasma": 1,
+      "Shock": 1,
+      "SpikeBall": 1,
+      "Squish": 3
+     },
+     "self": 13,
+     "win": 16
+    }
+   },
+   "todayWin": {
+    "BENOIT": 4,
+    "DAVID": 10,
+    "ERIC": 14,
+    "LOUIS": 16
+   },
+   "total": {
+    "BENOIT": {
+     "death": 686,
+     "kill": 528,
+     "killBy": {
+      "BENOIT": 20,
+      "DAVID": 228,
+      "ERIC": 236,
+      "LOUIS": 196
+     },
+     "killFrom": {
+      "Arrow": 521,
+      "Brambles": 8,
+      "Explosion": 26,
+      "JumpedOn": 118,
+      "Lava": 5,
+      "Shock": 1,
+      "SpikeBall": 2,
+      "Squish": 5
+     },
+     "self": 20,
+     "win": 8
+    },
+    "DAVID": {
+     "death": 616,
+     "kill": 678,
+     "killBy": {
+      "BENOIT": 148,
+      "DAVID": 35,
+      "ERIC": 202,
+      "LOUIS": 226
+     },
+     "killFrom": {
+      "Arrow": 464,
+      "Brambles": 12,
+      "Explosion": 17,
+      "FallingObject": 7,
+      "JumpedOn": 107,
+      "Lava": 3,
+      "SpikeBall": 3,
+      "Squish": 3
+     },
+     "self": 35,
+     "win": 23
+    },
+    "ERIC": {
+     "death": 615,
+     "kill": 678,
+     "killBy": {
+      "BENOIT": 181,
+      "DAVID": 190,
+      "ERIC": 35,
+      "LOUIS": 204
+     },
+     "killFrom": {
+      "Arrow": 446,
+      "Brambles": 13,
+      "Explosion": 34,
+      "JumpedOn": 115,
+      "Lava": 1,
+      "Miasma": 1,
+      "Shock": 1,
+      "SpikeBall": 1,
+      "Squish": 3
+     },
+     "self": 35,
+     "win": 29
+    },
+    "LOUIS": {
+     "death": 640,
+     "kill": 651,
+     "killBy": {
+      "BENOIT": 179,
+      "DAVID": 225,
+      "ERIC": 205,
+      "LOUIS": 25
+     },
+     "killFrom": {
+      "Arrow": 468,
+      "Brambles": 12,
+      "Explosion": 25,
+      "FallingObject": 4,
+      "JumpedOn": 117,
+      "Lava": 4,
+      "Miasma": 1,
+      "Shock": 3,
+      "SpikeBall": 1,
+      "Squish": 5
+     },
+     "self": 25,
+     "win": 28
+    }
+   },
+   "totalWin": {
+    "BENOIT": 11,
+    "DAVID": 35,
+    "ERIC": 34,
+    "LOUIS": 35
+   }
+  },
+  "date": "2026-02-25",
+  "id": "BENOIT-DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-02-18-00",
+   "today": {
+    "DAVID": {
+     "death": 246,
+     "kill": 281,
+     "killBy": {
+      "DAVID": 10,
+      "ERIC": 97,
+      "LOUIS": 81,
+      "MEHDI": 55
+     },
+     "killFrom": {
+      "Arrow": 189,
+      "Brambles": 2,
+      "Explosion": 5,
+      "FallingObject": 2,
+      "JumpedOn": 44,
+      "Lava": 1,
+      "SpikeBall": 1,
+      "Squish": 2
+     },
+     "self": 10,
+     "win": 9
+    },
+    "ERIC": {
+     "death": 241,
+     "kill": 305,
+     "killBy": {
+      "DAVID": 87,
+      "ERIC": 8,
+      "LOUIS": 99,
+      "MEHDI": 47
+     },
+     "killFrom": {
+      "Arrow": 183,
+      "Brambles": 2,
+      "Explosion": 6,
+      "FallingObject": 2,
+      "JumpedOn": 45,
+      "Lava": 1,
+      "Squish": 2
+     },
+     "self": 8,
+     "win": 14
+    },
+    "LOUIS": {
+     "death": 271,
+     "kill": 295,
+     "killBy": {
+      "DAVID": 91,
+      "ERIC": 101,
+      "LOUIS": 17,
+      "MEHDI": 61
+     },
+     "killFrom": {
+      "Arrow": 198,
+      "Brambles": 4,
+      "Explosion": 11,
+      "FallingObject": 2,
+      "JumpedOn": 54,
+      "SpikeBall": 1,
+      "Squish": 1
+     },
+     "self": 17,
+     "win": 11
+    },
+    "MEHDI": {
+     "death": 306,
+     "kill": 175,
+     "killBy": {
+      "DAVID": 93,
+      "ERIC": 99,
+      "LOUIS": 98,
+      "MEHDI": 12
+     },
+     "killFrom": {
+      "Arrow": 241,
+      "Explosion": 6,
+      "FallingObject": 2,
+      "JumpedOn": 52,
+      "Shock": 1,
+      "SpikeBall": 2,
+      "Squish": 2
+     },
+     "self": 12,
+     "win": 2
+    }
+   },
+   "todayWin": {
+    "DAVID": 9,
+    "ERIC": 14,
+    "LOUIS": 11,
+    "MEHDI": 2
+   },
+   "total": {
+    "DAVID": {
+     "death": 401,
+     "kill": 498,
+     "killBy": {
+      "DAVID": 20,
+      "ERIC": 156,
+      "LOUIS": 134,
+      "MEHDI": 87
+     },
+     "killFrom": {
+      "Arrow": 311,
+      "Brambles": 4,
+      "Explosion": 10,
+      "FallingObject": 2,
+      "JumpedOn": 67,
+      "Lava": 2,
+      "SpikeBall": 1,
+      "Squish": 4
+     },
+     "self": 20,
+     "win": 19
+    },
+    "ERIC": {
+     "death": 417,
+     "kill": 502,
+     "killBy": {
+      "DAVID": 158,
+      "ERIC": 15,
+      "LOUIS": 168,
+      "MEHDI": 76
+     },
+     "killFrom": {
+      "Arrow": 319,
+      "Brambles": 5,
+      "Explosion": 13,
+      "FallingObject": 2,
+      "JumpedOn": 73,
+      "Lava": 2,
+      "Squish": 3
+     },
+     "self": 15,
+     "win": 22
+    },
+    "LOUIS": {
+     "death": 444,
+     "kill": 490,
+     "killBy": {
+      "DAVID": 158,
+      "ERIC": 161,
+      "LOUIS": 26,
+      "MEHDI": 97
+     },
+     "killFrom": {
+      "Arrow": 327,
+      "Brambles": 5,
+      "Explosion": 20,
+      "FallingObject": 4,
+      "JumpedOn": 85,
+      "SpikeBall": 1,
+      "Squish": 2
+     },
+     "self": 26,
+     "win": 17
+    },
+    "MEHDI": {
+     "death": 520,
+     "kill": 282,
+     "killBy": {
+      "DAVID": 162,
+      "ERIC": 170,
+      "LOUIS": 162,
+      "MEHDI": 22
+     },
+     "killFrom": {
+      "Arrow": 407,
+      "Explosion": 10,
+      "FallingObject": 3,
+      "JumpedOn": 91,
+      "Lava": 2,
+      "Shock": 1,
+      "SpikeBall": 2,
+      "Squish": 4
+     },
+     "self": 22,
+     "win": 2
+    }
+   },
+   "totalWin": {
+    "DAVID": 19,
+    "ERIC": 22,
+    "LOUIS": 17,
+    "MEHDI": 2
+   }
+  },
+  "date": "2026-02-18",
+  "id": "DAVID-ERIC-LOUIS-MEHDI",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-02-17-22",
+   "today": {
+    "DAVID": {
+     "death": 28,
+     "kill": 35,
+     "killBy": {
+      "DAVID": 2,
+      "ERIC": 11,
+      "LOUIS": 15
+     },
+     "killFrom": {
+      "Arrow": 22,
+      "Explosion": 3,
+      "JumpedOn": 3
+     },
+     "self": 2,
+     "win": 2
+    },
+    "ERIC": {
+     "death": 30,
+     "kill": 24,
+     "killBy": {
+      "DAVID": 18,
+      "ERIC": 1,
+      "LOUIS": 11
+     },
+     "killFrom": {
+      "Arrow": 24,
+      "Brambles": 2,
+      "Explosion": 2,
+      "JumpedOn": 2
+     },
+     "self": 1,
+     "win": 1
+    },
+    "LOUIS": {
+     "death": 29,
+     "kill": 27,
+     "killBy": {
+      "DAVID": 15,
+      "ERIC": 12,
+      "LOUIS": 1
+     },
+     "killFrom": {
+      "Arrow": 22,
+      "Explosion": 3,
+      "JumpedOn": 3,
+      "Squish": 1
+     },
+     "self": 1,
+     "win": 2
+    }
+   },
+   "todayWin": {
+    "DAVID": 2,
+    "ERIC": 1,
+    "LOUIS": 2
+   },
+   "total": {
+    "DAVID": {
+     "death": 1054,
+     "kill": 1130,
+     "killBy": {
+      "DAVID": 76,
+      "ERIC": 461,
+      "LOUIS": 502
+     },
+     "killFrom": {
+      "Arrow": 793,
+      "Brambles": 30,
+      "Explosion": 54,
+      "FallingObject": 2,
+      "JumpedOn": 149,
+      "Lava": 7,
+      "Miasma": 2,
+      "Shock": 3,
+      "SpikeBall": 7,
+      "Squish": 7
+     },
+     "self": 76,
+     "win": 205
+    },
+    "ERIC": {
+     "death": 1142,
+     "kill": 1025,
+     "killBy": {
+      "DAVID": 533,
+      "ERIC": 60,
+      "LOUIS": 538
+     },
+     "killFrom": {
+      "Arrow": 865,
+      "Brambles": 24,
+      "Explosion": 55,
+      "FallingObject": 1,
+      "JumpedOn": 180,
+      "Lava": 3,
+      "Miasma": 1,
+      "Shock": 2,
+      "SpikeBall": 3,
+      "Squish": 8
+     },
+     "self": 60,
+     "win": 201
+    },
+    "LOUIS": {
+     "death": 1100,
+     "kill": 1106,
+     "killBy": {
+      "DAVID": 521,
+      "ERIC": 504,
+      "LOUIS": 66
+     },
+     "killFrom": {
+      "Arrow": 815,
+      "Brambles": 23,
+      "Explosion": 48,
+      "FallingObject": 4,
+      "JumpedOn": 190,
+      "Lava": 9,
+      "Shock": 1,
+      "SpikeBall": 5,
+      "Squish": 5
+     },
+     "self": 66,
+     "win": 218
+    }
+   },
+   "totalWin": {
+    "DAVID": 205,
+    "ERIC": 201,
+    "LOUIS": 218
+   }
+  },
+  "date": "2026-02-17",
+  "id": "DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-02-14-02",
+   "today": {
+    "BENOIT": {
+     "death": 222,
+     "kill": 176,
+     "killBy": {
+      "BENOIT": 7,
+      "DAVID": 77,
+      "ERIC": 72,
+      "LOUIS": 63
+     },
+     "killFrom": {
+      "Arrow": 154,
+      "Brambles": 1,
+      "Explosion": 14,
+      "JumpedOn": 45,
+      "Lava": 3,
+      "Shock": 1,
+      "SpikeBall": 1,
+      "Squish": 3
+     },
+     "self": 7,
+     "win": 3
+    },
+    "DAVID": {
+     "death": 197,
+     "kill": 217,
+     "killBy": {
+      "BENOIT": 51,
+      "DAVID": 12,
+      "ERIC": 72,
+      "LOUIS": 60
+     },
+     "killFrom": {
+      "Arrow": 144,
+      "Brambles": 3,
+      "Explosion": 8,
+      "FallingObject": 2,
+      "JumpedOn": 36,
+      "Lava": 1,
+      "SpikeBall": 2,
+      "Squish": 1
+     },
+     "self": 12,
+     "win": 8
+    },
+    "ERIC": {
+     "death": 195,
+     "kill": 232,
+     "killBy": {
+      "BENOIT": 60,
+      "DAVID": 55,
+      "ERIC": 11,
+      "LOUIS": 68
+     },
+     "killFrom": {
+      "Arrow": 147,
+      "Brambles": 2,
+      "Explosion": 13,
+      "JumpedOn": 32,
+      "Miasma": 1
+     },
+     "self": 11,
+     "win": 11
+    },
+    "LOUIS": {
+     "death": 218,
+     "kill": 201,
+     "killBy": {
+      "BENOIT": 58,
+      "DAVID": 73,
+      "ERIC": 77,
+      "LOUIS": 10
+     },
+     "killFrom": {
+      "Arrow": 157,
+      "Brambles": 5,
+      "Explosion": 12,
+      "FallingObject": 3,
+      "JumpedOn": 38,
+      "Lava": 1,
+      "Shock": 2
+     },
+     "self": 10,
+     "win": 6
+    }
+   },
+   "todayWin": {
+    "BENOIT": 3,
+    "DAVID": 8,
+    "ERIC": 11,
+    "LOUIS": 6
+   },
+   "total": {
+    "BENOIT": {
+     "death": 337,
+     "kill": 272,
+     "killBy": {
+      "BENOIT": 10,
+      "DAVID": 117,
+      "ERIC": 112,
+      "LOUIS": 94
+     },
+     "killFrom": {
+      "Arrow": 252,
+      "Brambles": 3,
+      "Explosion": 18,
+      "JumpedOn": 55,
+      "Lava": 3,
+      "Shock": 1,
+      "SpikeBall": 1,
+      "Squish": 4
+     },
+     "self": 10,
+     "win": 4
+    },
+    "DAVID": {
+     "death": 306,
+     "kill": 351,
+     "killBy": {
+      "BENOIT": 76,
+      "DAVID": 19,
+      "ERIC": 112,
+      "LOUIS": 95
+     },
+     "killFrom": {
+      "Arrow": 220,
+      "Brambles": 4,
+      "Explosion": 10,
+      "FallingObject": 4,
+      "JumpedOn": 61,
+      "Lava": 2,
+      "SpikeBall": 2,
+      "Squish": 3
+     },
+     "self": 19,
+     "win": 13
+    },
+    "ERIC": {
+     "death": 309,
+     "kill": 352,
+     "killBy": {
+      "BENOIT": 99,
+      "DAVID": 93,
+      "ERIC": 14,
+      "LOUIS": 101
+     },
+     "killFrom": {
+      "Arrow": 232,
+      "Brambles": 6,
+      "Explosion": 15,
+      "JumpedOn": 53,
+      "Miasma": 1,
+      "Shock": 1,
+      "Squish": 1
+     },
+     "self": 14,
+     "win": 15
+    },
+    "LOUIS": {
+     "death": 337,
+     "kill": 302,
+     "killBy": {
+      "BENOIT": 87,
+      "DAVID": 122,
+      "ERIC": 114,
+      "LOUIS": 12
+     },
+     "killFrom": {
+      "Arrow": 245,
+      "Brambles": 6,
+      "Explosion": 13,
+      "FallingObject": 4,
+      "JumpedOn": 64,
+      "Lava": 1,
+      "Shock": 2,
+      "Squish": 2
+     },
+     "self": 12,
+     "win": 12
+    }
+   },
+   "totalWin": {
+    "BENOIT": 7,
+    "DAVID": 25,
+    "ERIC": 20,
+    "LOUIS": 19
+   }
+  },
+  "date": "2026-02-14",
+  "id": "BENOIT-DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-02-13-23",
+   "today": {
+    "DAVID": {
+     "death": 266,
+     "kill": 300,
+     "killBy": {
+      "DAVID": 16,
+      "ERIC": 101,
+      "LOUIS": 143
+     },
+     "killFrom": {
+      "Arrow": 200,
+      "Brambles": 12,
+      "Explosion": 9,
+      "JumpedOn": 36,
+      "Lava": 2,
+      "Shock": 1,
+      "SpikeBall": 4,
+      "Squish": 2
+     },
+     "self": 16,
+     "win": 20
+    },
+    "ERIC": {
+     "death": 300,
+     "kill": 252,
+     "killBy": {
+      "DAVID": 145,
+      "ERIC": 16,
+      "LOUIS": 135
+     },
+     "killFrom": {
+      "Arrow": 221,
+      "Brambles": 7,
+      "Explosion": 17,
+      "FallingObject": 1,
+      "JumpedOn": 48,
+      "Lava": 1,
+      "SpikeBall": 1,
+      "Squish": 4
+     },
+     "self": 16,
+     "win": 10
+    },
+    "LOUIS": {
+     "death": 292,
+     "kill": 292,
+     "killBy": {
+      "DAVID": 139,
+      "ERIC": 135,
+      "LOUIS": 14
+     },
+     "killFrom": {
+      "Arrow": 207,
+      "Brambles": 9,
+      "Explosion": 12,
+      "FallingObject": 2,
+      "JumpedOn": 56,
+      "Lava": 2,
+      "SpikeBall": 2,
+      "Squish": 2
+     },
+     "self": 14,
+     "win": 16
+    }
+   },
+   "todayWin": {
+    "DAVID": 20,
+    "ERIC": 10,
+    "LOUIS": 16
+   },
+   "total": {
+    "DAVID": {
+     "death": 1026,
+     "kill": 1095,
+     "killBy": {
+      "DAVID": 74,
+      "ERIC": 450,
+      "LOUIS": 487
+     },
+     "killFrom": {
+      "Arrow": 771,
+      "Brambles": 30,
+      "Explosion": 51,
+      "FallingObject": 2,
+      "JumpedOn": 146,
+      "Lava": 7,
+      "Miasma": 2,
+      "Shock": 3,
+      "SpikeBall": 7,
+      "Squish": 7
+     },
+     "self": 74,
+     "win": 203
+    },
+    "ERIC": {
+     "death": 1112,
+     "kill": 1001,
+     "killBy": {
+      "DAVID": 515,
+      "ERIC": 59,
+      "LOUIS": 527
+     },
+     "killFrom": {
+      "Arrow": 841,
+      "Brambles": 22,
+      "Explosion": 53,
+      "FallingObject": 1,
+      "JumpedOn": 178,
+      "Lava": 3,
+      "Miasma": 1,
+      "Shock": 2,
+      "SpikeBall": 3,
+      "Squish": 8
+     },
+     "self": 59,
+     "win": 200
+    },
+    "LOUIS": {
+     "death": 1071,
+     "kill": 1079,
+     "killBy": {
+      "DAVID": 506,
+      "ERIC": 492,
+      "LOUIS": 65
+     },
+     "killFrom": {
+      "Arrow": 793,
+      "Brambles": 23,
+      "Explosion": 45,
+      "FallingObject": 4,
+      "JumpedOn": 187,
+      "Lava": 9,
+      "Shock": 1,
+      "SpikeBall": 5,
+      "Squish": 4
+     },
+     "self": 65,
+     "win": 216
+    }
+   },
+   "totalWin": {
+    "DAVID": 203,
+    "ERIC": 200,
+    "LOUIS": 216
+   }
+  },
+  "date": "2026-02-13",
+  "id": "DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-02-06-00",
+   "today": {
+    "DAVID": {
+     "death": 241,
+     "kill": 262,
+     "killBy": {
+      "DAVID": 20,
+      "ERIC": 98,
+      "LOUIS": 119
+     },
+     "killFrom": {
+      "Arrow": 184,
+      "Brambles": 6,
+      "Explosion": 15,
+      "FallingObject": 2,
+      "JumpedOn": 29,
+      "Miasma": 2,
+      "Shock": 1,
+      "SpikeBall": 1,
+      "Squish": 1
+     },
+     "self": 20,
+     "win": 15
+    },
+    "ERIC": {
+     "death": 262,
+     "kill": 214,
+     "killBy": {
+      "DAVID": 126,
+      "ERIC": 13,
+      "LOUIS": 121
+     },
+     "killFrom": {
+      "Arrow": 198,
+      "Brambles": 3,
+      "Explosion": 14,
+      "JumpedOn": 45,
+      "SpikeBall": 1,
+      "Squish": 1
+     },
+     "self": 13,
+     "win": 8
+    },
+    "LOUIS": {
+     "death": 234,
+     "kill": 253,
+     "killBy": {
+      "DAVID": 116,
+      "ERIC": 103,
+      "LOUIS": 13
+     },
+     "killFrom": {
+      "Arrow": 181,
+      "Brambles": 3,
+      "Explosion": 9,
+      "JumpedOn": 36,
+      "Lava": 2,
+      "SpikeBall": 2,
+      "Squish": 1
+     },
+     "self": 13,
+     "win": 17
+    }
+   },
+   "todayWin": {
+    "DAVID": 15,
+    "ERIC": 8,
+    "LOUIS": 17
+   },
+   "total": {
+    "DAVID": {
+     "death": 760,
+     "kill": 795,
+     "killBy": {
+      "DAVID": 58,
+      "ERIC": 349,
+      "LOUIS": 344
+     },
+     "killFrom": {
+      "Arrow": 571,
+      "Brambles": 18,
+      "Explosion": 42,
+      "FallingObject": 2,
+      "JumpedOn": 110,
+      "Lava": 5,
+      "Miasma": 2,
+      "Shock": 2,
+      "SpikeBall": 3,
+      "Squish": 5
+     },
+     "self": 58,
+     "win": 183
+    },
+    "ERIC": {
+     "death": 812,
+     "kill": 749,
+     "killBy": {
+      "DAVID": 370,
+      "ERIC": 43,
+      "LOUIS": 392
+     },
+     "killFrom": {
+      "Arrow": 620,
+      "Brambles": 15,
+      "Explosion": 36,
+      "JumpedOn": 130,
+      "Lava": 2,
+      "Miasma": 1,
+      "Shock": 2,
+      "SpikeBall": 2,
+      "Squish": 4
+     },
+     "self": 43,
+     "win": 190
+    },
+    "LOUIS": {
+     "death": 779,
+     "kill": 787,
+     "killBy": {
+      "DAVID": 367,
+      "ERIC": 357,
+      "LOUIS": 51
+     },
+     "killFrom": {
+      "Arrow": 586,
+      "Brambles": 14,
+      "Explosion": 33,
+      "FallingObject": 2,
+      "JumpedOn": 131,
+      "Lava": 7,
+      "Shock": 1,
+      "SpikeBall": 3,
+      "Squish": 2
+     },
+     "self": 51,
+     "win": 200
+    }
+   },
+   "totalWin": {
+    "DAVID": 183,
+    "ERIC": 190,
+    "LOUIS": 200
+   }
+  },
+  "date": "2026-02-06",
+  "id": "DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-01-30-00",
+   "today": {
+    "BENOIT": {
+     "death": 136,
+     "kill": 129,
+     "killBy": {
+      "BENOIT": 3,
+      "DAVID": 58,
+      "JULIEN": 32,
+      "LOUIS": 43
+     },
+     "killFrom": {
+      "Arrow": 108,
+      "Explosion": 6,
+      "JumpedOn": 22
+     },
+     "self": 3,
+     "win": 4
+    },
+    "DAVID": {
+     "death": 134,
+     "kill": 159,
+     "killBy": {
+      "BENOIT": 36,
+      "DAVID": 8,
+      "JULIEN": 42,
+      "LOUIS": 48
+     },
+     "killFrom": {
+      "Arrow": 96,
+      "Explosion": 7,
+      "JumpedOn": 31
+     },
+     "self": 8,
+     "win": 8
+    },
+    "JULIEN": {
+     "death": 145,
+     "kill": 121,
+     "killBy": {
+      "BENOIT": 47,
+      "DAVID": 43,
+      "JULIEN": 6,
+      "LOUIS": 49
+     },
+     "killFrom": {
+      "Arrow": 107,
+      "Explosion": 8,
+      "FallingObject": 1,
+      "JumpedOn": 29
+     },
+     "self": 6,
+     "win": 3
+    },
+    "LOUIS": {
+     "death": 143,
+     "kill": 148,
+     "killBy": {
+      "BENOIT": 43,
+      "DAVID": 50,
+      "JULIEN": 41,
+      "LOUIS": 8
+     },
+     "killFrom": {
+      "Arrow": 109,
+      "Explosion": 7,
+      "JumpedOn": 25,
+      "Lava": 1,
+      "Miasma": 1
+     },
+     "self": 8,
+     "win": 3
+    }
+   },
+   "todayWin": {
+    "BENOIT": 4,
+    "DAVID": 8,
+    "JULIEN": 3,
+    "LOUIS": 3
+   },
+   "total": {
+    "BENOIT": {
+     "death": 136,
+     "kill": 129,
+     "killBy": {
+      "BENOIT": 3,
+      "DAVID": 58,
+      "JULIEN": 32,
+      "LOUIS": 43
+     },
+     "killFrom": {
+      "Arrow": 108,
+      "Explosion": 6,
+      "JumpedOn": 22
+     },
+     "self": 3,
+     "win": 4
+    },
+    "DAVID": {
+     "death": 134,
+     "kill": 159,
+     "killBy": {
+      "BENOIT": 36,
+      "DAVID": 8,
+      "JULIEN": 42,
+      "LOUIS": 48
+     },
+     "killFrom": {
+      "Arrow": 96,
+      "Explosion": 7,
+      "JumpedOn": 31
+     },
+     "self": 8,
+     "win": 8
+    },
+    "JULIEN": {
+     "death": 145,
+     "kill": 121,
+     "killBy": {
+      "BENOIT": 47,
+      "DAVID": 43,
+      "JULIEN": 6,
+      "LOUIS": 49
+     },
+     "killFrom": {
+      "Arrow": 107,
+      "Explosion": 8,
+      "FallingObject": 1,
+      "JumpedOn": 29
+     },
+     "self": 6,
+     "win": 3
+    },
+    "LOUIS": {
+     "death": 143,
+     "kill": 148,
+     "killBy": {
+      "BENOIT": 43,
+      "DAVID": 50,
+      "JULIEN": 41,
+      "LOUIS": 8
+     },
+     "killFrom": {
+      "Arrow": 109,
+      "Explosion": 7,
+      "JumpedOn": 25,
+      "Lava": 1,
+      "Miasma": 1
+     },
+     "self": 8,
+     "win": 3
+    }
+   },
+   "totalWin": {
+    "BENOIT": 4,
+    "DAVID": 8,
+    "JULIEN": 3,
+    "LOUIS": 3
+   }
+  },
+  "date": "2026-01-30",
+  "id": "BENOIT-DAVID-JULIEN-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-01-30-01",
+   "today": {
+    "BENOIT": {
+     "death": 96,
+     "kill": 90,
+     "killBy": {
+      "BENOIT": 3,
+      "DAVID": 46,
+      "LOUIS": 46
+     },
+     "killFrom": {
+      "Arrow": 77,
+      "Brambles": 2,
+      "Explosion": 2,
+      "JumpedOn": 13,
+      "Lava": 1,
+      "SpikeBall": 1
+     },
+     "self": 3,
+     "win": 4
+    },
+    "DAVID": {
+     "death": 97,
+     "kill": 86,
+     "killBy": {
+      "BENOIT": 40,
+      "DAVID": 9,
+      "LOUIS": 47
+     },
+     "killFrom": {
+      "Arrow": 70,
+      "Brambles": 1,
+      "Explosion": 5,
+      "FallingObject": 1,
+      "JumpedOn": 16,
+      "Lava": 1,
+      "Miasma": 1,
+      "Squish": 2
+     },
+     "self": 9,
+     "win": 3
+    },
+    "LOUIS": {
+     "death": 81,
+     "kill": 95,
+     "killBy": {
+      "BENOIT": 47,
+      "DAVID": 31,
+      "LOUIS": 2
+     },
+     "killFrom": {
+      "Arrow": 65,
+      "Brambles": 1,
+      "Explosion": 4,
+      "JumpedOn": 10,
+      "SpikeBall": 1
+     },
+     "self": 2,
+     "win": 8
+    }
+   },
+   "todayWin": {
+    "BENOIT": 4,
+    "DAVID": 3,
+    "LOUIS": 8
+   },
+   "total": {
+    "BENOIT": {
+     "death": 183,
+     "kill": 141,
+     "killBy": {
+      "BENOIT": 10,
+      "DAVID": 97,
+      "LOUIS": 73
+     },
+     "killFrom": {
+      "Arrow": 130,
+      "Brambles": 4,
+      "Explosion": 9,
+      "FallingObject": 1,
+      "JumpedOn": 34,
+      "Lava": 1,
+      "SpikeBall": 3,
+      "Squish": 1
+     },
+     "self": 10,
+     "win": 4
+    },
+    "DAVID": {
+     "death": 161,
+     "kill": 185,
+     "killBy": {
+      "BENOIT": 59,
+      "DAVID": 15,
+      "LOUIS": 86
+     },
+     "killFrom": {
+      "Arrow": 120,
+      "Brambles": 5,
+      "Explosion": 7,
+      "FallingObject": 2,
+      "JumpedOn": 22,
+      "Lava": 1,
+      "Miasma": 1,
+      "Squish": 3
+     },
+     "self": 15,
+     "win": 11
+    },
+    "LOUIS": {
+     "death": 152,
+     "kill": 164,
+     "killBy": {
+      "BENOIT": 72,
+      "DAVID": 73,
+      "LOUIS": 5
+     },
+     "killFrom": {
+      "Arrow": 127,
+      "Brambles": 2,
+      "Explosion": 4,
+      "JumpedOn": 17,
+      "SpikeBall": 2
+     },
+     "self": 5,
+     "win": 12
+    }
+   },
+   "totalWin": {
+    "BENOIT": 4,
+    "DAVID": 11,
+    "LOUIS": 12
+   }
+  },
+  "date": "2026-01-30",
+  "id": "BENOIT-DAVID-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-01-29-23",
+   "today": {
+    "BENOIT": {
+     "death": 34,
+     "kill": 46,
+     "killBy": {
+      "BENOIT": 2,
+      "JULIEN": 16,
+      "LOUIS": 16
+     },
+     "killFrom": {
+      "Arrow": 23,
+      "Brambles": 1,
+      "Explosion": 1,
+      "JumpedOn": 8,
+      "Lava": 1
+     },
+     "self": 2,
+     "win": 3
+    },
+    "JULIEN": {
+     "death": 48,
+     "kill": 39,
+     "killBy": {
+      "BENOIT": 25,
+      "JULIEN": 4,
+      "LOUIS": 19
+     },
+     "killFrom": {
+      "Arrow": 34,
+      "Brambles": 1,
+      "Explosion": 1,
+      "FallingObject": 1,
+      "JumpedOn": 10,
+      "Squish": 1
+     },
+     "self": 4,
+     "win": 1
+    },
+    "LOUIS": {
+     "death": 42,
+     "kill": 38,
+     "killBy": {
+      "BENOIT": 19,
+      "JULIEN": 19,
+      "LOUIS": 3
+     },
+     "killFrom": {
+      "Arrow": 30,
+      "Explosion": 2,
+      "JumpedOn": 8,
+      "Lava": 1,
+      "Miasma": 1
+     },
+     "self": 3,
+     "win": 2
+    }
+   },
+   "todayWin": {
+    "BENOIT": 3,
+    "JULIEN": 1,
+    "LOUIS": 2
+   },
+   "total": {
+    "BENOIT": {
+     "death": 34,
+     "kill": 46,
+     "killBy": {
+      "BENOIT": 2,
+      "JULIEN": 16,
+      "LOUIS": 16
+     },
+     "killFrom": {
+      "Arrow": 23,
+      "Brambles": 1,
+      "Explosion": 1,
+      "JumpedOn": 8,
+      "Lava": 1
+     },
+     "self": 2,
+     "win": 3
+    },
+    "JULIEN": {
+     "death": 48,
+     "kill": 39,
+     "killBy": {
+      "BENOIT": 25,
+      "JULIEN": 4,
+      "LOUIS": 19
+     },
+     "killFrom": {
+      "Arrow": 34,
+      "Brambles": 1,
+      "Explosion": 1,
+      "FallingObject": 1,
+      "JumpedOn": 10,
+      "Squish": 1
+     },
+     "self": 4,
+     "win": 1
+    },
+    "LOUIS": {
+     "death": 42,
+     "kill": 38,
+     "killBy": {
+      "BENOIT": 19,
+      "JULIEN": 19,
+      "LOUIS": 3
+     },
+     "killFrom": {
+      "Arrow": 30,
+      "Explosion": 2,
+      "JumpedOn": 8,
+      "Lava": 1,
+      "Miasma": 1
+     },
+     "self": 3,
+     "win": 2
+    }
+   },
+   "totalWin": {
+    "BENOIT": 3,
+    "JULIEN": 1,
+    "LOUIS": 2
+   }
+  },
+  "date": "2026-01-29",
+  "id": "BENOIT-JULIEN-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-01-22-00",
+   "today": {
+    "ERIC": {
+     "death": 140,
+     "kill": 122,
+     "killBy": {
+      "ERIC": 8,
+      "LOUIS": 127
+     },
+     "killFrom": {
+      "Arrow": 108,
+      "Brambles": 5,
+      "Explosion": 5,
+      "JumpedOn": 16,
+      "Lava": 1,
+      "Miasma": 1,
+      "SpikeBall": 1,
+      "Squish": 3
+     },
+     "self": 8,
+     "win": 5
+    },
+    "LOUIS": {
+     "death": 123,
+     "kill": 133,
+     "killBy": {
+      "ERIC": 114,
+      "LOUIS": 6
+     },
+     "killFrom": {
+      "Arrow": 82,
+      "Brambles": 6,
+      "Explosion": 6,
+      "JumpedOn": 25,
+      "Lava": 1,
+      "Miasma": 2,
+      "Squish": 1
+     },
+     "self": 6,
+     "win": 12
+    }
+   },
+   "todayWin": {
+    "ERIC": 5,
+    "LOUIS": 12
+   },
+   "total": {
+    "ERIC": {
+     "death": 217,
+     "kill": 221,
+     "killBy": {
+      "ERIC": 10,
+      "LOUIS": 200
+     },
+     "killFrom": {
+      "Arrow": 169,
+      "Brambles": 6,
+      "Explosion": 10,
+      "JumpedOn": 24,
+      "Lava": 1,
+      "Miasma": 1,
+      "SpikeBall": 1,
+      "Squish": 5
+     },
+     "self": 10,
+     "win": 15
+    },
+    "LOUIS": {
+     "death": 229,
+     "kill": 213,
+     "killBy": {
+      "ERIC": 211,
+      "LOUIS": 13
+     },
+     "killFrom": {
+      "Arrow": 155,
+      "Brambles": 12,
+      "Explosion": 11,
+      "JumpedOn": 45,
+      "Lava": 1,
+      "Miasma": 4,
+      "Squish": 1
+     },
+     "self": 13,
+     "win": 17
+    }
+   },
+   "totalWin": {
+    "ERIC": 15,
+    "LOUIS": 17
+   }
+  },
+  "date": "2026-01-22",
+  "id": "ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-01-22-20",
+   "today": {
+    "ERIC": {
+     "death": 67,
+     "kill": 86,
+     "killBy": {
+      "ERIC": 7,
+      "JULIEN": 60
+     },
+     "killFrom": {
+      "Arrow": 48,
+      "Brambles": 1,
+      "Explosion": 4,
+      "JumpedOn": 13,
+      "Lava": 1
+     },
+     "self": 7,
+     "win": 13
+    },
+    "JULIEN": {
+     "death": 89,
+     "kill": 68,
+     "killBy": {
+      "ERIC": 79,
+      "JULIEN": 8
+     },
+     "killFrom": {
+      "Arrow": 68,
+      "Explosion": 6,
+      "FallingObject": 1,
+      "JumpedOn": 11,
+      "Miasma": 1,
+      "SpikeBall": 1,
+      "Squish": 1
+     },
+     "self": 8,
+     "win": 5
+    }
+   },
+   "todayWin": {
+    "ERIC": 13,
+    "JULIEN": 5
+   },
+   "total": {
+    "ERIC": {
+     "death": 67,
+     "kill": 86,
+     "killBy": {
+      "ERIC": 7,
+      "JULIEN": 60
+     },
+     "killFrom": {
+      "Arrow": 48,
+      "Brambles": 1,
+      "Explosion": 4,
+      "JumpedOn": 13,
+      "Lava": 1
+     },
+     "self": 7,
+     "win": 14
+    },
+    "JULIEN": {
+     "death": 89,
+     "kill": 68,
+     "killBy": {
+      "ERIC": 79,
+      "JULIEN": 8
+     },
+     "killFrom": {
+      "Arrow": 68,
+      "Explosion": 6,
+      "FallingObject": 1,
+      "JumpedOn": 11,
+      "Miasma": 1,
+      "SpikeBall": 1,
+      "Squish": 1
+     },
+     "self": 8,
+     "win": 5
+    }
+   },
+   "totalWin": {
+    "ERIC": 14,
+    "JULIEN": 5
+   }
+  },
+  "date": "2026-01-22",
+  "id": "ERIC-JULIEN",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-01-17-01",
+   "today": {
+    "DAVID": {
+     "death": 417,
+     "kill": 485,
+     "killBy": {
+      "DAVID": 26,
+      "ERIC": 130,
+      "JULIEN": 101,
+      "LOUIS": 152
+     },
+     "killFrom": {
+      "Arrow": 301,
+      "Brambles": 2,
+      "Explosion": 17,
+      "FallingObject": 1,
+      "JumpedOn": 84,
+      "Lava": 1,
+      "Miasma": 2,
+      "Shock": 1,
+      "SpikeBall": 2,
+      "Squish": 6
+     },
+     "self": 26,
+     "win": 20
+    },
+    "ERIC": {
+     "death": 411,
+     "kill": 475,
+     "killBy": {
+      "DAVID": 153,
+      "ERIC": 21,
+      "JULIEN": 105,
+      "LOUIS": 129
+     },
+     "killFrom": {
+      "Arrow": 304,
+      "Brambles": 6,
+      "Explosion": 17,
+      "FallingObject": 1,
+      "JumpedOn": 78,
+      "Shock": 1,
+      "SpikeBall": 2,
+      "Squish": 2
+     },
+     "self": 21,
+     "win": 19
+    },
+    "JULIEN": {
+     "death": 481,
+     "kill": 325,
+     "killBy": {
+      "DAVID": 163,
+      "ERIC": 177,
+      "JULIEN": 12,
+      "LOUIS": 123
+     },
+     "killFrom": {
+      "Arrow": 373,
+      "Brambles": 6,
+      "Explosion": 14,
+      "JumpedOn": 78,
+      "Lava": 1,
+      "Shock": 2,
+      "SpikeBall": 2,
+      "Squish": 5
+     },
+     "self": 12,
+     "win": 4
+    },
+    "LOUIS": {
+     "death": 424,
+     "kill": 424,
+     "killBy": {
+      "DAVID": 143,
+      "ERIC": 147,
+      "JULIEN": 107,
+      "LOUIS": 20
+     },
+     "killFrom": {
+      "Arrow": 323,
+      "Brambles": 7,
+      "Explosion": 13,
+      "FallingObject": 1,
+      "JumpedOn": 71,
+      "Miasma": 2,
+      "SpikeBall": 4,
+      "Squish": 3
+     },
+     "self": 20,
+     "win": 15
+    }
+   },
+   "todayWin": {
+    "DAVID": 20,
+    "ERIC": 19,
+    "JULIEN": 4,
+    "LOUIS": 15
+   },
+   "total": {
+    "DAVID": {
+     "death": 417,
+     "kill": 485,
+     "killBy": {
+      "DAVID": 26,
+      "ERIC": 130,
+      "JULIEN": 101,
+      "LOUIS": 152
+     },
+     "killFrom": {
+      "Arrow": 301,
+      "Brambles": 2,
+      "Explosion": 17,
+      "FallingObject": 1,
+      "JumpedOn": 84,
+      "Lava": 1,
+      "Miasma": 2,
+      "Shock": 1,
+      "SpikeBall": 2,
+      "Squish": 6
+     },
+     "self": 26,
+     "win": 20
+    },
+    "ERIC": {
+     "death": 411,
+     "kill": 475,
+     "killBy": {
+      "DAVID": 153,
+      "ERIC": 21,
+      "JULIEN": 105,
+      "LOUIS": 129
+     },
+     "killFrom": {
+      "Arrow": 304,
+      "Brambles": 6,
+      "Explosion": 17,
+      "FallingObject": 1,
+      "JumpedOn": 78,
+      "Shock": 1,
+      "SpikeBall": 2,
+      "Squish": 2
+     },
+     "self": 21,
+     "win": 19
+    },
+    "JULIEN": {
+     "death": 481,
+     "kill": 325,
+     "killBy": {
+      "DAVID": 163,
+      "ERIC": 177,
+      "JULIEN": 12,
+      "LOUIS": 123
+     },
+     "killFrom": {
+      "Arrow": 373,
+      "Brambles": 6,
+      "Explosion": 14,
+      "JumpedOn": 78,
+      "Lava": 1,
+      "Shock": 2,
+      "SpikeBall": 2,
+      "Squish": 5
+     },
+     "self": 12,
+     "win": 4
+    },
+    "LOUIS": {
+     "death": 424,
+     "kill": 424,
+     "killBy": {
+      "DAVID": 143,
+      "ERIC": 147,
+      "JULIEN": 107,
+      "LOUIS": 20
+     },
+     "killFrom": {
+      "Arrow": 323,
+      "Brambles": 7,
+      "Explosion": 13,
+      "FallingObject": 1,
+      "JumpedOn": 71,
+      "Miasma": 2,
+      "SpikeBall": 4,
+      "Squish": 3
+     },
+     "self": 20,
+     "win": 15
+    }
+   },
+   "totalWin": {
+    "DAVID": 20,
+    "ERIC": 19,
+    "JULIEN": 4,
+    "LOUIS": 15
+   }
+  },
+  "date": "2026-01-17",
+  "id": "DAVID-ERIC-JULIEN-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-01-15-00",
+   "today": {
+    "DAVID": {
+     "death": 155,
+     "kill": 217,
+     "killBy": {
+      "DAVID": 10,
+      "ERIC": 59,
+      "LOUIS": 53,
+      "MEHDI": 32
+     },
+     "killFrom": {
+      "Arrow": 122,
+      "Brambles": 2,
+      "Explosion": 5,
+      "JumpedOn": 23,
+      "Lava": 1,
+      "Squish": 2
+     },
+     "self": 10,
+     "win": 10
+    },
+    "ERIC": {
+     "death": 176,
+     "kill": 197,
+     "killBy": {
+      "DAVID": 71,
+      "ERIC": 7,
+      "LOUIS": 69,
+      "MEHDI": 29
+     },
+     "killFrom": {
+      "Arrow": 136,
+      "Brambles": 3,
+      "Explosion": 7,
+      "JumpedOn": 28,
+      "Lava": 1,
+      "Squish": 1
+     },
+     "self": 7,
+     "win": 8
+    },
+    "LOUIS": {
+     "death": 173,
+     "kill": 195,
+     "killBy": {
+      "DAVID": 67,
+      "ERIC": 60,
+      "LOUIS": 9,
+      "MEHDI": 36
+     },
+     "killFrom": {
+      "Arrow": 129,
+      "Brambles": 1,
+      "Explosion": 9,
+      "FallingObject": 2,
+      "JumpedOn": 31,
+      "Squish": 1
+     },
+     "self": 9,
+     "win": 6
+    },
+    "MEHDI": {
+     "death": 214,
+     "kill": 107,
+     "killBy": {
+      "DAVID": 69,
+      "ERIC": 71,
+      "LOUIS": 64,
+      "MEHDI": 10
+     },
+     "killFrom": {
+      "Arrow": 166,
+      "Explosion": 4,
+      "FallingObject": 1,
+      "JumpedOn": 39,
+      "Lava": 2,
+      "Squish": 2
+     },
+     "self": 10,
+     "win": 0
+    }
+   },
+   "todayWin": {
+    "DAVID": 10,
+    "ERIC": 8,
+    "LOUIS": 6,
+    "MEHDI": 0
+   },
+   "total": {
+    "DAVID": {
+     "death": 155,
+     "kill": 217,
+     "killBy": {
+      "DAVID": 10,
+      "ERIC": 59,
+      "LOUIS": 53,
+      "MEHDI": 32
+     },
+     "killFrom": {
+      "Arrow": 122,
+      "Brambles": 2,
+      "Explosion": 5,
+      "JumpedOn": 23,
+      "Lava": 1,
+      "Squish": 2
+     },
+     "self": 10,
+     "win": 10
+    },
+    "ERIC": {
+     "death": 176,
+     "kill": 197,
+     "killBy": {
+      "DAVID": 71,
+      "ERIC": 7,
+      "LOUIS": 69,
+      "MEHDI": 29
+     },
+     "killFrom": {
+      "Arrow": 136,
+      "Brambles": 3,
+      "Explosion": 7,
+      "JumpedOn": 28,
+      "Lava": 1,
+      "Squish": 1
+     },
+     "self": 7,
+     "win": 8
+    },
+    "LOUIS": {
+     "death": 173,
+     "kill": 195,
+     "killBy": {
+      "DAVID": 67,
+      "ERIC": 60,
+      "LOUIS": 9,
+      "MEHDI": 36
+     },
+     "killFrom": {
+      "Arrow": 129,
+      "Brambles": 1,
+      "Explosion": 9,
+      "FallingObject": 2,
+      "JumpedOn": 31,
+      "Squish": 1
+     },
+     "self": 9,
+     "win": 6
+    },
+    "MEHDI": {
+     "death": 214,
+     "kill": 107,
+     "killBy": {
+      "DAVID": 69,
+      "ERIC": 71,
+      "LOUIS": 64,
+      "MEHDI": 10
+     },
+     "killFrom": {
+      "Arrow": 166,
+      "Explosion": 4,
+      "FallingObject": 1,
+      "JumpedOn": 39,
+      "Lava": 2,
+      "Squish": 2
+     },
+     "self": 10,
+     "win": 0
+    }
+   },
+   "totalWin": {
+    "DAVID": 10,
+    "ERIC": 8,
+    "LOUIS": 6,
+    "MEHDI": 0
+   }
+  },
+  "date": "2026-01-15",
+  "id": "DAVID-ERIC-LOUIS-MEHDI",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-01-13-00",
+   "today": {
+    "DAVID": {
+     "death": 163,
+     "kill": 155,
+     "killBy": {
+      "DAVID": 15,
+      "ERIC": 73,
+      "LOUIS": 73
+     },
+     "killFrom": {
+      "Arrow": 123,
+      "Brambles": 5,
+      "Explosion": 12,
+      "JumpedOn": 21,
+      "SpikeBall": 1,
+      "Squish": 1
+     },
+     "self": 15,
+     "win": 6
+    },
+    "ERIC": {
+     "death": 167,
+     "kill": 159,
+     "killBy": {
+      "DAVID": 76,
+      "ERIC": 7,
+      "LOUIS": 80
+     },
+     "killFrom": {
+      "Arrow": 127,
+      "Brambles": 4,
+      "Explosion": 9,
+      "JumpedOn": 21,
+      "Shock": 2,
+      "SpikeBall": 1,
+      "Squish": 3
+     },
+     "self": 7,
+     "win": 7
+    },
+    "LOUIS": {
+     "death": 158,
+     "kill": 166,
+     "killBy": {
+      "DAVID": 64,
+      "ERIC": 79,
+      "LOUIS": 13
+     },
+     "killFrom": {
+      "Arrow": 115,
+      "Brambles": 5,
+      "Explosion": 5,
+      "JumpedOn": 30,
+      "Lava": 1,
+      "SpikeBall": 1,
+      "Squish": 1
+     },
+     "self": 13,
+     "win": 11
+    }
+   },
+   "todayWin": {
+    "DAVID": 6,
+    "ERIC": 7,
+    "LOUIS": 11
+   },
+   "total": {
+    "DAVID": {
+     "death": 519,
+     "kill": 533,
+     "killBy": {
+      "DAVID": 38,
+      "ERIC": 251,
+      "LOUIS": 225
+     },
+     "killFrom": {
+      "Arrow": 387,
+      "Brambles": 12,
+      "Explosion": 27,
+      "JumpedOn": 81,
+      "Lava": 5,
+      "Shock": 1,
+      "SpikeBall": 2,
+      "Squish": 4
+     },
+     "self": 38,
+     "win": 168
+    },
+    "ERIC": {
+     "death": 550,
+     "kill": 535,
+     "killBy": {
+      "DAVID": 244,
+      "ERIC": 30,
+      "LOUIS": 271
+     },
+     "killFrom": {
+      "Arrow": 422,
+      "Brambles": 12,
+      "Explosion": 22,
+      "JumpedOn": 85,
+      "Lava": 2,
+      "Miasma": 1,
+      "Shock": 2,
+      "SpikeBall": 1,
+      "Squish": 3
+     },
+     "self": 30,
+     "win": 182
+    },
+    "LOUIS": {
+     "death": 545,
+     "kill": 534,
+     "killBy": {
+      "DAVID": 251,
+      "ERIC": 254,
+      "LOUIS": 38
+     },
+     "killFrom": {
+      "Arrow": 405,
+      "Brambles": 11,
+      "Explosion": 24,
+      "FallingObject": 2,
+      "JumpedOn": 95,
+      "Lava": 5,
+      "Shock": 1,
+      "SpikeBall": 1,
+      "Squish": 1
+     },
+     "self": 38,
+     "win": 183
+    }
+   },
+   "totalWin": {
+    "DAVID": 168,
+    "ERIC": 182,
+    "LOUIS": 183
+   }
+  },
+  "date": "2026-01-13",
+  "id": "DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2026-01-08-00",
+   "today": {
+    "ERIC": {
+     "death": 77,
+     "kill": 99,
+     "killBy": {
+      "ERIC": 2,
+      "LOUIS": 73
+     },
+     "killFrom": {
+      "Arrow": 61,
+      "Brambles": 1,
+      "Explosion": 5,
+      "JumpedOn": 8,
+      "Squish": 2
+     },
+     "self": 2,
+     "win": 10
+    },
+    "LOUIS": {
+     "death": 106,
+     "kill": 80,
+     "killBy": {
+      "ERIC": 97,
+      "LOUIS": 7
+     },
+     "killFrom": {
+      "Arrow": 73,
+      "Brambles": 6,
+      "Explosion": 5,
+      "JumpedOn": 20,
+      "Miasma": 2
+     },
+     "self": 7,
+     "win": 2
+    }
+   },
+   "todayWin": {
+    "ERIC": 10,
+    "LOUIS": 2
+   },
+   "total": {
+    "ERIC": {
+     "death": 77,
+     "kill": 99,
+     "killBy": {
+      "ERIC": 2,
+      "LOUIS": 73
+     },
+     "killFrom": {
+      "Arrow": 61,
+      "Brambles": 1,
+      "Explosion": 5,
+      "JumpedOn": 8,
+      "Squish": 2
+     },
+     "self": 2,
+     "win": 10
+    },
+    "LOUIS": {
+     "death": 106,
+     "kill": 80,
+     "killBy": {
+      "ERIC": 97,
+      "LOUIS": 7
+     },
+     "killFrom": {
+      "Arrow": 73,
+      "Brambles": 6,
+      "Explosion": 5,
+      "JumpedOn": 20,
+      "Miasma": 2
+     },
+     "self": 7,
+     "win": 5
+    }
+   },
+   "totalWin": {
+    "ERIC": 10,
+    "LOUIS": 5
+   }
+  },
+  "date": "2026-01-08",
+  "id": "ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2025-12-19-00",
+   "today": {
+    "BENOIT": {
+     "death": 87,
+     "kill": 51,
+     "killBy": {
+      "BENOIT": 7,
+      "DAVID": 51,
+      "LOUIS": 27
+     },
+     "killFrom": {
+      "Arrow": 53,
+      "Brambles": 2,
+      "Explosion": 7,
+      "FallingObject": 1,
+      "JumpedOn": 21,
+      "SpikeBall": 2,
+      "Squish": 1
+     },
+     "self": 7,
+     "win": 0
+    },
+    "DAVID": {
+     "death": 64,
+     "kill": 99,
+     "killBy": {
+      "BENOIT": 19,
+      "DAVID": 6,
+      "LOUIS": 39
+     },
+     "killFrom": {
+      "Arrow": 50,
+      "Brambles": 4,
+      "Explosion": 2,
+      "FallingObject": 1,
+      "JumpedOn": 6,
+      "Squish": 1
+     },
+     "self": 6,
+     "win": 8
+    },
+    "LOUIS": {
+     "death": 71,
+     "kill": 69,
+     "killBy": {
+      "BENOIT": 25,
+      "DAVID": 42,
+      "LOUIS": 3
+     },
+     "killFrom": {
+      "Arrow": 62,
+      "Brambles": 1,
+      "JumpedOn": 7,
+      "SpikeBall": 1
+     },
+     "self": 3,
+     "win": 4
+    }
+   },
+   "todayWin": {
+    "BENOIT": 0,
+    "DAVID": 8,
+    "LOUIS": 4
+   },
+   "total": {
+    "BENOIT": {
+     "death": 87,
+     "kill": 51,
+     "killBy": {
+      "BENOIT": 7,
+      "DAVID": 51,
+      "LOUIS": 27
+     },
+     "killFrom": {
+      "Arrow": 53,
+      "Brambles": 2,
+      "Explosion": 7,
+      "FallingObject": 1,
+      "JumpedOn": 21,
+      "SpikeBall": 2,
+      "Squish": 1
+     },
+     "self": 7,
+     "win": 0
+    },
+    "DAVID": {
+     "death": 64,
+     "kill": 99,
+     "killBy": {
+      "BENOIT": 19,
+      "DAVID": 6,
+      "LOUIS": 39
+     },
+     "killFrom": {
+      "Arrow": 50,
+      "Brambles": 4,
+      "Explosion": 2,
+      "FallingObject": 1,
+      "JumpedOn": 6,
+      "Squish": 1
+     },
+     "self": 6,
+     "win": 8
+    },
+    "LOUIS": {
+     "death": 71,
+     "kill": 69,
+     "killBy": {
+      "BENOIT": 25,
+      "DAVID": 42,
+      "LOUIS": 3
+     },
+     "killFrom": {
+      "Arrow": 62,
+      "Brambles": 1,
+      "JumpedOn": 7,
+      "SpikeBall": 1
+     },
+     "self": 3,
+     "win": 4
+    }
+   },
+   "totalWin": {
+    "BENOIT": 0,
+    "DAVID": 8,
+    "LOUIS": 4
+   }
+  },
+  "date": "2025-12-19",
+  "id": "BENOIT-DAVID-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2025-12-18-00",
+   "today": {
+    "DAVID": {
+     "death": 178,
+     "kill": 203,
+     "killBy": {
+      "DAVID": 10,
+      "ERIC": 89,
+      "LOUIS": 79
+     },
+     "killFrom": {
+      "Arrow": 136,
+      "Brambles": 5,
+      "Explosion": 5,
+      "JumpedOn": 29,
+      "Lava": 2,
+      "Shock": 1
+     },
+     "self": 10,
+     "win": 11
+    },
+    "ERIC": {
+     "death": 203,
+     "kill": 184,
+     "killBy": {
+      "DAVID": 94,
+      "ERIC": 13,
+      "LOUIS": 96
+     },
+     "killFrom": {
+      "Arrow": 153,
+      "Brambles": 6,
+      "Explosion": 4,
+      "JumpedOn": 39,
+      "Lava": 1
+     },
+     "self": 13,
+     "win": 12
+    },
+    "LOUIS": {
+     "death": 194,
+     "kill": 188,
+     "killBy": {
+      "DAVID": 99,
+      "ERIC": 82,
+      "LOUIS": 13
+     },
+     "killFrom": {
+      "Arrow": 145,
+      "Brambles": 5,
+      "Explosion": 8,
+      "JumpedOn": 35,
+      "Lava": 1
+     },
+     "self": 13,
+     "win": 9
+    }
+   },
+   "todayWin": {
+    "DAVID": 11,
+    "ERIC": 12,
+    "LOUIS": 9
+   },
+   "total": {
+    "DAVID": {
+     "death": 356,
+     "kill": 378,
+     "killBy": {
+      "DAVID": 23,
+      "ERIC": 178,
+      "LOUIS": 152
+     },
+     "killFrom": {
+      "Arrow": 264,
+      "Brambles": 7,
+      "Explosion": 15,
+      "JumpedOn": 60,
+      "Lava": 5,
+      "Shock": 1,
+      "SpikeBall": 1,
+      "Squish": 3
+     },
+     "self": 23,
+     "win": 162
+    },
+    "ERIC": {
+     "death": 383,
+     "kill": 376,
+     "killBy": {
+      "DAVID": 168,
+      "ERIC": 23,
+      "LOUIS": 191
+     },
+     "killFrom": {
+      "Arrow": 295,
+      "Brambles": 8,
+      "Explosion": 13,
+      "JumpedOn": 64,
+      "Lava": 2,
+      "Miasma": 1
+     },
+     "self": 23,
+     "win": 175
+    },
+    "LOUIS": {
+     "death": 387,
+     "kill": 368,
+     "killBy": {
+      "DAVID": 187,
+      "ERIC": 175,
+      "LOUIS": 25
+     },
+     "killFrom": {
+      "Arrow": 290,
+      "Brambles": 6,
+      "Explosion": 19,
+      "FallingObject": 2,
+      "JumpedOn": 65,
+      "Lava": 4,
+      "Shock": 1
+     },
+     "self": 25,
+     "win": 172
+    }
+   },
+   "totalWin": {
+    "DAVID": 162,
+    "ERIC": 175,
+    "LOUIS": 172
+   }
+  },
+  "date": "2025-12-18",
+  "id": "DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2025-12-18-23",
+   "today": {
+    "BENOIT": {
+     "death": 115,
+     "kill": 96,
+     "killBy": {
+      "BENOIT": 3,
+      "DAVID": 40,
+      "ERIC": 40,
+      "LOUIS": 31
+     },
+     "killFrom": {
+      "Arrow": 98,
+      "Brambles": 2,
+      "Explosion": 4,
+      "JumpedOn": 10,
+      "Squish": 1
+     },
+     "self": 3,
+     "win": 1
+    },
+    "DAVID": {
+     "death": 109,
+     "kill": 134,
+     "killBy": {
+      "BENOIT": 25,
+      "DAVID": 7,
+      "ERIC": 40,
+      "LOUIS": 35
+     },
+     "killFrom": {
+      "Arrow": 76,
+      "Brambles": 1,
+      "Explosion": 2,
+      "FallingObject": 2,
+      "JumpedOn": 25,
+      "Lava": 1,
+      "Squish": 2
+     },
+     "self": 7,
+     "win": 5
+    },
+    "ERIC": {
+     "death": 114,
+     "kill": 120,
+     "killBy": {
+      "BENOIT": 39,
+      "DAVID": 38,
+      "ERIC": 3,
+      "LOUIS": 33
+     },
+     "killFrom": {
+      "Arrow": 85,
+      "Brambles": 4,
+      "Explosion": 2,
+      "JumpedOn": 21,
+      "Shock": 1,
+      "Squish": 1
+     },
+     "self": 3,
+     "win": 4
+    },
+    "LOUIS": {
+     "death": 119,
+     "kill": 101,
+     "killBy": {
+      "BENOIT": 29,
+      "DAVID": 49,
+      "ERIC": 37,
+      "LOUIS": 2
+     },
+     "killFrom": {
+      "Arrow": 88,
+      "Brambles": 1,
+      "Explosion": 1,
+      "FallingObject": 1,
+      "JumpedOn": 26,
+      "Squish": 2
+     },
+     "self": 2,
+     "win": 6
+    }
+   },
+   "todayWin": {
+    "BENOIT": 1,
+    "DAVID": 5,
+    "ERIC": 4,
+    "LOUIS": 6
+   },
+   "total": {
+    "BENOIT": {
+     "death": 115,
+     "kill": 96,
+     "killBy": {
+      "BENOIT": 3,
+      "DAVID": 40,
+      "ERIC": 40,
+      "LOUIS": 31
+     },
+     "killFrom": {
+      "Arrow": 98,
+      "Brambles": 2,
+      "Explosion": 4,
+      "JumpedOn": 10,
+      "Squish": 1
+     },
+     "self": 3,
+     "win": 1
+    },
+    "DAVID": {
+     "death": 109,
+     "kill": 134,
+     "killBy": {
+      "BENOIT": 25,
+      "DAVID": 7,
+      "ERIC": 40,
+      "LOUIS": 35
+     },
+     "killFrom": {
+      "Arrow": 76,
+      "Brambles": 1,
+      "Explosion": 2,
+      "FallingObject": 2,
+      "JumpedOn": 25,
+      "Lava": 1,
+      "Squish": 2
+     },
+     "self": 7,
+     "win": 5
+    },
+    "ERIC": {
+     "death": 114,
+     "kill": 120,
+     "killBy": {
+      "BENOIT": 39,
+      "DAVID": 38,
+      "ERIC": 3,
+      "LOUIS": 33
+     },
+     "killFrom": {
+      "Arrow": 85,
+      "Brambles": 4,
+      "Explosion": 2,
+      "JumpedOn": 21,
+      "Shock": 1,
+      "Squish": 1
+     },
+     "self": 3,
+     "win": 4
+    },
+    "LOUIS": {
+     "death": 119,
+     "kill": 101,
+     "killBy": {
+      "BENOIT": 29,
+      "DAVID": 49,
+      "ERIC": 37,
+      "LOUIS": 2
+     },
+     "killFrom": {
+      "Arrow": 88,
+      "Brambles": 1,
+      "Explosion": 1,
+      "FallingObject": 1,
+      "JumpedOn": 26,
+      "Squish": 2
+     },
+     "self": 2,
+     "win": 6
+    }
+   },
+   "totalWin": {
+    "BENOIT": 4,
+    "DAVID": 17,
+    "ERIC": 9,
+    "LOUIS": 13
+   }
+  },
+  "date": "2025-12-18",
+  "id": "BENOIT-DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2025-12-11-00",
+   "today": {
+    "DAVID": {
+     "death": 178,
+     "kill": 175,
+     "killBy": {
+      "DAVID": 13,
+      "ERIC": 89,
+      "LOUIS": 73
+     },
+     "killFrom": {
+      "Arrow": 128,
+      "Brambles": 2,
+      "Explosion": 10,
+      "JumpedOn": 31,
+      "Lava": 3,
+      "SpikeBall": 1,
+      "Squish": 3
+     },
+     "self": 13,
+     "win": 7
+    },
+    "ERIC": {
+     "death": 180,
+     "kill": 192,
+     "killBy": {
+      "DAVID": 74,
+      "ERIC": 10,
+      "LOUIS": 95
+     },
+     "killFrom": {
+      "Arrow": 142,
+      "Brambles": 2,
+      "Explosion": 9,
+      "JumpedOn": 25,
+      "Lava": 1,
+      "Miasma": 1
+     },
+     "self": 10,
+     "win": 13
+    },
+    "LOUIS": {
+     "death": 193,
+     "kill": 180,
+     "killBy": {
+      "DAVID": 88,
+      "ERIC": 93,
+      "LOUIS": 12
+     },
+     "killFrom": {
+      "Arrow": 145,
+      "Brambles": 1,
+      "Explosion": 11,
+      "FallingObject": 2,
+      "JumpedOn": 30,
+      "Lava": 3,
+      "Shock": 1
+     },
+     "self": 12,
+     "win": 8
+    }
+   },
+   "todayWin": {
+    "DAVID": 7,
+    "ERIC": 13,
+    "LOUIS": 8
+   },
+   "total": {
+    "DAVID": {
+     "death": 178,
+     "kill": 175,
+     "killBy": {
+      "DAVID": 13,
+      "ERIC": 89,
+      "LOUIS": 73
+     },
+     "killFrom": {
+      "Arrow": 128,
+      "Brambles": 2,
+      "Explosion": 10,
+      "JumpedOn": 31,
+      "Lava": 3,
+      "SpikeBall": 1,
+      "Squish": 3
+     },
+     "self": 13,
+     "win": 151
+    },
+    "ERIC": {
+     "death": 180,
+     "kill": 192,
+     "killBy": {
+      "DAVID": 74,
+      "ERIC": 10,
+      "LOUIS": 95
+     },
+     "killFrom": {
+      "Arrow": 142,
+      "Brambles": 2,
+      "Explosion": 9,
+      "JumpedOn": 25,
+      "Lava": 1,
+      "Miasma": 1
+     },
+     "self": 10,
+     "win": 163
+    },
+    "LOUIS": {
+     "death": 193,
+     "kill": 180,
+     "killBy": {
+      "DAVID": 88,
+      "ERIC": 93,
+      "LOUIS": 12
+     },
+     "killFrom": {
+      "Arrow": 145,
+      "Brambles": 1,
+      "Explosion": 11,
+      "FallingObject": 2,
+      "JumpedOn": 30,
+      "Lava": 3,
+      "Shock": 1
+     },
+     "self": 12,
+     "win": 163
+    }
+   },
+   "totalWin": {
+    "DAVID": 151,
+    "ERIC": 163,
+    "LOUIS": 163
+   }
+  },
+  "date": "2025-12-11",
+  "id": "DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2025-12-08-12",
+   "today": {
+    "DAVID": {
+     "death": 0,
+     "kill": 8,
+     "killBy": {},
+     "killFrom": {},
+     "self": 0,
+     "win": 2
+    },
+    "ERIC": {
+     "death": 8,
+     "kill": 0,
+     "killBy": {
+      "DAVID": 8
+     },
+     "killFrom": {
+      "Arrow": 4,
+      "JumpedOn": 4
+     },
+     "self": 0,
+     "win": 0
+    }
+   },
+   "todayWin": {
+    "DAVID": 2,
+    "ERIC": 0
+   },
+   "total": {
+    "DAVID": {
+     "death": 0,
+     "kill": 8,
+     "killBy": {},
+     "killFrom": {},
+     "self": 0,
+     "win": 2
+    },
+    "ERIC": {
+     "death": 8,
+     "kill": 0,
+     "killBy": {
+      "DAVID": 8
+     },
+     "killFrom": {
+      "Arrow": 4,
+      "JumpedOn": 4
+     },
+     "self": 0,
+     "win": 0
+    }
+   },
+   "totalWin": {
+    "DAVID": 2,
+    "ERIC": 0
+   }
+  },
+  "date": "2025-12-08",
+  "id": "DAVID-ERIC",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2025-12-04-00",
+   "todayWin": {
+    "DAVID": 9,
+    "ERIC": 12,
+    "LOUIS": 14
+   },
+   "totalWin": {
+    "DAVID": 144,
+    "ERIC": 150,
+    "LOUIS": 155
+   }
+  },
+  "date": "2025-12-04",
+  "id": "DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2025-12-01-20",
+   "todayWin": {
+    "ERIC": 1,
+    "JULIEN": 0
+   },
+   "totalWin": {
+    "ERIC": 1,
+    "JULIEN": 0
+   }
+  },
+  "date": "2025-12-01",
+  "id": "ERIC-JULIEN",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2025-12-01-21",
+   "todayWin": {
+    "DAVID": 1,
+    "ERIC": 8,
+    "JULIEN": 1
+   },
+   "totalWin": {
+    "DAVID": 4,
+    "ERIC": 15,
+    "JULIEN": 1
+   }
+  },
+  "date": "2025-12-01",
+  "id": "DAVID-ERIC-JULIEN",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2025-11-28-00",
+   "todayWin": {
+    "DAVID": 10,
+    "ERIC": 12,
+    "LOUIS": 5
+   },
+   "totalWin": {
+    "DAVID": 135,
+    "ERIC": 138,
+    "LOUIS": 141
+   }
+  },
+  "date": "2025-11-28",
+  "id": "DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2025-11-22-01",
+   "todayWin": {
+    "DAVID": 14,
+    "ERIC": 12,
+    "JULIEN": 4,
+    "MEHDI": 3
+   },
+   "totalWin": {
+    "DAVID": 14,
+    "ERIC": 12,
+    "JULIEN": 4,
+    "MEHDI": 3
+   }
+  },
+  "date": "2025-11-22",
+  "id": "DAVID-ERIC-JULIEN-MEHDI",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2025-11-21-21",
+   "todayWin": {
+    "DAVID": 3,
+    "ERIC": 7,
+    "JULIEN": 0
+   },
+   "totalWin": {
+    "DAVID": 3,
+    "ERIC": 7,
+    "JULIEN": 0
+   }
+  },
+  "date": "2025-11-21",
+  "id": "DAVID-ERIC-JULIEN",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2025-11-19-00",
+   "todayWin": {
+    "BENOIT": 3,
+    "DAVID": 12,
+    "ERIC": 5,
+    "LOUIS": 7
+   },
+   "totalWin": {
+    "BENOIT": 3,
+    "DAVID": 12,
+    "ERIC": 5,
+    "LOUIS": 7
+   }
+  },
+  "date": "2025-11-19",
+  "id": "BENOIT-DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2025-11-18-22",
+   "todayWin": {
+    "DAVID": 3,
+    "ERIC": 1,
+    "LOUIS": 4
+   },
+   "totalWin": {
+    "DAVID": 125,
+    "ERIC": 126,
+    "LOUIS": 136
+   }
+  },
+  "date": "2025-11-18",
+  "id": "DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2025-11-12-00",
+   "todayWin": {
+    "DAVID": 1,
+    "ERIC": 6,
+    "LOUIS": 8
+   },
+   "totalWin": {
+    "DAVID": 122,
+    "ERIC": 125,
+    "LOUIS": 132
+   }
+  },
+  "date": "2025-11-12",
+  "id": "DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2025-11-12-00",
+   "todayWin": {
+    "ERIC": 0,
+    "LOUIS": 3
+   },
+   "totalWin": {
+    "ERIC": 0,
+    "LOUIS": 3
+   }
+  },
+  "date": "2025-11-12",
+  "id": "ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2025-10-24-00",
+   "todayWin": {
+    "DAVID": 8,
+    "ERIC": 5,
+    "LOUIS": 14
+   },
+   "totalWin": {
+    "DAVID": 121,
+    "ERIC": 119,
+    "LOUIS": 124
+   }
+  },
+  "date": "2025-10-24",
+  "id": "DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2025-10-16-00",
+   "todayWin": {
+    "DAVID": 10,
+    "ERIC": 11,
+    "LOUIS": 17
+   },
+   "totalWin": {
+    "DAVID": 113,
+    "ERIC": 114,
+    "LOUIS": 110
+   }
+  },
+  "date": "2025-10-16",
+  "id": "DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2025-10-02-00",
+   "todayWin": {
+    "DAVID": 14,
+    "ERIC": 15,
+    "LOUIS": 14
+   },
+   "totalWin": {
+    "DAVID": 103,
+    "ERIC": 103,
+    "LOUIS": 93
+   }
+  },
+  "date": "2025-10-02",
+  "id": "DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2025-09-17-01",
+   "todayWin": {
+    "DAVID": 34,
+    "ERIC": 18,
+    "LOUIS": 27
+   },
+   "totalWin": {
+    "DAVID": 89,
+    "ERIC": 88,
+    "LOUIS": 79
+   }
+  },
+  "date": "2025-09-17",
+  "id": "DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2025-09-12-00",
+   "todayWin": {
+    "DAVID": 18,
+    "ERIC": 24,
+    "LOUIS": 22
+   },
+   "totalWin": {
+    "DAVID": 55,
+    "ERIC": 70,
+    "LOUIS": 52
+   }
+  },
+  "date": "2025-09-12",
+  "id": "DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2025-06-05-00",
+   "todayWin": {
+    "DAVID": 26,
+    "ERIC": 23,
+    "LOUIS": 17
+   },
+   "totalWin": {
+    "DAVID": 37,
+    "ERIC": 46,
+    "LOUIS": 30
+   }
+  },
+  "date": "2025-06-05",
+  "id": "DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ },
+ {
+  "data": {
+   "date": "2025-06-03-00",
+   "todayWin": {
+    "DAVID": 11,
+    "ERIC": 23,
+    "LOUIS": 13
+   },
+   "totalWin": {
+    "DAVID": 11,
+    "ERIC": 23,
+    "LOUIS": 13
+   }
+  },
+  "date": "2025-06-03",
+  "id": "DAVID-ERIC-LOUIS",
+  "mode": "HeadHunters"
+ }
+]

@@ -1,0 +1,170 @@
+{
+ "body": {
+  "live": true,
+  "session": {
+   "date": "2026-02-25",
+   "details": {
+    "ahead_matrix": {},
+    "awards": [
+     {
+      "emoji": "🏹",
+      "holders": [
+       [
+        "LOUIS"
+       ]
+      ],
+      "title": "Meilleur tueur",
+      "unit": "kills",
+      "value": 349
+     },
+     {
+      "emoji": "🎯",
+      "holders": [
+       [
+        "LOUIS",
+        "DAVID"
+       ]
+      ],
+      "title": "Bourreau",
+      "unit": "kills sur la même cible",
+      "value": 131
+     },
+     {
+      "emoji": "💥",
+      "holders": [
+       [
+        "ERIC"
+       ]
+      ],
+      "title": "Kamikaze",
+      "unit": "auto-kills",
+      "value": 21
+     }
+    ],
+    "combat": {
+     "BENOIT": {
+      "death": 349,
+      "kill": 256,
+      "killBy": {
+       "BENOIT": 10,
+       "DAVID": 111,
+       "ERIC": 124,
+       "LOUIS": 102
+      },
+      "killFrom": {
+       "Arrow": 269,
+       "Brambles": 5,
+       "Explosion": 8,
+       "JumpedOn": 63,
+       "Lava": 2,
+       "SpikeBall": 1,
+       "Squish": 1
+      },
+      "self": 10
+     },
+     "DAVID": {
+      "death": 310,
+      "kill": 327,
+      "killBy": {
+       "BENOIT": 72,
+       "DAVID": 16,
+       "ERIC": 90,
+       "LOUIS": 131
+      },
+      "killFrom": {
+       "Arrow": 244,
+       "Brambles": 8,
+       "Explosion": 7,
+       "FallingObject": 3,
+       "JumpedOn": 46,
+       "Lava": 1,
+       "SpikeBall": 1
+      },
+      "self": 16
+     },
+     "ERIC": {
+      "death": 306,
+      "kill": 326,
+      "killBy": {
+       "BENOIT": 82,
+       "DAVID": 97,
+       "ERIC": 21,
+       "LOUIS": 103
+      },
+      "killFrom": {
+       "Arrow": 214,
+       "Brambles": 7,
+       "Explosion": 19,
+       "JumpedOn": 62,
+       "Lava": 1,
+       "SpikeBall": 1,
+       "Squish": 2
+      },
+      "self": 21
+     },
+     "LOUIS": {
+      "death": 303,
+      "kill": 349,
+      "killBy": {
+       "BENOIT": 92,
+       "DAVID": 103,
+       "ERIC": 91,
+       "LOUIS": 13
+      },
+      "killFrom": {
+       "Arrow": 223,
+       "Brambles": 6,
+       "Explosion": 12,
+       "JumpedOn": 53,
+       "Lava": 3,
+       "Miasma": 1,
+       "Shock": 1,
+       "SpikeBall": 1,
+       "Squish": 3
+      },
+      "self": 13
+     }
+    },
+    "hour": 0,
+    "lead_changes": 0,
+    "match_count": 44,
+    "matches": [],
+    "scoreboard": [],
+    "target": null
+   },
+   "formatted_date": "25/02/2026",
+   "game_mode": "HeadHunters",
+   "game_mode_label": "Head Hunters",
+   "group": "BENOIT-DAVID-ERIC-LOUIS",
+   "id": "BENOIT-DAVID-ERIC-LOUIS",
+   "players": [
+    {
+     "name": "LOUIS",
+     "rank": 1,
+     "today": 16,
+     "total": 35
+    },
+    {
+     "name": "ERIC",
+     "rank": 2,
+     "today": 14,
+     "total": 34
+    },
+    {
+     "name": "DAVID",
+     "rank": 3,
+     "today": 10,
+     "total": 35
+    },
+    {
+     "name": "BENOIT",
+     "rank": 4,
+     "today": 4,
+     "total": 11
+    }
+   ],
+   "session_select_id": "2026-02-25|BENOIT-DAVID-ERIC-LOUIS|HeadHunters"
+  }
+ },
+ "status": 200
+}

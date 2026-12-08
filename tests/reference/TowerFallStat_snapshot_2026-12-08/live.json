@@ -1,0 +1,538 @@
+{
+ "body": {
+  "live": true,
+  "session": {
+   "date": "2026-12-04",
+   "details": {
+    "ahead_matrix": {
+     "DAVID": {
+      "ERIC": 8,
+      "LOUIS": 9
+     },
+     "ERIC": {
+      "DAVID": 9,
+      "LOUIS": 8
+     },
+     "LOUIS": {
+      "DAVID": 8,
+      "ERIC": 9
+     }
+    },
+    "awards": [
+     {
+      "emoji": "🏹",
+      "holders": [
+       [
+        "ERIC"
+       ]
+      ],
+      "title": "Meilleur tueur",
+      "unit": "kills",
+      "value": 127
+     },
+     {
+      "emoji": "🔥",
+      "holders": [
+       [
+        "DAVID"
+       ],
+       [
+        "ERIC"
+       ],
+       [
+        "LOUIS"
+       ]
+      ],
+      "title": "Meilleure série",
+      "unit": "victoires d'affilée",
+      "value": 2
+     },
+     {
+      "emoji": "🎯",
+      "holders": [
+       [
+        "ERIC",
+        "LOUIS"
+       ]
+      ],
+      "title": "Bourreau",
+      "unit": "kills sur la même cible",
+      "value": 66
+     },
+     {
+      "emoji": "💥",
+      "holders": [
+       [
+        "LOUIS"
+       ]
+      ],
+      "title": "Kamikaze",
+      "unit": "auto-kills",
+      "value": 8
+     },
+     {
+      "emoji": "🧊",
+      "holders": [
+       [
+        "DAVID"
+       ]
+      ],
+      "title": "Clutch",
+      "unit": "matchs serrés",
+      "value": 3
+     },
+     {
+      "emoji": "📈",
+      "holders": [
+       [
+        "DAVID"
+       ],
+       [
+        "LOUIS"
+       ]
+      ],
+      "title": "Comeback",
+      "unit": "victoires de plus en 2e mi-temps",
+      "value": 1
+     }
+    ],
+    "combat": {
+     "DAVID": {
+      "death": 116,
+      "kill": 115,
+      "killBy": {
+       "DAVID": 6,
+       "ERIC": 57,
+       "LOUIS": 53
+      },
+      "killFrom": {
+       "Arrow": 82,
+       "Brambles": 2,
+       "Explosion": 7,
+       "JumpedOn": 20,
+       "Lava": 1,
+       "Shock": 4
+      },
+      "self": 6
+     },
+     "ERIC": {
+      "death": 124,
+      "kill": 127,
+      "killBy": {
+       "DAVID": 53,
+       "ERIC": 4,
+       "LOUIS": 63
+      },
+      "killFrom": {
+       "Arrow": 99,
+       "Brambles": 2,
+       "Explosion": 4,
+       "FallingObject": 1,
+       "JumpedOn": 14,
+       "Miasma": 1,
+       "Shock": 2,
+       "Squish": 1
+      },
+      "self": 4
+     },
+     "LOUIS": {
+      "death": 131,
+      "kill": 124,
+      "killBy": {
+       "DAVID": 56,
+       "ERIC": 66,
+       "LOUIS": 8
+      },
+      "killFrom": {
+       "Arrow": 91,
+       "Brambles": 3,
+       "Explosion": 10,
+       "JumpedOn": 23,
+       "Lava": 1,
+       "Shock": 2,
+       "Squish": 1
+      },
+      "self": 8
+     }
+    },
+    "hour": 1,
+    "lead_changes": 2,
+    "match_count": 18,
+    "matches": [
+     {
+      "kind": "normal",
+      "margin": 2,
+      "scores": {
+       "DAVID": 3,
+       "ERIC": 6,
+       "LOUIS": 8
+      },
+      "target": 8,
+      "winner": "LOUIS"
+     },
+     {
+      "kind": "blowout",
+      "margin": 5,
+      "scores": {
+       "DAVID": 3,
+       "ERIC": 8,
+       "LOUIS": 3
+      },
+      "target": 8,
+      "winner": "ERIC"
+     },
+     {
+      "kind": "normal",
+      "margin": 2,
+      "scores": {
+       "DAVID": 5,
+       "ERIC": 6,
+       "LOUIS": 8
+      },
+      "target": 8,
+      "winner": "LOUIS"
+     },
+     {
+      "kind": "normal",
+      "margin": 2,
+      "scores": {
+       "DAVID": 6,
+       "ERIC": 8,
+       "LOUIS": 3
+      },
+      "target": 8,
+      "winner": "ERIC"
+     },
+     {
+      "kind": "close",
+      "margin": 1,
+      "scores": {
+       "DAVID": 8,
+       "ERIC": 6,
+       "LOUIS": 7
+      },
+      "target": 8,
+      "winner": "DAVID"
+     },
+     {
+      "kind": "normal",
+      "margin": 2,
+      "scores": {
+       "DAVID": 8,
+       "ERIC": 5,
+       "LOUIS": 6
+      },
+      "target": 8,
+      "winner": "DAVID"
+     },
+     {
+      "kind": "normal",
+      "margin": 2,
+      "scores": {
+       "DAVID": 4,
+       "ERIC": 8,
+       "LOUIS": 6
+      },
+      "target": 8,
+      "winner": "ERIC"
+     },
+     {
+      "kind": "blowout",
+      "margin": 3,
+      "scores": {
+       "DAVID": 5,
+       "ERIC": 8,
+       "LOUIS": 4
+      },
+      "target": 8,
+      "winner": "ERIC"
+     },
+     {
+      "kind": "close",
+      "margin": 1,
+      "scores": {
+       "DAVID": 8,
+       "ERIC": 5,
+       "LOUIS": 7
+      },
+      "target": 8,
+      "winner": "DAVID"
+     },
+     {
+      "kind": "blowout",
+      "margin": 3,
+      "scores": {
+       "DAVID": 8,
+       "ERIC": 5,
+       "LOUIS": 5
+      },
+      "target": 8,
+      "winner": "DAVID"
+     },
+     {
+      "kind": "normal",
+      "margin": 2,
+      "scores": {
+       "DAVID": 6,
+       "ERIC": 6,
+       "LOUIS": 8
+      },
+      "target": 8,
+      "winner": "LOUIS"
+     },
+     {
+      "kind": "blowout",
+      "margin": 3,
+      "scores": {
+       "DAVID": 3,
+       "ERIC": 5,
+       "LOUIS": 8
+      },
+      "target": 8,
+      "winner": "LOUIS"
+     },
+     {
+      "kind": "close",
+      "margin": 1,
+      "scores": {
+       "DAVID": 8,
+       "ERIC": 7,
+       "LOUIS": 6
+      },
+      "target": 8,
+      "winner": "DAVID"
+     },
+     {
+      "kind": "normal",
+      "margin": 2,
+      "scores": {
+       "DAVID": 8,
+       "ERIC": 6,
+       "LOUIS": 5
+      },
+      "target": 8,
+      "winner": "DAVID"
+     },
+     {
+      "kind": "normal",
+      "margin": 2,
+      "scores": {
+       "DAVID": 6,
+       "ERIC": 5,
+       "LOUIS": 8
+      },
+      "target": 8,
+      "winner": "LOUIS"
+     },
+     {
+      "kind": "blowout",
+      "margin": 3,
+      "scores": {
+       "DAVID": 3,
+       "ERIC": 9,
+       "LOUIS": 6
+      },
+      "target": 8,
+      "winner": "ERIC"
+     },
+     {
+      "kind": "normal",
+      "margin": 2,
+      "scores": {
+       "DAVID": 4,
+       "ERIC": 8,
+       "LOUIS": 6
+      },
+      "target": 8,
+      "winner": "ERIC"
+     },
+     {
+      "kind": "normal",
+      "margin": 2,
+      "scores": {
+       "DAVID": 8,
+       "ERIC": 4,
+       "LOUIS": 6
+      },
+      "target": 8,
+      "winner": "DAVID"
+     }
+    ],
+    "scoreboard": [
+     {
+      "leader": "LOUIS",
+      "wins": {
+       "DAVID": 0,
+       "ERIC": 0,
+       "LOUIS": 1
+      }
+     },
+     {
+      "leader": null,
+      "wins": {
+       "DAVID": 0,
+       "ERIC": 1,
+       "LOUIS": 1
+      }
+     },
+     {
+      "leader": "LOUIS",
+      "wins": {
+       "DAVID": 0,
+       "ERIC": 1,
+       "LOUIS": 2
+      }
+     },
+     {
+      "leader": null,
+      "wins": {
+       "DAVID": 0,
+       "ERIC": 2,
+       "LOUIS": 2
+      }
+     },
+     {
+      "leader": null,
+      "wins": {
+       "DAVID": 1,
+       "ERIC": 2,
+       "LOUIS": 2
+      }
+     },
+     {
+      "leader": null,
+      "wins": {
+       "DAVID": 2,
+       "ERIC": 2,
+       "LOUIS": 2
+      }
+     },
+     {
+      "leader": "ERIC",
+      "wins": {
+       "DAVID": 2,
+       "ERIC": 3,
+       "LOUIS": 2
+      }
+     },
+     {
+      "leader": "ERIC",
+      "wins": {
+       "DAVID": 2,
+       "ERIC": 4,
+       "LOUIS": 2
+      }
+     },
+     {
+      "leader": "ERIC",
+      "wins": {
+       "DAVID": 3,
+       "ERIC": 4,
+       "LOUIS": 2
+      }
+     },
+     {
+      "leader": null,
+      "wins": {
+       "DAVID": 4,
+       "ERIC": 4,
+       "LOUIS": 2
+      }
+     },
+     {
+      "leader": null,
+      "wins": {
+       "DAVID": 4,
+       "ERIC": 4,
+       "LOUIS": 3
+      }
+     },
+     {
+      "leader": null,
+      "wins": {
+       "DAVID": 4,
+       "ERIC": 4,
+       "LOUIS": 4
+      }
+     },
+     {
+      "leader": "DAVID",
+      "wins": {
+       "DAVID": 5,
+       "ERIC": 4,
+       "LOUIS": 4
+      }
+     },
+     {
+      "leader": "DAVID",
+      "wins": {
+       "DAVID": 6,
+       "ERIC": 4,
+       "LOUIS": 4
+      }
+     },
+     {
+      "leader": "DAVID",
+      "wins": {
+       "DAVID": 6,
+       "ERIC": 4,
+       "LOUIS": 5
+      }
+     },
+     {
+      "leader": "DAVID",
+      "wins": {
+       "DAVID": 6,
+       "ERIC": 5,
+       "LOUIS": 5
+      }
+     },
+     {
+      "leader": null,
+      "wins": {
+       "DAVID": 6,
+       "ERIC": 6,
+       "LOUIS": 5
+      }
+     },
+     {
+      "leader": "DAVID",
+      "wins": {
+       "DAVID": 7,
+       "ERIC": 6,
+       "LOUIS": 5
+      }
+     }
+    ],
+    "target": 8
+   },
+   "formatted_date": "04/12/2026",
+   "game_mode": "HeadHunters",
+   "game_mode_label": "Head Hunters",
+   "group": "DAVID-ERIC-LOUIS",
+   "id": "DAVID-ERIC-LOUIS",
+   "players": [
+    {
+     "name": "DAVID",
+     "rank": 1,
+     "today": 7,
+     "total": 65
+    },
+    {
+     "name": "ERIC",
+     "rank": 2,
+     "today": 6,
+     "total": 47
+    },
+    {
+     "name": "LOUIS",
+     "rank": 3,
+     "today": 5,
+     "total": 62
+    }
+   ],
+   "session_select_id": "2026-12-04|DAVID-ERIC-LOUIS|HeadHunters"
+  }
+ },
+ "status": 200
+}

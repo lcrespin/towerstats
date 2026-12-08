@@ -26,6 +26,7 @@ Thumbs.db
 # Google Cloud credentials (if any)
 *.json
 !requirements.txt
+!tests/reference/**
 
 # Logs
 *.log
