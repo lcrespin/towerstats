@@ -12,6 +12,7 @@ from flask import Blueprint, jsonify, request
 
 from . import store
 from .config import normalize_game_mode
+from .group_stats import build_group_stats
 from .data_manager import SessionDataManager
 from .db import utc_minute
 from .derive import rebuild
@@ -166,10 +167,11 @@ def evening_payload(sessions: List[Dict[str, Any]], snapshot) -> Dict[str, Any]:
         if session:
             break
     if session is None:
-        return {"match_number": None, "evening": None, "season": None}
+        return {"match_number": None, "evening": None, "season": None, "group": None}
     season = get_season(get_current_season_id(date.fromisoformat(session["date"])))
     return {
         "match_number": len(SessionDataManager.parse_matchs_results(session)),
         "evening": build_live_session_entry(sessions, session),
         "season": {"id": season["id"], "label": season["label"]} if season else None,
+        "group": build_group_stats(sessions, session),
     }

@@ -154,3 +154,24 @@ def test_database_busy_answers_503_with_retry_after(client, monkeypatch):
     response = _post(client, snapshot_body(_today()))
     assert response.status_code == 503
     assert response.headers["Retry-After"] == str(ingest_api.UNAVAILABLE_RETRY_SECONDS)
+
+
+def test_every_200_carries_the_group_block(client):
+    longer = snapshot_body(_today(), matches=[{"ERIC": 2, "LOUIS": 8}, {"ERIC": 9, "LOUIS": 1}])
+    shorter = snapshot_body(_today(), matches=[{"ERIC": 2, "LOUIS": 8}])
+    responses = [_post(client, longer), _post(client, longer), _post(client, shorter)]
+    assert [r.get_json()["reason"] for r in responses] == ["stored", "duplicate", "superseded"]
+    for response in responses:
+        group = response.get_json()["group"]
+        assert (group["id"], group["mode"], group["players"]) == ("ERIC-LOUIS", "HeadHunters", ["ERIC", "LOUIS"])
+        assert group["all_time"]["evenings"] == 1 and group["all_time"]["matches"] == 2
+        assert group["history"] == [{"date": _today(), "matches": 2, "wins": {"ERIC": 1, "LOUIS": 1},
+                                     "winners": ["ERIC", "LOUIS"]}]
+        assert group["seasons"][0]["id"] == group["current_season"]
+
+
+def test_group_is_null_when_there_is_no_evening():
+    from src.ingest_api import evening_payload
+    from src.snapshot_validation import validate
+    snapshot = validate(snapshot_body(_today()), "strict", datetime.now(PARIS).date())
+    assert evening_payload([], snapshot)["group"] is None

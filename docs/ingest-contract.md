@@ -154,7 +154,32 @@ Réponse 200 :
   "match_number": 3,
   "evening": { "…": "même forme que session dans /api/live aujourd'hui" },
   "season": { "id": "2", "label": "Saison 2" },
-  "snapshot": { "id": "HeadHunters-ERIC-LOUIS", "date": "2026-12-09", "matches": 3 }
+  "snapshot": { "id": "HeadHunters-ERIC-LOUIS", "date": "2026-12-09", "matches": 3 },
+  "group": {
+    "id": "DAVID-ERIC-LOUIS", "mode": "HeadHunters", "mode_label": "Head Hunters",
+    "players": ["DAVID", "ERIC", "LOUIS"],
+    "current_season": "2",
+    "seasons": [
+      {
+        "id": "2", "label": "Saison 2", "start": "2026-08-15", "end": null,
+        "first_evening": "2026-08-29", "last_evening": "2026-12-04",
+        "evenings": 6, "matches": 168, "detailed_matches": 168,
+        "players": {
+          "DAVID": { "wins": 64, "evenings_won": 4, "kills": 1073, "deaths": 1033, "self_kills": 67 },
+          "ERIC": { "…": "…" },
+          "LOUIS": { "…": "…" }
+        }
+      }
+    ],
+    "all_time": {
+      "first_evening": "2025-06-03", "last_evening": "2026-12-04",
+      "evenings": 31, "matches": 1020, "detailed_matches": 571, "players": { "…": "…" }
+    },
+    "history": [
+      { "date": "2026-12-04", "matches": 18, "wins": { "DAVID": 7, "ERIC": 6, "LOUIS": 5 }, "winners": ["DAVID"] }
+    ],
+    "history_truncated": false
+  }
 }
 ```
 
@@ -163,10 +188,33 @@ Réponse 200 :
 différer : `matchsResults` peut contenir des matchs d'une autre soirée (fichier rechargé,
 passage de minuit) ou un match sans vainqueur. Le mod compare avec `snapshot` ce qu'il a envoyé.
 
+`group` donne les stats du **groupe exact** de la soirée (`evening`) dans **son mode**, avec les
+règles en vigueur (§7.0) et les calculs du site (mêmes filtres que la page « Mode + Groupe »).
+`null` si `evening` est `null`.
+
+- `players` : les joueurs du groupe, par ordre alphabétique ; chaque bloc `players` les liste
+  tous, même à 0, dans le même ordre.
+- `current_season` : la saison de la soirée.
+- `seasons` : de la plus récente à la plus ancienne ; la saison en cours est toujours présente
+  (zéros si besoin), une saison passée seulement si le groupe y a joué. `start` / `end` : bornes
+  officielles (`end` = `null` pour la saison en cours) ; `first_evening` / `last_evening` :
+  première et dernière soirée du groupe dans la période (`null` si aucune).
+- `all_time` : toutes les soirées du groupe, y compris celles d'avant la Saison 1 (qui ne sont
+  dans aucune saison).
+- `evenings` : nombre de soirées ; `matches` : somme des victoires du soir de tous les joueurs ;
+  `wins` : victoires du joueur. Pour un groupe exact, % = `wins` / `matches`.
+- `evenings_won` : soirées où le joueur est au rang 1 (égalité = plusieurs gagnants ; une soirée
+  sans aucune victoire n'a pas de gagnant).
+- `kills`, `deaths`, `self_kills` : comptés seulement sur les soirées qui ont des stats
+  détaillées, comme sur le site ; `detailed_matches` : nombre de matchs de ces soirées.
+- `history` : les soirées, la plus récente en premier, 500 au plus ; `history_truncated` =
+  `true` si des soirées plus anciennes ont été coupées (les totaux les comptent toujours).
+  `winners` : liste vide si personne n'a de victoire.
+
 `evening` est la soirée à laquelle le serveur a rattaché cette photo, ce match inclus.
 C'est ce que le panneau du jeu affiche. Elle est calculée avec les règles en vigueur (§7.0).
 Les réponses `duplicate` et `superseded` ont **la même forme** que `stored`
-(`match_number`, `evening`, `season`, `snapshot`).
+(`match_number`, `evening`, `season`, `snapshot`, `group`).
 
 Réponse d'échec : `{"ok": false, "reason": "…", "detail": "…"}`.
 
