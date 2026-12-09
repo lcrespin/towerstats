@@ -1323,14 +1323,14 @@
     }
    },
    "totalWin": {
-    "BENOIT": 3,
-    "ERIC": 3
+    "BENOIT": 2,
+    "ERIC": 0
    },
    "version": "v4"
   },
   "date": "2026-09-16",
   "id": "BENOIT-ERIC",
-  "mode": "HeadHunters"
+  "mode": "Soccer/SOCCER"
  },
  {
   "data": {
@@ -1411,14 +1411,14 @@
     }
    },
    "totalWin": {
-    "BENOIT": 4,
-    "ERIC": 4
+    "BENOIT": 1,
+    "ERIC": 1
    },
    "version": "v4"
   },
   "date": "2026-09-16",
   "id": "BENOIT-ERIC",
-  "mode": "HeadHunters"
+  "mode": "Power/Power"
  },
  {
   "data": {
@@ -1512,7 +1512,7 @@
     }
    },
    "todayWin": {
-    "DAVID": 1,
+    "DAVID": 0,
     "ERIC": 2,
     "LOUIS": 2
    },
@@ -1577,15 +1577,15 @@
     }
    },
    "totalWin": {
-    "DAVID": 282,
-    "ERIC": 273,
-    "LOUIS": 304
+    "DAVID": 1,
+    "ERIC": 2,
+    "LOUIS": 2
    },
    "version": "v4"
   },
   "date": "2026-09-12",
   "id": "DAVID-ERIC-LOUIS",
-  "mode": "HeadHunters"
+  "mode": "Power/Power"
  },
  {
   "data": {
@@ -1967,6 +1967,120 @@
  },
  {
   "data": {
+   "date": "2026-09-11-23",
+   "matchsResults": [
+    {
+     "ERIC": 1,
+     "LOUIS": 8
+    }
+   ],
+   "mode": "CaptureTheFlag/Capture the Flag",
+   "today": {
+    "DAVID": {
+     "death": 43,
+     "kill": 46,
+     "killBy": {
+      "ERIC": 18,
+      "LOUIS": 25
+     },
+     "killFrom": {
+      "Arrow": 30,
+      "FallingObject": 1,
+      "JumpedOn": 12
+     },
+     "self": 0,
+     "win": 0
+    },
+    "ERIC": {
+     "death": 27,
+     "kill": 18,
+     "killBy": {
+      "DAVID": 23,
+      "LOUIS": 4
+     },
+     "killFrom": {
+      "Arrow": 21,
+      "JumpedOn": 6
+     },
+     "self": 0,
+     "win": 1
+    },
+    "LOUIS": {
+     "death": 23,
+     "kill": 29,
+     "killBy": {
+      "DAVID": 23
+     },
+     "killFrom": {
+      "Arrow": 17,
+      "JumpedOn": 6
+     },
+     "self": 0,
+     "win": 1
+    }
+   },
+   "todayWin": {
+    "DAVID": 0,
+    "ERIC": 1,
+    "LOUIS": 1
+   },
+   "total": {
+    "DAVID": {
+     "death": 43,
+     "kill": 46,
+     "killBy": {
+      "ERIC": 18,
+      "LOUIS": 25
+     },
+     "killFrom": {
+      "Arrow": 30,
+      "FallingObject": 1,
+      "JumpedOn": 12
+     },
+     "self": 0,
+     "win": 0
+    },
+    "ERIC": {
+     "death": 27,
+     "kill": 18,
+     "killBy": {
+      "DAVID": 23,
+      "LOUIS": 4
+     },
+     "killFrom": {
+      "Arrow": 21,
+      "JumpedOn": 6
+     },
+     "self": 0,
+     "win": 1
+    },
+    "LOUIS": {
+     "death": 23,
+     "kill": 29,
+     "killBy": {
+      "DAVID": 23
+     },
+     "killFrom": {
+      "Arrow": 17,
+      "JumpedOn": 6
+     },
+     "self": 0,
+     "win": 1
+    }
+   },
+   "totalWin": {
+    "DAVID": 0,
+    "ERIC": 1,
+    "LOUIS": 1
+   },
+   "version": "v4"
+  },
+  "date": "2026-09-11",
+  "id": "DAVID-ERIC-LOUIS",
+  "mode": "CaptureTheFlag/Capture the Flag"
+ },
+ {
+  "data": {
    "date": "2026-08-29-00",
    "matchsResults": [
     {
@@ -2261,15 +2375,362 @@
     }
    },
    "totalWin": {
-    "DAVID": 282,
-    "ERIC": 273,
-    "LOUIS": 304
+    "DAVID": 0,
+    "ERIC": 0,
+    "LOUIS": 1
    },
    "version": "v4"
   },
   "date": "2026-08-29",
   "id": "DAVID-ERIC-LOUIS",
-  "mode": "HeadHunters"
+  "mode": "Scroll/Scroll"
+ },
+ {
+  "data": {
+   "date": "2026-08-28-23",
+   "matchsResults": [
+    {
+     "ERIC": 8,
+     "LOUIS": 6
+    }
+   ],
+   "mode": "Soccer/SOCCER",
+   "today": {
+    "DAVID": {
+     "death": 0,
+     "kill": 0,
+     "killBy": {},
+     "killFrom": {},
+     "self": 0,
+     "win": 0
+    },
+    "ERIC": {
+     "death": 0,
+     "kill": 0,
+     "killBy": {},
+     "killFrom": {},
+     "self": 0,
+     "win": 1
+    },
+    "LOUIS": {
+     "death": 0,
+     "kill": 0,
+     "killBy": {},
+     "killFrom": {},
+     "self": 0,
+     "win": 0
+    }
+   },
+   "todayWin": {
+    "DAVID": 0,
+    "ERIC": 1,
+    "LOUIS": 0
+   },
+   "total": {
+    "DAVID": {
+     "death": 0,
+     "kill": 0,
+     "killBy": {},
+     "killFrom": {},
+     "self": 0,
+     "win": 0
+    },
+    "ERIC": {
+     "death": 0,
+     "kill": 0,
+     "killBy": {},
+     "killFrom": {},
+     "self": 0,
+     "win": 1
+    },
+    "LOUIS": {
+     "death": 0,
+     "kill": 0,
+     "killBy": {},
+     "killFrom": {},
+     "self": 0,
+     "win": 0
+    }
+   },
+   "totalWin": {
+    "DAVID": 0,
+    "ERIC": 1,
+    "LOUIS": 0
+   },
+   "version": "v4"
+  },
+  "date": "2026-08-28",
+  "id": "DAVID-ERIC-LOUIS",
+  "mode": "Soccer/SOCCER"
+ },
+ {
+  "data": {
+   "date": "2026-08-28-23",
+   "matchsResults": [
+    {
+     "DAVID": 8,
+     "ERIC": 5,
+     "LOUIS": 4
+    },
+    {
+     "DAVID": 5,
+     "ERIC": 4,
+     "LOUIS": 8
+    }
+   ],
+   "mode": "Shift/Shift",
+   "today": {
+    "DAVID": {
+     "death": 23,
+     "kill": 26,
+     "killBy": {
+      "DAVID": 1,
+      "ERIC": 9,
+      "LOUIS": 9
+     },
+     "killFrom": {
+      "Arrow": 16,
+      "Explosion": 2,
+      "JumpedOn": 1,
+      "Shock": 3,
+      "SpikeBall": 1
+     },
+     "self": 1,
+     "win": 1
+    },
+    "ERIC": {
+     "death": 27,
+     "kill": 21,
+     "killBy": {
+      "DAVID": 14,
+      "ERIC": 3,
+      "LOUIS": 8
+     },
+     "killFrom": {
+      "Arrow": 12,
+      "Explosion": 6,
+      "FallingObject": 1,
+      "JumpedOn": 6,
+      "Shock": 2
+     },
+     "self": 3,
+     "win": 0
+    },
+    "LOUIS": {
+     "death": 24,
+     "kill": 17,
+     "killBy": {
+      "DAVID": 11,
+      "ERIC": 9
+     },
+     "killFrom": {
+      "Arrow": 16,
+      "JumpedOn": 4,
+      "Shock": 4
+     },
+     "self": 0,
+     "win": 1
+    }
+   },
+   "todayWin": {
+    "DAVID": 1,
+    "ERIC": 0,
+    "LOUIS": 1
+   },
+   "total": {
+    "DAVID": {
+     "death": 23,
+     "kill": 26,
+     "killBy": {
+      "DAVID": 1,
+      "ERIC": 9,
+      "LOUIS": 9
+     },
+     "killFrom": {
+      "Arrow": 16,
+      "Explosion": 2,
+      "JumpedOn": 1,
+      "Shock": 3,
+      "SpikeBall": 1
+     },
+     "self": 1,
+     "win": 1
+    },
+    "ERIC": {
+     "death": 27,
+     "kill": 21,
+     "killBy": {
+      "DAVID": 14,
+      "ERIC": 3,
+      "LOUIS": 8
+     },
+     "killFrom": {
+      "Arrow": 12,
+      "Explosion": 6,
+      "FallingObject": 1,
+      "JumpedOn": 6,
+      "Shock": 2
+     },
+     "self": 3,
+     "win": 0
+    },
+    "LOUIS": {
+     "death": 24,
+     "kill": 17,
+     "killBy": {
+      "DAVID": 11,
+      "ERIC": 9
+     },
+     "killFrom": {
+      "Arrow": 16,
+      "JumpedOn": 4,
+      "Shock": 4
+     },
+     "self": 0,
+     "win": 1
+    }
+   },
+   "totalWin": {
+    "DAVID": 1,
+    "ERIC": 0,
+    "LOUIS": 1
+   },
+   "version": "v4"
+  },
+  "date": "2026-08-28",
+  "id": "DAVID-ERIC-LOUIS",
+  "mode": "Shift/Shift"
+ },
+ {
+  "data": {
+   "date": "2026-08-28-23",
+   "matchsResults": [
+    {
+     "DAVID": 8,
+     "ERIC": 3,
+     "LOUIS": 7
+    }
+   ],
+   "mode": "Power/Power",
+   "today": {
+    "DAVID": {
+     "death": 10,
+     "kill": 13,
+     "killBy": {
+      "DAVID": 1,
+      "ERIC": 4,
+      "LOUIS": 5
+     },
+     "killFrom": {
+      "Arrow": 6,
+      "Explosion": 1,
+      "JumpedOn": 1,
+      "Shock": 2
+     },
+     "self": 1,
+     "win": 1
+    },
+    "ERIC": {
+     "death": 15,
+     "kill": 7,
+     "killBy": {
+      "DAVID": 6,
+      "LOUIS": 9
+     },
+     "killFrom": {
+      "Arrow": 6,
+      "Explosion": 1,
+      "JumpedOn": 3,
+      "Lava": 1,
+      "Shock": 4
+     },
+     "self": 0,
+     "win": 0
+    },
+    "LOUIS": {
+     "death": 11,
+     "kill": 16,
+     "killBy": {
+      "DAVID": 6,
+      "ERIC": 3,
+      "LOUIS": 2
+     },
+     "killFrom": {
+      "Arrow": 5,
+      "Explosion": 2,
+      "Shock": 4
+     },
+     "self": 2,
+     "win": 0
+    }
+   },
+   "todayWin": {
+    "DAVID": 1,
+    "ERIC": 0,
+    "LOUIS": 0
+   },
+   "total": {
+    "DAVID": {
+     "death": 10,
+     "kill": 13,
+     "killBy": {
+      "DAVID": 1,
+      "ERIC": 4,
+      "LOUIS": 5
+     },
+     "killFrom": {
+      "Arrow": 6,
+      "Explosion": 1,
+      "JumpedOn": 1,
+      "Shock": 2
+     },
+     "self": 1,
+     "win": 1
+    },
+    "ERIC": {
+     "death": 15,
+     "kill": 7,
+     "killBy": {
+      "DAVID": 6,
+      "LOUIS": 9
+     },
+     "killFrom": {
+      "Arrow": 6,
+      "Explosion": 1,
+      "JumpedOn": 3,
+      "Lava": 1,
+      "Shock": 4
+     },
+     "self": 0,
+     "win": 0
+    },
+    "LOUIS": {
+     "death": 11,
+     "kill": 16,
+     "killBy": {
+      "DAVID": 6,
+      "ERIC": 3,
+      "LOUIS": 2
+     },
+     "killFrom": {
+      "Arrow": 5,
+      "Explosion": 2,
+      "Shock": 4
+     },
+     "self": 2,
+     "win": 0
+    }
+   },
+   "totalWin": {
+    "DAVID": 1,
+    "ERIC": 0,
+    "LOUIS": 0
+   },
+   "version": "v4"
+  },
+  "date": "2026-08-28",
+  "id": "DAVID-ERIC-LOUIS",
+  "mode": "Power/Power"
  },
  {
   "data": {
@@ -6750,15 +7211,15 @@
     }
    },
    "totalWin": {
-    "ALEX": 3,
-    "DAVID": 6,
-    "ERIC": 3
+    "ALEX": 0,
+    "DAVID": 2,
+    "ERIC": 0
    },
    "version": "v4"
   },
   "date": "2026-07-03",
   "id": "ALEX-DAVID-ERIC",
-  "mode": "HeadHunters"
+  "mode": "Custom"
  },
  {
   "data": {

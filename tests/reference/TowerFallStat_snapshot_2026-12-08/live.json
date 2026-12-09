@@ -516,19 +516,19 @@
      "name": "DAVID",
      "rank": 1,
      "today": 7,
-     "total": 65
+     "total": 64
     },
     {
      "name": "ERIC",
      "rank": 2,
      "today": 6,
-     "total": 47
+     "total": 45
     },
     {
      "name": "LOUIS",
      "rank": 3,
      "today": 5,
-     "total": 62
+     "total": 59
     }
    ],
    "session_select_id": "2026-12-04|DAVID-ERIC-LOUIS|HeadHunters"

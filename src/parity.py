@@ -97,13 +97,13 @@ def canonical_json(value: Any) -> str:
 
 def query_grid(sessions: List[Dict[str, Any]]) -> List[str]:
     """Page URLs to compare: every season x mode, top groups, a few sessions and dates."""
-    from .config import GAME_MODES
+    from .config import available_game_modes
     from .data_manager import SessionDataManager
     from .seasons import SEASONS, CAREER_SEASON_ID
 
     urls = ["/"]
     season_ids = [s["id"] for s in SEASONS] + [CAREER_SEASON_ID]
-    for mode in GAME_MODES:
+    for mode in available_game_modes(sessions):
         mode_sessions = SessionDataManager.filter_sessions_by_game_mode(sessions, mode)
         groups = SessionDataManager.sorted_group_ids_by_session_count(mode_sessions)[:3]
         for season in season_ids:

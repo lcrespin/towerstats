@@ -1,8 +1,8 @@
 """Derived tables, fully rebuilt from the journal.
 
-Rules v1 (ingest contract §7.0): reproduce the site that reads the sheet. For each (id, date)
-one photo counts; rows keep the sheet's order; then the site's own corrections run
-(SessionDataManager.load_rows: midnight, today/total, totals).
+Rules v2 (ingest contract §7.0): reproduce the site that reads the sheet, each mode on its own
+(R3). For each (id, date) one photo counts; rows keep the sheet's order; then the site's own
+corrections run (SessionDataManager.load_rows: midnight, today/total, totals).
 """
 
 import json
@@ -15,7 +15,7 @@ from typing import Any, Dict, List, Tuple
 from .data_manager import SessionDataManager
 from .ingest import SHEET_SOURCE, STORED, extends
 
-RULES_VERSION = "v1"
+RULES_VERSION = "v2"  # v2: modes shown separately (contract R3)
 
 Key = Tuple[str, str]
 

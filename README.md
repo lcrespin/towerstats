@@ -16,8 +16,8 @@ Stats TowerFall Ascension : photos de soirée envoyées par le mod et historique
 - towerstats a sa propre base SQLite : un journal brut (jamais modifié) de chaque photo reçue,
   par le mod (`POST /api/snapshots`, signé) ou par l'import de la feuille, et des tables dérivées
   recalculables (`python -m src.cli rebuild`).
-- Contrat avec le mod : `docs/ingest-contract.md`. Règles en vigueur : « v1 », qui reproduit
-  exactement le site lu depuis la feuille.
+- Contrat avec le mod : `docs/ingest-contract.md`. Règles en vigueur : « v2 », qui reproduit
+  le site lu depuis la feuille, avec chaque mode de jeu affiché à part (règle R3).
 - `TOWERSTATS_SOURCE=csv|sqlite` choisit la source des pages (`csv` par défaut) ;
   `python -m src.cli compare` vérifie que les deux donnent le même résultat.
 
@@ -57,7 +57,7 @@ towerstats/
 │   ├── data_manager.py     # Fetch / filter / correct CSV
 │   ├── db.py, ingest.py    # SQLite (journal, dérivées), ingestion commune
 │   ├── snapshot_validation.py, signing.py, ingest_api.py  # POST /api/snapshots
-│   ├── sheet_import.py, derive.py, store.py  # import feuille, règles v1, lecture
+│   ├── sheet_import.py, derive.py, store.py  # import feuille, règles v2, lecture
 │   ├── cli.py, parity.py   # outils (clés, import, compare) et non-régression
 │   ├── stats_manager.py    # Classements et payload template
 │   ├── elo.py              # Elo session et Elo match

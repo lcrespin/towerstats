@@ -1,6 +1,6 @@
 # Contrat d'ingestion TowerFall → towerstats
 
-Statut : **v1 approuvée par Louis le 2026-12-08** (amendements C0, C4 à C7, C12 à C20 ; règles cibles R1 à R7 listées au §7.2). Ce document est la seule référence commune
+Statut : **v1 approuvée par Louis le 2026-12-08** (amendements C0, C4 à C7, C12 à C20 ; règles cibles R1 à R7 listées au §7.2). Règle R3 appliquée le 2026-12-09 (règles v2). Ce document est la seule référence commune
 entre la session « towerstats » et la session « TowerFall (mod WinCounters) ».
 Toute divergence se règle en modifiant ce document, pas le code d'un seul côté.
 
@@ -109,9 +109,15 @@ Refus si l'un de ces points échoue (aucune donnée n'est alors stockée) :
    `killFrom` ne contient que des causes de mort : un nom qui n'est pas entièrement en majuscules
    (règle actuelle du site ; une liste fermée viendra avec la règle cible R5).
 4. `version` = `v4` ; `mode` connu ; `matchsResults` non vide. Modes connus (profil strict) :
-   `HeadHunters`, `13`, `LastManStanding`, `Power/Power`, `Soccer/SOCCER`, `Custom`,
-   `Shift/Shift`, `Scroll/Scroll`, `CaptureTheFlag/Capture the Flag`. Sinon 422 `unknown_mode`.
+   `HeadHunters`, `13`, `LastManStanding`, `TeamDeathmatch`, `Warlord`, `Power/Power`,
+   `Soccer/SOCCER`, `Custom`, `Shift/Shift`, `Scroll/Scroll`,
+   `CaptureTheFlag/Capture the Flag`. Sinon 422 `unknown_mode`. Pour les modes du jeu de base,
+   le mod envoie `settings.Mode.ToString()` (`TeamDeathmatch`, `Warlord`) ; les modes de mods
+   suivent le format `"{mod}/{mode}"`. Respawn sera ajouté quand son nom exact sera relevé.
    Profil historique : tout mode de 40 caractères au plus, fait de lettres, chiffres, `/` et espaces.
+   **Affichage** (règles v2, R3) : chaque mode est affiché à part, sous son propre nom ; Head
+   Hunters est le mode affiché par défaut et celui des lignes sans `mode` (versions avant v4).
+   Un mode inconnu n'est jamais compté dans Head Hunters.
 5. **Tous** les noms de joueurs (dans `id`, `matchsResults`, `todayWin`, `today`, `killBy`…)
    appartiennent à la liste approuvée (avec ses alias). Sinon le match est refusé en entier.
 6. Cohérence : `id` correspond au `mode` et aux joueurs ; `date` = les 10 premiers
@@ -160,10 +166,10 @@ Réponse d'échec : `{"ok": false, "reason": "…", "detail": "…"}`.
 
 ## 7. Règles d'agrégation (côté serveur uniquement)
 
-### 7.0 Règles en vigueur : v1 = reproduction de la feuille
+### 7.0 Règles en vigueur : v2 = reproduction de la feuille, modes séparés
 
-Tant que Louis n'a pas approuvé une règle cible (§7.2), le serveur reproduit **exactement** le
-site actuel, qui lit la feuille :
+Le serveur reproduit le site qui lit la feuille, plus les règles cibles approuvées par Louis
+(§7.2 ; à ce jour : R3, d'où `RULES_VERSION` = `v2`) :
 
 - pour chaque (`id`, `date`), une seule photo compte : la plus récemment reçue parmi celles
   qu'aucune autre photo de la même source ne prolonge (§7.1), comme la feuille qui est réécrite
@@ -172,8 +178,8 @@ site actuel, qui lit la feuille :
   réussi. Un (`id`, `date`) déjà vu dans la feuille puis absent du dernier import a été supprimé
   par son propriétaire : il disparaît des résultats, photos POST comprises, mais reste au journal ;
 - ces lignes passent ensuite par les corrections actuelles du site : passage de minuit,
-  today/total, totaux recalculés depuis `todayWin`, modes inconnus affichés dans Head Hunters,
-  fenêtre live de 2 h sur l'heure de `value.date`.
+  today/total, totaux recalculés depuis `todayWin`, chaque mode à part (R3 ; Head Hunters pour
+  les lignes sans mode), fenêtre live de 2 h sur l'heure de `value.date`.
 
 ### 7.1 Doublons, ordre d'arrivée, remise à zéro (en vigueur)
 
@@ -192,7 +198,7 @@ site actuel, qui lit la feuille :
 |---|---|
 | R1 | Fil = clé + `id`, sans la date. Une photo prolonge le fil si elle arrive moins de 6 h après la précédente et prolonge ses matchs ; sinon un nouveau segment commence. Dans la 1re photo d'un segment, les nouveaux matchs sont les N derniers de `matchsResults`, avec N = somme des `todayWin`. |
 | R2 | Soirée et jour de la soirée selon les deux points ci-dessous (6 h, heure du 1er match moins 6 h). |
-| R3 | Modes affichés séparément. |
+| R3 | Modes affichés séparément. **Appliquée** (v2) : chaque mode a son entrée dans le menu « Mode de jeu » ; Head Hunters reste le mode par défaut et celui des lignes sans mode. |
 | R4 | Live calculé sur l'heure réelle du dernier match reçu. |
 | R5 | `killFrom` limité à une liste fermée de causes. |
 | R6 | Totaux recalculés depuis les matchs ; vainqueur = le joueur dont `todayWin` augmente (pas de vainqueur si ça ne tranche pas) ; `totalWin` ne sert qu'à corriger l'historique de la feuille. |

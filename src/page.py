@@ -2,7 +2,7 @@
 
 from .config import (
     DEFAULT_GAME_MODE,
-    GAME_MODES,
+    available_game_modes,
     game_mode_label,
     is_valid_game_mode,
     normalize_game_mode,
@@ -52,10 +52,11 @@ def build_page_context(all_sessions, args) -> tuple:
     date_end = args.get('dateEnd') or None
     session_id = args.get('sessionId') or None
     group_id = args.get('groupId') or None
+    game_modes = available_game_modes(all_sessions)
     raw_game_mode = args.get('gameMode') or DEFAULT_GAME_MODE
     game_mode = (
         normalize_game_mode(raw_game_mode)
-        if is_valid_game_mode(raw_game_mode)
+        if is_valid_game_mode(raw_game_mode) and raw_game_mode in game_modes
         else DEFAULT_GAME_MODE
     )
     current_season_id = get_current_season_id()
@@ -95,7 +96,7 @@ def build_page_context(all_sessions, args) -> tuple:
         'selected_session_id': session_id,
         'selected_group_id': group_id,
         'selected_game_mode': game_mode,
-        'game_modes': GAME_MODES,
+        'game_modes': game_modes,
         'default_game_mode': DEFAULT_GAME_MODE,
         'selected_game_mode_label': game_mode_label(game_mode),
         'all_groups_for_filter': all_groups_for_filter,
