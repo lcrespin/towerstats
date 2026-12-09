@@ -131,7 +131,22 @@ def _ingest(conn, key_id: str, payload: Any):
     if result.verdict == REJECTED:
         return fail(result.status, result.reason, result.detail)
     sessions = store.sqlite_sessions(conn)
-    return jsonify({"ok": True, "reason": result.verdict, **evening_payload(sessions, result.snapshot)})
+    return jsonify({
+        "ok": True,
+        "reason": result.verdict,
+        **evening_payload(sessions, result.snapshot),
+        "snapshot": snapshot_echo(result.snapshot),
+    })
+
+
+def snapshot_echo(snapshot) -> Dict[str, Any]:
+    """What was received (contract §6): lets the mod compare with exactly what it sent."""
+    matches = snapshot.value.get("matchsResults")
+    return {
+        "id": snapshot.team_id,
+        "date": snapshot.day,
+        "matches": len(matches) if isinstance(matches, list) else 0,
+    }
 
 
 def evening_payload(sessions: List[Dict[str, Any]], snapshot) -> Dict[str, Any]:

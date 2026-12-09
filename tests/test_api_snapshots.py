@@ -63,6 +63,16 @@ def test_superseded_photo_answers_200(client):
     assert response.status_code == 200 and response.get_json()["reason"] == "superseded"
 
 
+def test_every_200_echoes_the_received_snapshot(client):
+    longer = snapshot_body(_today(), matches=[{"ERIC": 2, "LOUIS": 8}, {"ERIC": 9, "LOUIS": 1}])
+    shorter = snapshot_body(_today(), matches=[{"ERIC": 2, "LOUIS": 8}])
+    responses = [_post(client, longer), _post(client, longer), _post(client, shorter)]
+    assert [r.get_json()["reason"] for r in responses] == ["stored", "duplicate", "superseded"]
+    expected = [2, 2, 1]
+    for response, matches in zip(responses, expected):
+        assert response.get_json()["snapshot"] == {"id": longer["id"], "date": _today(), "matches": matches}
+
+
 @pytest.mark.parametrize("case", ["unknown_key", "revoked", "bad_signature", "old_timestamp", "bad_nonce", "replayed_nonce", "missing_header"])
 def test_every_auth_failure_gives_the_same_401(client, db_conn, case):
     body = snapshot_body(_today())

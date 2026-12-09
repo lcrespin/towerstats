@@ -153,14 +153,20 @@ Réponse 200 :
   "reason": "stored",
   "match_number": 3,
   "evening": { "…": "même forme que session dans /api/live aujourd'hui" },
-  "season": { "id": "2", "label": "Saison 2" }
+  "season": { "id": "2", "label": "Saison 2" },
+  "snapshot": { "id": "HeadHunters-ERIC-LOUIS", "date": "2026-12-09", "matches": 3 }
 }
 ```
+
+`snapshot` est l'écho de la photo reçue : son `id`, sa `date` et le nombre d'éléments de
+`value.matchsResults`. `match_number` (le nombre de matchs de la soirée côté serveur) peut en
+différer : `matchsResults` peut contenir des matchs d'une autre soirée (fichier rechargé,
+passage de minuit) ou un match sans vainqueur. Le mod compare avec `snapshot` ce qu'il a envoyé.
 
 `evening` est la soirée à laquelle le serveur a rattaché cette photo, ce match inclus.
 C'est ce que le panneau du jeu affiche. Elle est calculée avec les règles en vigueur (§7.0).
 Les réponses `duplicate` et `superseded` ont **la même forme** que `stored`
-(`match_number`, `evening`, `season`).
+(`match_number`, `evening`, `season`, `snapshot`).
 
 Réponse d'échec : `{"ok": false, "reason": "…", "detail": "…"}`.
 
